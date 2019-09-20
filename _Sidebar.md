@@ -21,5 +21,5 @@
 * [AddressesFromBrf](addresses_from_brf)
 * [Office](office)
 * [Area](area)
-* [Area_statistics](area_statistics)
-* [Ad_broker_statistics](ad_broker_statistics)
+* [AreaStatistics](area_statistics)
+* [AdBrokerStatistics](ad_broker_statistics)
