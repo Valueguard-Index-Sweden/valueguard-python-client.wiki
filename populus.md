@@ -1,4 +1,4 @@
-# populus
+# Populus
 
 ```python
 from valueguard_client import authentication
