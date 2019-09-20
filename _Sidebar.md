@@ -3,8 +3,8 @@
 ***
 
 [Get token](get_token)
-* [Populus](populus)
-* [AuthService](auth_service)
+* [Populus (Stdds)](populus)
+* [AuthService (Dataservice)](auth_service)
 
 ***
 
