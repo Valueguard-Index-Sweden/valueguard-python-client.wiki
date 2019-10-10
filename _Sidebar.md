@@ -2,9 +2,8 @@
 
 ***
 
-[Get token](get_token)
-* [Populus (Stdds)](populus)
-* [AuthService (Dataservice)](auth_service)
+[Authenticate yourself](authenticate)
+
 
 ***
 [Functions]
