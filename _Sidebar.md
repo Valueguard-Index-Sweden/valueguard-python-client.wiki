@@ -2,8 +2,8 @@
 
 ***
 **Authenticate**
-[access_token](access_token)
-[refresh_token](refresh_token)
+* [Access token](access_token)
+* [Refresh token](refresh_token)
 
 ***
 
