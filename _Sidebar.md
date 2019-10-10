@@ -1,11 +1,12 @@
 [Home](home)
 
 ***
-
-[Authenticate yourself](authenticate)
-
+**Authenticate**
+[access_token](access_token)
+[refresh_token](refresh_token)
 
 ***
-[Functions]
+
+**Functions**
 
 * [ResidentialRegstry](residentialregstry)
