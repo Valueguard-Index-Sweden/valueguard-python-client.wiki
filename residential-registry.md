@@ -35,7 +35,7 @@ while True:
                residence['ownership_type'],
                residence['deleted'],
                residence['probability_deleted'],
-               residence['updated_at'][:10],
+               residence['updated_at'],
                residence['updated_from'])
 
         mycursor.execute(sql, val)
