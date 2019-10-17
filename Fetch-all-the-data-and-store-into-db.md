@@ -1,0 +1,47 @@
+The code below gives an example of how would you use the client to fetch all the rows.
+
+
+```python
+import valueguard
+
+vgClient = valueguard.Client()
+vgClient.authenticate("<username>", "<password>")
+
+mydb = mysql.connector.connect(
+   host="<db_host>",
+   user="<db_username>",
+   passwd="<db_password>",
+   database="<db_name>"
+)
+
+mycursor = mydb.cursor()
+
+limit = 20000
+i = 0
+while True:
+    data = vgClient.residential_registry(offset=i, limit=limit)
+    for residence in data['residences']:
+        sql = "INSERT INTO `<db_name>`.`<table_name>` (`id`, `street`, " \
+              "`number`, `letter`, `apartment_nr`,`rooms`, `home_type`, `ownership_type`, `deleted`," \
+              "`probability_deleted`, `updated_at`, `updated_from`) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, " \
+              "%s, %s); "
+        val = (residence['id'],
+               residence['street'],
+               residence['number'],
+               residence['letter'],
+               residence['apartment_nr'],
+               residence['rooms'],
+               residence['home_type'],
+               residence['ownership_type'],
+               residence['deleted'],
+               residence['probability_deleted'],
+               residence['updated_at'][:10],
+               residence['updated_from'])
+
+        mycursor.execute(sql, val)
+        mydb.commit()
+    fetched_data = data['meta_data']['offset'] + data['meta_data']['response_rows']
+    if data['meta_data']['total_nr_records'] <= data['meta_data']['offset'] + data['meta_data']['response_rows']:
+        break
+    i += data['meta_data']['response_rows']
+```
