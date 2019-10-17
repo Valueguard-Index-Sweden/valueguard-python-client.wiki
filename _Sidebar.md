@@ -9,4 +9,4 @@
 
 **Functions**
 
-* [ResidentialRegstry](residentialregstry)
+* [Residential Registry](residential-registry)
