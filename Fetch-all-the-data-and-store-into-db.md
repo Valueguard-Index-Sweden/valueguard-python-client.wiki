@@ -21,7 +21,7 @@ i = 0
 while True:
     data = vgClient.residential_registry(offset=i, limit=limit)
     for residence in data['residences']:
-        sql = "INSERT INTO `<db_name>`.`<table_name>` (`id`, `street`, " \
+        sql = "INSERT INTO `<table_name>` (`id`, `street`, " \
               "`number`, `letter`, `apartment_nr`,`rooms`, `home_type`, `ownership_type`, `deleted`," \
               "`probability_deleted`, `updated_at`, `updated_from`) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, " \
               "%s, %s); "
