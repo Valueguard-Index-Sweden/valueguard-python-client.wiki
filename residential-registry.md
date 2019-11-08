@@ -55,6 +55,8 @@ import valueguard
 vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
+limit=5
+
 print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
     "address":"Vangsbyvägen"
 }))
