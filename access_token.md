@@ -14,7 +14,7 @@ print(vgClient.access_token)
 print(vgClient.refresh_token)
 ```
 
-> The access_token will only be valid for about 1,5h. To refresh the validation time use the [refresh_token](../refresh_token)
+> The access_token will only be valid for about 1,5h. To refresh the validation time use the [refresh_token](refresh_token)
 
 ### This is the same thing as:
 ### POST
