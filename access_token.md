@@ -14,6 +14,8 @@ print(vgClient.access_token)
 print(vgClient.refresh_token)
 ```
 
+> The access_token will only be valid for about 1,5h. After that can you generate a new one by using the [refresh_token](../refresh_token)
+
 ### This is the same thing as:
 ### POST
 > https://api.valueguard.se/oauth/token?client_id=api&grant_type=password&username={USERNAME}&password={PASSWORD}
