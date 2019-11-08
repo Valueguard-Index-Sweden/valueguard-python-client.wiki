@@ -1,5 +1,5 @@
-
-# Import the whole registry
+# Residential Registry
+## Import the whole registry
 
 The code below gives an example of how would you use the client to fetch all the rows.
 ```python
@@ -47,7 +47,7 @@ while True:
     i += data['meta_data']['response_rows']
 ```
 
-# Search in the registry
+## Search in the registry
 
 Example:
 ```
@@ -57,13 +57,93 @@ vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
 print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
-    "address":"Vägen"
+    "address":"Vangsbyvägen"
+}))
+
+print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
+    "address":"Vangsbyvägen 16"
 }))
 ```
-> OBS! Searching for parameteres that you do not have access to will be ignored in the API
 
-# Raw request
+## Field list
+> OBS! You will only be able to fetch the fields that your account have access to.
+
+| Field name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| id | |
+| property_key | |
+| address | |
+| street | |
+| number | |
+| letter | |
+| postal_code | |
+| postal_area | |
+| house_nr | |
+| apartment_nr | |
+| living_space | |
+| apartment_area | |
+| rooms | |
+| floor | |
+| floors | |
+| apartment_category | |
+| kitchen_type | |
+| building_purpose | |
+| sweref99x | |
+| sweref99y | |
+| rt90x | |
+| rt90y | |
+| wgs84lat | |
+| wgs84lon | |
+| construction_year | |
+| owner_id  | |
+| building_type | |
+| type_code | |
+| home_type | |
+| ownership_type | |
+| living_area | |
+| ancillary_area | |
+| standard_points | |
+| plot_area | |
+| tenant_ownership | |
+| error_code | |
+| deleted | |
+| probability_deleted | |
+| area_id | |
+| area_name | |
+| updated_at | |
+| updated_from | |
+
+## Search Criteria fields
+> OBS! Searching for parameteres that you do not have access to will be ignored in the API!
+
+| Field name  | Description |
+| ------------- | ------------- |
+| id | The id of the object | 
+| address | address with postal code | 
+| apartment_area_max | Maximum apartment area | 
+| apartment_area_min | Minimum apartment area | 
+| apartment_category | Category of apartment | 
+| apartment_nr | Appartment number | 
+| area_id | Area’s id | 
+| building_purpose | Building purpose | 
+| construction_year_max | Maximum construction year | 
+| construction_year_min | Minimum construction year | 
+| floor_max | Maximum floor | 
+| floor_min | Minimum floor | 
+| floors_max | Maximum number of floors | 
+| floors_min | Minimum number of floors | 
+| kitchen_type | Kitchen type | 
+| living_space_max | Maximum living space | 
+| living_space_min | Minimum living space | 
+| owner_id | Owner’s id | 
+| postal_area | Postal area | 
+| postal_code | Postal code | 
+| rooms_max | Maximum number of rooms | 
+| rooms_min | Minimum number of rooms | 
+| updated_at_min | Minimum update date | 
+
+## Raw request
 ### GET
-> https://api.valueguard.se/v1/residential/registry?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &address="vägen"...}
+> https://api.valueguard.se/v1/residential/registry?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &address="Vangsbyvägen"...}
 
 
