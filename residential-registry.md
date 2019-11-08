@@ -1,6 +1,7 @@
+
+# Import the whole registry
+
 The code below gives an example of how would you use the client to fetch all the rows.
-
-
 ```python
 import valueguard
 
@@ -44,4 +45,16 @@ while True:
     if data['meta_data']['total_nr_records'] <= data['meta_data']['offset'] + data['meta_data']['response_rows']:
         break
     i += data['meta_data']['response_rows']
+```
+
+# Search in the registry
+
+Example:
+```
+import valueguard
+
+vgClient = valueguard.Client()
+vgClient.authenticate("<username>", "<password>")
+
+
 ```
