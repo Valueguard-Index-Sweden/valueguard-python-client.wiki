@@ -1,4 +1,3 @@
-# Residential Registry
 ## Import the whole registry
 
 The code below gives an example of how would you use the client to fetch all the rows.
