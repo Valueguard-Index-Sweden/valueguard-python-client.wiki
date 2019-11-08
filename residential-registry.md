@@ -56,5 +56,14 @@ import valueguard
 vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
-
+print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
+    "address":"Vägen"
+}))
 ```
+> OBS! Searching for parameteres that you do not have access to will be ignored in the API
+
+# Raw request
+### GET
+> https://api.valueguard.se/v1/residential/registry?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &address="vägen"...}
+
+
