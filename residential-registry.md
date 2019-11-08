@@ -65,7 +65,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 ```
 
 ## Field list
-> OBS! You will only be able to fetch the fields that your account have access to.
+> OBS! You will only be able to fetch the fields that you have access to.
 
 | Field name  | Type | Description |
 | ------------- | ------------- | ------------- |
