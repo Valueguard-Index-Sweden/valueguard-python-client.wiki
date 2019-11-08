@@ -1,13 +1,18 @@
 # Access Token
 
-## Generate token
+## Generate access_token
 Note that the token will be stored inside the client here
-´´´
+```Python
+import valueguard
 
-´´´
-### To print the token
-´´´
-´´´
+vgClient = valueguard.Client()
+vgClient.authenticate("<username>", "<password>")
+```
+### To print the access_token and refresh_token
+```Python
+print(vgClient.access_token)
+print(vgClient.refresh_token)
+```
 
 ### This is the same thing as:
 ### POST
