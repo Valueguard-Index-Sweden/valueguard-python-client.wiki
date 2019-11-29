@@ -10,3 +10,4 @@
 **Functions**
 
 * [Residential Registry](residential-registry)
+* [Residential Registry Valuations](residential-registry-valuations)
