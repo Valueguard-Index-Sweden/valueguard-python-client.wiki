@@ -57,50 +57,49 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 ## Field list
 > OBS! You will only get update with fields that you have access to.
 
-| Field name  | Type | Description |
-| ------------- | ------------- | ------------- |
-| id | |
-| property_key | |
-| address | |
-| street | |
-| number | |
-| letter | |
-| postal_code | |
-| postal_area | |
-| house_nr | |
-| apartment_nr | |
-| living_space | |
-| apartment_area | |
-| rooms | |
-| floor | |
-| floors | |
-| apartment_category | |
-| kitchen_type | |
-| building_purpose | |
-| sweref99x | |
-| sweref99y | |
-| rt90x | |
-| rt90y | |
-| wgs84lat | |
-| wgs84lon | |
-| construction_year | |
-| owner_id  | |
-| building_type | |
-| type_code | |
-| home_type | |
-| ownership_type | |
-| living_area | |
-| ancillary_area | |
-| standard_points | |
-| plot_area | |
-| tenant_ownership | |
-| error_code | |
-| deleted | |
-| probability_deleted | |
-| area_id | |
-| area_name | |
-| updated_at | |
-| updated_from | |
+| Field name  | Type | Example | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| id | varchar(255) | 481515 |
+| property_key | int(8) | 170053749 |
+| address | varchar(60) | 1:a villagatan 1, 65341 |
+| street | varchar(60) | 1:a villagatan |
+| number | varchar(10) | 1 |
+| letter | char(5) | A |
+| postal_code | varchar(7) | 65341 |
+| postal_area | varchar(40) | Karlstad |
+| house_nr | mediumint(5) | 1 |
+| apartment_nr | smallint(4) | 1101 |
+| living_space | double | 137 |
+| apartment_area | smallint(4) | 137 |
+| rooms | double | 5 |
+| floor | double | 2 |
+| floors | double | 2 |
+| apartment_category | tinyint(2) | 1 |
+| kitchen_type | tinyint(2) | 1 |
+| building_purpose | tinyint(2) | 1 |
+| sweref99x | int(7) | 6583373 |
+| sweref99y | int(7) | 413689 |
+| rt90x | double | 6586700 |
+| rt90y | double | 1367905 |
+| wgs84lat | double | 59.3801951334688 |
+| wgs84lon | double | 13.4808053113366 |
+| construction_year | smallint(4) | 1920 |
+| owner_id  | char(11) | 769613-3375 |
+| building_type | tinyint(2) | 33 |
+| type_code | smallint(3) | 320 |
+| home_type | varchar(20) | lägenhet |
+| ownership_type | varchar(30) | bostadsrätt |
+| living_area | smallint(5) | 130 |
+| ancillary_area | smallint(5) | 40 |
+| standard_points | tinyint(2) | 32 |
+| plot_area | int(9) | 896 |
+| error_code | tinyint(1) | 0 |
+| deleted | tinyint(1) | 0 |
+| probability_deleted | decimal(3,2) | 0.00 |
+| area_id | int(9) | 7850 |
+| area_name | varchar(60) | Karlstad_Romstad/Strand |
+| updated_at | timestamp | 2016-06-19 00:00:00 |
+| updated_from | varchar(60) | public_data |
 
 ## Search Criteria fields
 | Field name  | Description |
