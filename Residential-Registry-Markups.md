@@ -44,7 +44,6 @@ while True:
     data = vgClient.residential_registry_markups(offset=i, limit=limit,
                                                      search_criteria={"updated_at_min": update_at_min})
     for markup_data in data['residences']:
-        markup_data_id = markup_data['id']
         sql_fields_list = ""
         sql_val_prep = ""
         val = []
