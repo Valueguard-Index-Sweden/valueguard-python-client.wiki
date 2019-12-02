@@ -68,7 +68,7 @@ while True:
 ## Search in markups
 
 Example:
-```
+```python
 import valueguard
 
 vgClient = valueguard.Client()
