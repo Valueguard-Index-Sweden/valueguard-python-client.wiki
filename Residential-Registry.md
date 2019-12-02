@@ -1,6 +1,6 @@
 ## Import the whole registry
 
-The code below gives an example of how would you use the client to fetch all the rows.
+The code below gives an example of how to use the client to fetch the whole registry.
 ```python
 import valueguard
 
@@ -145,6 +145,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 
 ## Raw request
 ### GET
-> https://api.valueguard.se/v1/residential/registry?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &address="Vangsbyvägen"...}
-
+```bash 
+curl https://api.valueguard.se/v1/residential/registry?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &address="Vangsbyvägen"...}
+```
 
