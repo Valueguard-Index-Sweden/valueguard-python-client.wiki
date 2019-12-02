@@ -151,15 +151,15 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | probability_deleted | decimal(3,2) | 0.00 |
 | area_id | int(9) | 7850 |
 | area_name | varchar(60) | Karlstad_Romstad/Strand |
-| updated_at | timestamp | 2016-06-19 00:00:00 |
+| updated_at | varchar(10) | 2016-06-19|
 | updated_from | varchar(60) | public_data |
 
 ## Search Criteria fields
-| Field name  | Description |
-| ------------- | ------------- |
-| id | The id of the object | 
-| updated_at_max | Maximum update date | 
-| updated_at_min | Minimum update date | 
+| Field name  |   Example | Description |
+| ------------- | ------------- | ------------- |
+| id | 1234 |  The id of the object | 
+| updated_at_max | 2019-10-01 | Maximum update date | 
+| updated_at_min | 1995-03-19 | Minimum update date | 
 
 ## Raw request
 ```
