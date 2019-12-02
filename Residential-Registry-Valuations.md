@@ -85,12 +85,12 @@ print (vgClient.residential_registry_valuations(offset=0, limit=1, search_criter
 
 ## Field list
 
-| Field name  | Type | Description |
-| ------------- | ------------- | ------------- |
-| id | |  The id of the object
-| valuation_date | |
-| value | |
-| quality | |
+| Field name  | Type |  Example | Description |
+| ------------- | ------------- | ------------- |  ------------- |
+| id | varchar(255) | 1234 |   The id of the object
+| valuation_date | varchar(10)| 2018-02-13 | Date of valuation
+| value | int(11) | 1234 | Valuation in SEK
+| quality | tinyiny(1) | 4 | Quality of valuations
 
 ## Search Criteria fields
 
