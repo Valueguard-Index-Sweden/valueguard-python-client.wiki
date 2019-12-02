@@ -49,7 +49,7 @@ print (vgClient.residential_registry_valuations(offset=0, limit=1, search_criter
 }))
 ```
 
-## response example 
+## Response example 
 
 ```json
 {
