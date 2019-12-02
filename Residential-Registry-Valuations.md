@@ -37,7 +37,7 @@ while True:
 ## Search by id
 
 Example:
-```
+```python
 import valueguard
 
 vgClient = valueguard.Client()
