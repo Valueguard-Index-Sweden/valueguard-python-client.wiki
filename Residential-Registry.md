@@ -46,6 +46,17 @@ while True:
     i += data['meta_data']['response_rows']
 ```
 
+## Get updates since date in the registry 
+example:
+```
+import valueguard
+
+vgClient = valueguard.Client()
+vgClient.authenticate("<username>", "<password>")
+
+TODO
+```
+
 ## Search in the registry
 
 Example:
