@@ -94,7 +94,7 @@ while True:
 ## Search in the registry
 
 Example:
-```
+```python
 import valueguard
 
 vgClient = valueguard.Client()
