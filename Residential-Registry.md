@@ -46,7 +46,8 @@ while True:
     i += data['meta_data']['response_rows']
 ```
 
-## Get updates since date in the registry 
+## Delta-update 
+Only download updates since date 
 example:
 ```
 import valueguard
