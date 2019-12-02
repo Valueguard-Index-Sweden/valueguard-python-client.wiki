@@ -49,7 +49,7 @@ while True:
 ## Delta-update 
 Only download updates since date 
 example:
-```
+```python
 import valueguard
 
 vgClient = valueguard.Client()
