@@ -15,8 +15,9 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
+```
 
-
+```
 ## Import all markups from date
 
 The code below gives an example of how would you use the client to fetch all markups.
