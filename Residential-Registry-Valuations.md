@@ -1,6 +1,6 @@
 ## Import all valuations
 
-The code below gives an example of how would you use the client to fetch all the rows.
+The code below gives an example of how to use the client to fetch all the valuations.
 ```python
 import valueguard
 
