@@ -35,7 +35,35 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
+update_at_min = "2018-02-11"
 
+
+limit = 20000
+i = 0
+while True:
+    data = vgClient.residential_registry_markups(offset=i, limit=limit,
+                                                     search_criteria={"updated_at_min": update_at_min})
+    for markup_data in data['residences']:
+        markup_data_id = markup_data['id']
+        sql_fields_list = ""
+        sql_val_prep = ""
+        val = []
+        for field_to_update in markup_data:
+            val.append(markup_data[field_to_update])
+            if sql_fields_list == "":
+                sql_fields_list = "(" + field_to_update
+                sql_val_prep = "(%s"
+            else:
+                sql_fields_list += "," + field_to_update
+                sql_val_prep += ",%s"
+        sql_fields_list += ")"
+        sql_val_prep += ")"
+        sql = "insert into <database_table> " + sql_fields_list + " VALUES " + sql_val_prep + ";"
+        mycursor.execute(sql, val)
+        mydb.commit()
+    if data['meta_data']['total_nr_records'] <= data['meta_data']['offset'] + data['meta_data']['response_rows']:
+        break
+    i += data['meta_data']['response_rows']
 ```
 
 ## Search in markups
