@@ -77,11 +77,11 @@ print (vgClient.residential_registry_valuations(offset=0, limit=1, search_criter
 ## Quality
 | Quality | Description |
 | ------------- | ------------- |
-| 5 | |
+| 5 | High accuracy |
 | 4 | |
 | 3 | |
 | 2 | |
-| 1 | |
+| 1 | Low accuracy |
 
 ## Field list
 
