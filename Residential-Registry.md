@@ -115,7 +115,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | updated_from | |
 
 ## Search Criteria fields
-> OBS! Searching for parameteres that you do not have access to will be ignored in the API!
+> OBS! Searching for parameters that you do not have access to will be ignored in the API!
 
 | Field name  | Description |
 | ------------- | ------------- |
