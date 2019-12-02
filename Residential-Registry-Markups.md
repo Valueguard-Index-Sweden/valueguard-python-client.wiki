@@ -17,9 +17,8 @@ mycursor = mydb.cursor()
 
 ```
 
-```
-## Import all markups from date
 
+## Import all markups from date
 The code below gives an example of how would you use the client to fetch all markups.
 ```python
 import valueguard
