@@ -101,6 +101,8 @@ print (vgClient.residential_registry_valuations(offset=0, limit=1, search_criter
 
 ## Raw request
 ### GET
-> https://api.valueguard.se/v1/residential/registry/valuations?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &id="123"...}
+
+```bash
+curl https://api.valueguard.se/v1/residential/registry/valuations?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &id="123"...} ```
 
 
