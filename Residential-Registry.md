@@ -1,4 +1,4 @@
-## Import the whole registry
+## Import the whole registry to MySQL-database
 
 The code below gives an example of how to use the client to fetch the whole registry.
 ```python
