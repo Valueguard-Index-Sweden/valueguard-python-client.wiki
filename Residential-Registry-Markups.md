@@ -1,5 +1,5 @@
 ## Update the residential registry data
-The code below gives an example of how would you use the client to fetch all markups.
+The code below gives an example of how you would use the client to fetch all markups.
 ```python
 import valueguard
 
