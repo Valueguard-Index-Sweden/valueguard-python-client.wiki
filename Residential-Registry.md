@@ -161,31 +161,31 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 ## Search Criteria fields
 > OBS! Searching for parameters that you do not have access to will be ignored in the API!
 
-| Field name  | Description |
-| ------------- | ------------- |
-| id | The id of the object | 
-| address | address with postal code | 
-| apartment_area_max | Maximum apartment area | 
-| apartment_area_min | Minimum apartment area | 
-| apartment_category | Category of apartment | 
-| apartment_nr | Appartment number | 
-| area_id | Area’s id | 
-| building_purpose | Building purpose | 
-| construction_year_max | Maximum construction year | 
-| construction_year_min | Minimum construction year | 
-| floor_max | Maximum floor | 
-| floor_min | Minimum floor | 
-| floors_max | Maximum number of floors | 
-| floors_min | Minimum number of floors | 
-| kitchen_type | Kitchen type | 
-| living_space_max | Maximum living space | 
-| living_space_min | Minimum living space | 
-| owner_id | Owner’s id | 
-| postal_area | Postal area | 
-| postal_code | Postal code | 
-| rooms_max | Maximum number of rooms | 
-| rooms_min | Minimum number of rooms | 
-| updated_at_min | Minimum update date | 
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| id | The id of the object | 481515 |
+| address | address with postal code | 1:a villagatan 1, 65341 |
+| apartment_area_max | Maximum apartment area | 200 |
+| apartment_area_min | Minimum apartment area | 80 |
+| apartment_category | Category of apartment | 4 |
+| apartment_nr | Appartment number | 901 |
+| area_id | Area’s id | 5920 |
+| building_purpose | Building purpose | 1 |
+| construction_year_max | Maximum construction year | 2000 |
+| construction_year_min | Minimum construction year | 1960 |
+| floor_max | Maximum floor | 3 |
+| floor_min | Minimum floor | 2 |
+| floors_max | Maximum number of floors | 8 |
+| floors_min | Minimum number of floors | 6 |
+| kitchen_type | Kitchen type | 3 |
+| living_space_max | Maximum living space | 210 |
+| living_space_min | Minimum living space | 85 |
+| owner_id | Owner’s id | 782600-0312 |
+| postal_area | Postal area | Borlänge |
+| postal_code | Postal code | 78436 |
+| rooms_max | Maximum number of rooms | 5 |
+| rooms_min | Minimum number of rooms | 2 |
+| updated_at_min | Minimum update date | 2016-08-10 |
 
 ## Raw request
 ### GET
