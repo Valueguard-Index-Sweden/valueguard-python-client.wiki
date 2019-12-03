@@ -155,7 +155,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | probability_deleted | decimal(3,2) | 0.00 |
 | area_id | int(9) | 7850 |
 | area_name | varchar(60) | Karlstad_Romstad/Strand |
-| updated_at | timestamp | 2016-06-19 00:00:00 |
+| updated_at | varchar(10) | 2016-06-19 |
 | updated_from | varchar(60) | public_data |
 
 ## Search Criteria fields
