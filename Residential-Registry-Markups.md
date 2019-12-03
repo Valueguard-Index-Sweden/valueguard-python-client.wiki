@@ -1,6 +1,7 @@
 ## Update the residential registry data
 The code below gives an example of how you would use the client to fetch all markups.
 ```python
+import mysql.connector 
 import valueguard
 
 vgClient = valueguard.Client()
@@ -47,6 +48,7 @@ while True:
 ## Import all markups from date
 The code below gives an example of how would you use the client to fetch all markups.
 ```python
+import mysql.connector 
 import valueguard
 
 vgClient = valueguard.Client()
