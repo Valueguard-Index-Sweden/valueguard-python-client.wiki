@@ -2,6 +2,7 @@
 
 The code below gives an example of how to use the client to fetch the whole registry.
 ```python
+import mysql.connector 
 import valueguard
 
 vgClient = valueguard.Client()
@@ -50,6 +51,7 @@ while True:
 Only download updates since date 
 example:
 ```python
+import mysql.connector 
 import valueguard
 
 vgClient = valueguard.Client()
