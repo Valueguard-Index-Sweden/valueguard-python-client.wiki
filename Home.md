@@ -1,1 +1,1 @@
-Welcome to the valueguard-python-client wiki!
+Welcome to the Valueguard Python client wiki!
