@@ -47,52 +47,6 @@ while True:
     i += data['meta_data']['response_rows']
 ```
 
-## Delta-update 
-Only download updates since date 
-example:
-```python
-import mysql.connector 
-import valueguard
-
-vgClient = valueguard.Client()
-vgClient.authenticate("<username>", "<password>")
-limit = 20000
-i = 0
-
-sql = """
-REPLACE INTO `<table_name>` 
-(`id`, `street`, `number`, `letter`, `apartment_nr`,`rooms`, `home_type`, `ownership_type`,
- `deleted`, `probability_deleted`, `updated_at`, `updated_from`) 
- VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s); 
-      """
-print(datetime.datetime.now())
-while True:
-    data = vgClient.residential_registry(offset=i, limit=limit, search_criteria={
-        "updated_at_min": "2018-01-01"
-    })
-    for residence in data['residences']:
-        val = (residence['id'],
-               residence['street'],
-               residence['number'],
-               residence['letter'],
-               residence['apartment_nr'],
-               residence['rooms'],
-               residence['home_type'],
-               residence['ownership_type'],
-               residence['deleted'],
-               residence['probability_deleted'],
-               residence['updated_at'],
-               residence['updated_from'])
-        mycursor.execute(sql, val)
-        mydb.commit()
-    fetched_data = data['meta_data']['offset'] + data['meta_data']['response_rows']
-    print("fetched data: " + str(fetched_data))
-    if data['meta_data']['total_nr_records'] <= data['meta_data']['offset'] + data['meta_data']['response_rows']:
-        break
-    i += data['meta_data']['response_rows']
-
-```
-
 ## Search in the registry
 
 Example:
