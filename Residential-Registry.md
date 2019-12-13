@@ -108,7 +108,7 @@ while True:
     if data['meta_data']['total_nr_records'] <= data['meta_data']['offset'] + data['meta_data']['response_rows']:
         break
     i += data['meta_data']['response_rows']
-
+```
 ## Field list
 > OBS! You will only be able to fetch the fields that you have access to.
 
