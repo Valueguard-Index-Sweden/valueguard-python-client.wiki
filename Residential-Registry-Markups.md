@@ -154,7 +154,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | area_id | int(9) | 7850 |
 | area_name | varchar(60) | Karlstad_Romstad/Strand |
 | updated_at | varchar(10) | 2016-06-19|
-| updated_from | varchar(60) | public_data |
+| updated_from | varchar(60) | public_data | Designates the source of an update. Available are: public_data = official update from Lantmäteriet, private_user = update from someone who manually writes us to inform us of an error(usually resident), ads = update originating in a broker ad for this object,  sales = update originating in sales data, hitta.se = update where a user at hitta.se sends in corrections through that website
 
 ## Search Criteria fields
 | Field name  |   Example | Description |
