@@ -166,8 +166,8 @@ sales | update originating in sales data
  hitta.se | update where a user at hitta.se sends in corrections through that website
 
 ## How to see if an object is deleted
-- The field "deleted" is a dummy that is 1 when a residence no longer exists
-- The field "probability_deleted" is the probability that this residence no longer exists when we are unsure. For example, a piece of property which previously had 5 homes may have been rearranged  in a way that 4 of the previous homes no longer exists but we do not know which home still exists. In such a case, all five homes will have 0.80 (4/5) in this field.
+- The field "deleted" is a boolean that is 1 when a residence no longer exists
+- The field "probability_deleted" is the probability that this residence no longer exists when we are unsure. For example, a piece of property which previously had 5 homes may have been rearranged  in a way that 4 of the previous homes no longer exists but we do not know which home still exists. In such a case, all five homes will have 0.80 (4/5 deleted) in this field.
 
 ## How to use updated_at to get only updates
 We recommend that you set update_at_min to the latest date you have data from. That way you will get all changes since then. Do not put the date when you get a notification from Valueguard that new updates are available since this update may include changes entered between this update and the last one.
