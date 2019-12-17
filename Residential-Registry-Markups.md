@@ -167,7 +167,7 @@ sales | update originating in sales data
 
 ## How to see if an object is deleted
 - The field "deleted" is a dummy that is 1 when a residence no longer exists
-- The field "probability_deleted" is the probability that this residence no longer exists when we are unsure. For example, a piece of property which previously had 5 homes may have been rearranged  in a way that 4 of the previous homes no longer exists but we do not know which home still exists. In such a case, all four homes will have 0.20 (1/5) in this field.
+- The field "probability_deleted" is the probability that this residence no longer exists when we are unsure. For example, a piece of property which previously had 5 homes may have been rearranged  in a way that 4 of the previous homes no longer exists but we do not know which home still exists. In such a case, all five homes will have 0.80 (4/5) in this field.
 
 ## Search Criteria fields
 | Field name  |   Example | Description |
