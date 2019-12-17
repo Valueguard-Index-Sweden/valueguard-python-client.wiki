@@ -156,7 +156,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | updated_at | varchar(10) | 2016-06-19|
 | updated_from | varchar(60) | public_data | Designates the source of an update
 
-## Update from (data sources)
+## Updated_from (data sources)
 | name  |  Description |
 | ----------- | ---------
  public_data |official update from Lantmäteriet
@@ -164,6 +164,10 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
  ads | update originating in a broker ad for this object
 sales | update originating in sales data
  hitta.se | update where a user at hitta.se sends in corrections through that website
+
+## How to see if an object is deleted
+- The field "deleted" is a dummy that is 1 when a residence no longer exists
+- The field "probability_deleted" is the percentage change that this residence no longer exists when we are unsure. For example, a piece of property which previously had 5 homes may have been rearranged  in a way that 4 of the previous homes no longer exists but we do not know which home still exists. In such a case, all four homes will have 0.20 (1/5) in this field.
 
 ## Search Criteria fields
 | Field name  |   Example | Description |
