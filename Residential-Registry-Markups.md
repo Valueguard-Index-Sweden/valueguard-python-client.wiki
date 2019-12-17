@@ -160,10 +160,11 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | name  |  Description |
 | ----------- | ---------
  public_data |official update from Lantmäteriet
- private_user | update from someone who manually writes us to inform us of an error(usually resident)
+ private_user | update from someone who manually writes us to inform us of an error (usually resident)
  ads | update originating in a broker ad for this object
 sales | update originating in sales data
  hitta.se | update where a user at hitta.se sends in corrections through that website
+
 ## Search Criteria fields
 | Field name  |   Example | Description |
 | ------------- | ------------- | ------------- |
