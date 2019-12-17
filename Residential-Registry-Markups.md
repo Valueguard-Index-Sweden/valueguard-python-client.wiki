@@ -149,7 +149,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | standard_points | tinyint(2) | 32 |
 | plot_area | int(9) | 896 |
 | error_code | tinyint(1) | 0 |
-| deleted | tinyint(1) | 0 | dummy for whether it still exists
+| deleted | tinyint(1) | 0 | boolean for whether it still exists
 | probability_deleted | decimal(3,2) | 0.00 | percentage that it no longer exists
 | area_id | int(9) | 7850 |
 | area_name | varchar(60) | Karlstad_Romstad/Strand |
