@@ -104,7 +104,7 @@ vgClient.authenticate("<username>", "<password>")
 
 limit=1
 
-print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
+print (vgClient.residential_registry_markups(offset=0, limit=limit, search_criteria={
     "id":"324312"
 }))
 ```
