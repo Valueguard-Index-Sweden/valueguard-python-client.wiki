@@ -3,4 +3,4 @@
 * We are missing the year built on **9** percent of houses (2-4 percent missing for houses built 1980 and earlier) and **30** percent of apartments, a total of **22** percent of all homes
 * We update the registry every quarter
 * The registry is complete with numer of rooms and kitchen type for apartments
-* The matching percentage of sold homes to the registry is 94.3 percent for sales within the last 12 months and 97.5 percent for all older sales
+* The matching percentage of sold homes to the registry is **94.3** percent for sales within the last 12 months and **97.5** percent for all older sales
