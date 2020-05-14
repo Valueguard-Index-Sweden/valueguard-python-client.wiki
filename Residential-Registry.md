@@ -87,7 +87,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | rooms | double | 5 |
 | floor | double | 2 |
 | floors | double | 2 |
-| apartment_category | tinyint(2) | 1 |
+| apartment_category | tinyint(2) | 1 | 
 | kitchen_type | tinyint(2) | 1 |
 | building_purpose | tinyint(2) | 1 |
 | sweref99x | int(7) | 6583373 |
@@ -107,12 +107,12 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | standard_points | tinyint(2) | 32 |
 | plot_area | int(9) | 896 |
 | error_code | tinyint(1) | 0 |
-| deleted | tinyint(1) | 0 |
-| probability_deleted | decimal(3,2) | 0.00 |
-| area_id | int(9) | 7850 |
-| area_name | varchar(60) | Karlstad_Romstad/Strand |
-| updated_at | varchar(10) | 2016-06-19 |
-| updated_from | varchar(60) | public_data |
+| deleted | tinyint(1) | 0 | if 1 it does not exist anymore
+| probability_deleted | decimal(3,2) | 0.00 | sometimes we know 3/4 out of a group of homes are deleted, but we do not know which 3. Then all get 0.75 here
+| area_id | int(9) | 7850 | id for area_name
+| area_name | varchar(60) | Karlstad_Romstad/Strand | Valueguard's own neighbourhood definitions
+| updated_at | varchar(10) | 2016-06-19 | 
+| updated_from | varchar(60) | public_data | designates the source
 
 ## Search Criteria fields
 > OBS! Searching for parameters that you do not have access to will be ignored in the API!
