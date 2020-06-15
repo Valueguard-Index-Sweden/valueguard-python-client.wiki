@@ -1,9 +1,8 @@
 ## Test user
-
-Username: api_test
-
-Password: t3zt!d4G
-
+```python
+username="api_test"
+password="t3zt!d4G"
+```
 The account is limited to results from the area of Ronneby.
 
 ## Import the whole registry to MySQL-database
