@@ -1,7 +1,7 @@
 ## Test Account
 
-We have a free test account that you could use to access our api. 
-If you want it please sent an e-mail to info@valueguard.se
+We have a free test account that you could use to access our api. \n
+If you want to use it please sent an e-mail to info@valueguard.se
 
 ## Import the whole registry to MySQL-database
 
