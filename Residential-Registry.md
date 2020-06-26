@@ -117,7 +117,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | area_id | int(9) | 7850 | id for area_name
 | area_name | varchar(60) | Karlstad_Romstad/Strand | Valueguard's own neighbourhood definitions
 | updated_at | varchar(10) | 2016-06-19 | latest date of update from the sources. From ads: ad date, hitta.se: update date with bank-id, private_user: date for register in system, public_data: date for delivery from LM, sales: contract date
-| updated_from | varchar(60) | public_data | designates the source: ads, hitta.se, private_user, public_data, sales
+| updated_from | varchar(60) | public_data | designates the source of an update: ads, hitta.se, private_user, public_data, sales
 
 ## Search Criteria fields
 > OBS! Searching for parameters that you do not have access to will be ignored in the API!
