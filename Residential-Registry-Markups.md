@@ -114,47 +114,47 @@ print (vgClient.residential_registry_markups(offset=0, limit=limit, search_crite
 
 | Field name  | Type | Example | Description |
 | ------------- | ------------- | ------------- | ------------- |
-| id | varchar(255) | 481515 |
-| property_key | int(8) | 170053749 |
-| address | varchar(60) | 1:a villagatan 1, 65341 |
-| street | varchar(60) | 1:a villagatan |
-| number | varchar(10) | 1 |
-| letter | char(5) | A |
-| postal_code | varchar(7) | 65341 |
-| postal_area | varchar(40) | Karlstad |
-| house_nr | mediumint(5) | 1 |
-| apartment_nr | smallint(4) | 1101 |
-| living_space | double | 137 |
-| apartment_area | smallint(4) | 137 |
-| rooms | double | 5 |
-| floor | double | 2 |
-| floors | double | 2 |
-| apartment_category | tinyint(2) | 1 |
-| kitchen_type | tinyint(2) | 1 |
-| building_purpose | tinyint(2) | 1 |
-| sweref99x | int(7) | 6583373 |
-| sweref99y | int(7) | 413689 |
-| rt90x | double | 6586700 |
-| rt90y | double | 1367905 |
-| wgs84lat | double | 59.3801951334688 |
-| wgs84lon | double | 13.4808053113366 |
-| construction_year | smallint(4) | 1920 |
-| owner_id  | char(11) | 769613-3375 |
-| building_type | tinyint(2) | 33 |
-| type_code | smallint(3) | 320 |
-| home_type | varchar(20) | lägenhet |
-| ownership_type | varchar(30) | bostadsrätt |
-| living_area | smallint(5) | 130 |
-| ancillary_area | smallint(5) | 40 |
-| standard_points | tinyint(2) | 32 |
-| plot_area | int(9) | 896 |
-| error_code | tinyint(1) | 0 |
+| id | varchar(255) | 481515 | unique id (serial number) for all residences, source: Valueguard
+| property_key | int(8) | 170053749 | unique id for all properties, source: Fastighetsregistret LMV
+| address | varchar(60) | 1:a villagatan 1, 65341 | address of the residence (street, nr, letter, postal code, postal area)
+| street | varchar(60) | 1:a villagatan | street name in address, source: Fastighetsregistret LMV
+| number | varchar(10) | 1 | number of the street in address
+| letter | char(5) | A | letter of the street in address
+| postal_code | varchar(7) | 65341 | postal code
+| postal_area | varchar(40) | Karlstad | postal area
+| house_nr | mediumint(5) | 1 | unique number on every house belonging to the same property
+| apartment_nr | smallint(4) | 1101 | unique number on every apartment at the same address
+| living_space | double | 137 | area of residence (only for houses), source: Lägenhetsregistret washed with Fastighetsregistret LMV
+| apartment_area | smallint(4) | 137 | area of residence (all home types), source: Lägenhetsregistret LMV
+| rooms | double | 5 | number of rooms for areas above 7sqm, excluding kitchen and bathroom (not available for houses)
+| floor | double | 2 | the floor of the residence
+| floors | double | 2 | the highest floor on the address
+| apartment_category | tinyint(2) | 1 | 1 = ordinary apartment, 2 = special apartment customized for elderly or disabled, 3 = student residence, 4 = other special residence, 9 = missing 
+| kitchen_type | tinyint(2) | 1 | 1 = kitchen, 2 = kitchenette, 3 = kitchen cabinet, 4 = no kitchen equipment, 9 = unknown
+| building_purpose | tinyint(2) | 1 | 1 = home, 2 = industry, 3 = society, 4 = organization, 5 = business building, 6 = complement buildning, 7 = other buildning
+| sweref99x | int(7) | 6583373 | X-coordinate (longitude) from SWEREF; a Swedish positioning system by LMV used from 2007
+| sweref99y | int(7) | 413689 | Y-coordinate (latitude) from SWEREF; a Swedish positioning system by LMV used from 2007
+| rt90x | double | 6586700 | X-coordinate (longitude) from RT90; a Swedish positioning system by LMV used before 2007
+| rt90y | double | 1367905 | Y-coordinate (latitude) from RT90; a Swedish positioning system by LMV used before 2007
+| wgs84lat | double | 59.3801951334688 | Y-coordinate (latitude) from WGS84; a global positioning system
+| wgs84lon | double | 13.4808053113366 | X-coordinate (longitude) from WGS84; a global positioning system
+| construction_year | smallint(4) | 1920 | building year
+| owner_id  | char(11) | 769613-3375 | organizational number
+| building_type | tinyint(2) | 33 | -1 = missing, 1 = bathhouse, 2 = fire station, 3 = bus station, 4 = distribution building, 5 = veterinary, 6 = army, 7 = health care center, 8 = university, 9 = ice rink, 10 = railway station, 11 = municipality building, 12 = correctional institution, 13 = cultural building, 14 = police station, 15 = treatment plant, 16 = riding area, 17 = community, 18 = hospital, 19 = school, 20 = sports area, 21 = university, 22 = water treatment plant, 24 = multi arena, 30 = detached house, 31 = terrace house, 32 = row house, 33 = block of apartments, 35 = house with several apartments, 40 = other production industry, 41 = gas turbine facility, 42 = hotel for industries, 43 = chemical industry, 44 = condensing plant, 45 = nuclear plant, 46 = food industry, 47 = metal- or machine industry, 48 = textile industry, 49 = wood industry, 50 = hydroelectric plant, 51 = windmills, 52 = heating plant, 53 = other industry building, 99 = unspecified
+| type_code | smallint(3) | 320 | 113 = farm unit (building value < 50000 SEK), 120 = farm unit (built-up), 213 = house (building value < 50000 SEK), 220 = house (built-up), 221* = house (cottege), 222* = house (3 or more residence buildnings), 320 = rental (residences), 321 = rental (residences & local places), 325 = rental (local places), 823 = special unit. * = type code ended in 2015 but is in the register. These are the codes for number of residences of 10000 or more. Complete list can be found at the Swedish Tax Agency.
+| home_type | varchar(20) | lägenhet | the different types of residence are divided into: row house, apartment, terrace house, house, farm, other houses, other farms, unknown
+| ownership_type | varchar(30) | bostadsrätt | the different types of ownership are divided into: property rights, co-operative apartment, rented apartment, unknown
+| living_area | smallint(5) | 130 | area of residence, source: Fastighetsregistret LMV
+| ancillary_area | smallint(5) | 40 | ancillary area, not part of the primary building area
+| standard_points | tinyint(2) | 32 | a number between 0-59 based on assessed value measuring the condition of the residence, higher number represents better condition (not available for co-operative apartments)
+| plot_area | int(9) | 896 | area of the plot belonging to the residence
+| error_code | tinyint(1) | 0 | 1 = suspected error in data, 0 = no suspected error in data
 | deleted | tinyint(1) | 0 | 0 = not deleted, 1 = deleted, 2 = maybe deleted (see probablity_deleted)
 | probability_deleted | decimal(3,2) | 0.00 | percentage that it no longer exists
-| area_id | int(9) | 7850 |
-| area_name | varchar(60) | Karlstad_Romstad/Strand |
-| updated_at | varchar(10) | 2016-06-19|
-| updated_from | varchar(60) | public_data | Designates the source of an update
+| area_id | int(9) | 7850 | id for area_name
+| area_name | varchar(60) | Karlstad_Romstad/Strand | Valueguard's own definitions
+| updated_at | varchar(10) | 2016-06-19| latest date of update from the sources. From ads: ad date, hitta.se: update date with bank-id, private_user: date for register in system, public_data: date for delivery from LM, sales: contract date
+| updated_from | varchar(60) | public_data | designates the source of an update, the different sources: ads, hitta.se, private_user, public_data, sales
 
 ## Updated_from (data sources)
 | name  |  Description |
