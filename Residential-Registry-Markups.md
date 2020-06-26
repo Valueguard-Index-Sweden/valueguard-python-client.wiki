@@ -152,7 +152,7 @@ print (vgClient.residential_registry_markups(offset=0, limit=limit, search_crite
 | deleted | tinyint(1) | 0 | 0 = not deleted, 1 = deleted, 2 = maybe deleted (see probablity_deleted)
 | probability_deleted | decimal(3,2) | 0.00 | percentage that it no longer exists
 | area_id | int(9) | 7850 | id for area_name
-| area_name | varchar(60) | Karlstad_Romstad/Strand | Valueguard's own definitions
+| area_name | varchar(60) | Karlstad_Romstad/Strand | Valueguard's own neighbourhood definitions
 | updated_at | varchar(10) | 2016-06-19| latest date of update from the sources. From ads: ad date, hitta.se: update date with bank-id, private_user: date for register in system, public_data: date for delivery from LM, sales: contract date
 | updated_from | varchar(60) | public_data | designates the source of an update, the different sources: ads, hitta.se, private_user, public_data, sales
 
