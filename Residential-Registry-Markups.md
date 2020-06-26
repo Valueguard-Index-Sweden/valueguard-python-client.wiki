@@ -114,9 +114,9 @@ print (vgClient.residential_registry_markups(offset=0, limit=limit, search_crite
 
 | Field name  | Type | Example | Description |
 | ------------- | ------------- | ------------- | ------------- |
-| id | varchar(255) | 481515 | unique id (serial number) for all residences, source: Valueguard
-| property_key | int(8) | 170053749 | unique id for all properties, source: Fastighetsregistret LMV
-| address | varchar(60) | 1:a villagatan 1, 65341 | address of the residence (street, nr, letter, postal code, postal area), source: Fastighetsregistret LMV
+| id | varchar(255) | 481515 | unique id (serial number) for all residences <br> source: Valueguard
+| property_key | int(8) | 170053749 | unique id for all properties <br> source: Fastighetsregistret LMV
+| address | varchar(60) | 1:a villagatan 1, 65341 | address of the residence (street, nr, letter, postal code, postal area) <br> source: Fastighetsregistret LMV
 | street | varchar(60) | 1:a villagatan | street name in address
 | number | varchar(10) | 1 | number of the street in address
 | letter | char(5) | A | letter of the street in address
@@ -124,39 +124,39 @@ print (vgClient.residential_registry_markups(offset=0, limit=limit, search_crite
 | postal_area | varchar(40) | Karlstad | postal area
 | house_nr | mediumint(5) | 1 | unique number on every house belonging to the same property
 | apartment_nr | smallint(4) | 1101 | unique number on every apartment at the same address
-| living_space | double | 137 | area of residence (only for houses), source: Lägenhetsregistret washed with Fastighetsregistret LMV
-| apartment_area | smallint(4) | 137 | area of residence (all home types), source: Lägenhetsregistret LMV
+| living_space | double | 137 | area of residence (only for houses) <br> source: Lägenhetsregistret washed with Fastighetsregistret LMV
+| apartment_area | smallint(4) | 137 | area of residence (all home types) <br> source: Lägenhetsregistret LMV
 | rooms | double | 5 | number of rooms for areas above 7sqm, excluding kitchen and bathroom (not available for houses)
 | floor | double | 2 | the floor of the residence
 | floors | double | 2 | the highest floor on the address
-| apartment_category | tinyint(2) | 1 | 1 = ordinary apartment, 2 = special apartment customized for elderly or disabled, 3 = student residence, 4 = other special residence, 9 = missing 
-| kitchen_type | tinyint(2) | 1 | 1 = kitchen, 2 = kitchenette, 3 = kitchen cabinet, 4 = no kitchen equipment, 9 = unknown
-| building_purpose | tinyint(2) | 1 | 1 = home, 2 = industry, 3 = society, 4 = organization, 5 = business building, 6 = complement buildning, 7 = other buildning
-| sweref99x | int(7) | 6583373 | X-coordinate (longitude) from SWEREF; a Swedish positioning system by LMV used from 2007
-| sweref99y | int(7) | 413689 | Y-coordinate (latitude) from SWEREF; a Swedish positioning system by LMV used from 2007
-| rt90x | double | 6586700 | X-coordinate (longitude) from RT90; a Swedish positioning system by LMV used before 2007
-| rt90y | double | 1367905 | Y-coordinate (latitude) from RT90; a Swedish positioning system by LMV used before 2007
-| wgs84lat | double | 59.3801951334688 | Y-coordinate (latitude) from WGS84; a global positioning system
-| wgs84lon | double | 13.4808053113366 | X-coordinate (longitude) from WGS84; a global positioning system
+| apartment_category | tinyint(2) | 1 | 1 = ordinary apartment <br> 2 = special apartment customized for elderly or disabled <br> 3 = student residence, 4 = other special residence, 9 = missing 
+| kitchen_type | tinyint(2) | 1 | 1 = kitchen <br> 2 = kitchenette <br> 3 = kitchen cabinet <br> 4 = no kitchen equipment <br> 9 = unknown
+| building_purpose | tinyint(2) | 1 | 1 = home <br> 2 = industry <br> 3 = society <br> 4 = organization <br> 5 = business building <br> 6 = complement buildning <br> 7 = other buildning
+| sweref99x | int(7) | 6583373 | X-coordinate (longitude) from SWEREF <br> a Swedish positioning system by LMV used from 2007
+| sweref99y | int(7) | 413689 | Y-coordinate (latitude) from SWEREF <br> a Swedish positioning system by LMV used from 2007
+| rt90x | double | 6586700 | X-coordinate (longitude) from RT90 <br> a Swedish positioning system by LMV used before 2007
+| rt90y | double | 1367905 | Y-coordinate (latitude) from RT90 <br> a Swedish positioning system by LMV used before 2007
+| wgs84lat | double | 59.3801951334688 | Y-coordinate (latitude) from WGS84 <br> a global positioning system
+| wgs84lon | double | 13.4808053113366 | X-coordinate (longitude) from WGS84 <br> a global positioning system
 | construction_year | smallint(4) | 1920 | building year
 | owner_id  | char(11) | 769613-3375 | organizational number
-| building_type | tinyint(2) | 33 | -1 = missing, 1 = bathhouse, 2 = fire station, 3 = bus station, 4 = distribution building, 5 = veterinary, 6 = army, 7 = health care center, 8 = university, 9 = ice rink, 10 = railway station, 11 = municipality building, 12 = correctional institution, 13 = cultural building, 14 = police station, 15 = treatment plant, 16 = riding area, 17 = community, 18 = hospital, 19 = school, 20 = sports area, 21 = university, 22 = water treatment plant, 24 = multi arena, 30 = detached house, 31 = terrace house, 32 = row house, 33 = block of apartments, 35 = house with several apartments, 40 = other production industry, 41 = gas turbine facility, 42 = hotel for industries, 43 = chemical industry, 44 = condensing plant, 45 = nuclear plant, 46 = food industry, 47 = metal- or machine industry, 48 = textile industry, 49 = wood industry, 50 = hydroelectric plant, 51 = windmills, 52 = heating plant, 53 = other industry building, 99 = unspecified
-| type_code | smallint(3) | 320 | 113 = farm unit (building value < 50000 SEK), 120 = farm unit (built-up), 213 = house (building value < 50000 SEK), 220 = house (built-up), 221* = house (cottege), 222* = house (3 or more residence buildnings), 320 = rental (residences), 321 = rental (residences & local places), 325 = rental (local places), 823 = special unit. * = type code ended in 2015 but is in the register. These are the codes for number of residences of 10000 or more. Complete list can be found at the Swedish Tax Agency.
-| home_type | varchar(20) | lägenhet | the different types of residence are divided into: row house, apartment, terrace house, house, farm, other houses, other farms, unknown
-| ownership_type | varchar(30) | bostadsrätt | the different types of ownership are divided into: property rights, co-operative apartment, rented apartment, unknown
+| building_type | tinyint(2) | 33 | -1 = missing <br> 1 = bathhouse <br> 2 = fire station <br> 3 = bus station <br> 4 = distribution building <br> 5 = veterinary <br> 6 = army <br> 7 = health care center <br> 8 = university <br> 9 = ice rink <br> 10 = railway station <br> 11 = municipality building <br> 12 = correctional institution <br> 13 = cultural building <br> 14 = police station <br> 15 = treatment plant <br> 16 = riding area <br> 17 = community <br> 18 = hospital <br> 19 = school <br> 20 = sports area <br> 21 = university <br> 22 = water treatment plant <br> 24 = multi arena <br> 30 = detached house <br> 31 = terrace house <br> 32 = row house <br> 33 = block of apartments <br> 35 = house with several apartments <br> 40 = other production industry <br> 41 = gas turbine facility <br> 42 = hotel for industries <br> 43 = chemical industry <br> 44 = condensing plant <br> 45 = nuclear plant <br> 46 = food industry <br> 47 = metal- or machine industry <br> 48 = textile industry <br> 49 = wood industry <br> 50 = hydroelectric plant <br> 51 = windmills <br> 52 = heating plant <br> 53 = other industry building <br> 99 = unspecified
+| type_code | smallint(3) | 320 | 113 = farm unit (building value < 50000 SEK) <br> 120 = farm unit (built-up) <br> 213 = house (building value < 50000 SEK) <br> 220 = house (built-up) <br> 221* = house (cottege) <br> 222* = house (3 or more residence buildnings) <br> 320 = rental (residences) <br> 321 = rental (residences & local places) <br> 325 = rental (local places) <br> 823 = special unit. <br> * = type code ended in 2015 but is in the register. These are the codes for number of residences of 10000 or more. Complete list can be found at the Swedish Tax Agency.
+| home_type | varchar(20) | lägenhet | the different types of residence are divided into: <br> row house <br> apartment <br> terrace house <br> house <br> farm <br> other houses <br> other farms <br> unknown
+| ownership_type | varchar(30) | bostadsrätt | the different types of ownership are divided into: <br> property rights <br> co-operative apartment <br> rented apartment <br> unknown
 | living_area | smallint(5) | 130 | area of residence, source: Fastighetsregistret LMV
 | ancillary_area | smallint(5) | 40 | ancillary area, not part of the primary building area
 | standard_points | tinyint(2) | 32 | a number between 0-59 based on assessed value measuring the condition of the residence, higher number represents better condition (not available for co-operative apartments)
 | plot_area | int(9) | 896 | area of the plot belonging to the residence
-| error_code | tinyint(1) | 0 | 1 = suspected error in data, 0 = no suspected error in data
-| deleted | tinyint(1) | 0 | 0 = not deleted, 1 = deleted, 2 = maybe deleted (see probablity_deleted)
+| error_code | tinyint(1) | 0 | 1 = suspected error in data <br> 0 = no suspected error in data
+| deleted | tinyint(1) | 0 | 0 = not deleted <br> 1 = deleted <br> 2 = maybe deleted (see probablity_deleted)
 | probability_deleted | decimal(3,2) | 0.00 | percentage that it no longer exists
 | area_id | int(9) | 7850 | id for area_name
 | area_name | varchar(60) | Karlstad_Romstad/Strand | Valueguard's own neighbourhood definitions
-| updated_at | varchar(10) | 2016-06-19| latest date of update from the sources. From ads: ad date, hitta.se: update date with bank-id, private_user: date for register in system, public_data: date for delivery from LM, sales: contract date
-| updated_from | varchar(60) | public_data | designates the source of an update, the different sources: ads, hitta.se, private_user, public_data, sales
+| updated_at | varchar(10) | 2016-06-19| latest date of update from the sources. <br> ads: ad date <br> hitta.se: update date with bank-id <br> private_user: date for register in system <br> public_data: date for delivery from LM <br> sales: contract date
+| updated_from | varchar(60) | public_data | designates the source of an update. [List of sources](#Updated_from)
 
-## Updated_from (data sources)
+## Updated_from
 | name  |  Description |
 | ----------- | ---------
  public_data |official update from Lantmäteriet
