@@ -79,8 +79,8 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | ------------- | ------------- | ------------- | ------------- |
 | id | varchar(255) | 481515 | unique id (serial number) for all residences, source: Valueguard
 | property_key | int(8) | 170053749 | unique id for all properties, source: Fastighetsregistret LMV
-| address | varchar(60) | 1:a villagatan 1, 65341 | address of the residence (street, nr, letter, postal code, postal area)
-| street | varchar(60) | 1:a villagatan | street name in address, source: Fastighetsregistret LMV
+| address | varchar(60) | 1:a villagatan 1, 65341 | address of the residence (street, nr, letter, postal code, postal area), source: Fastighetsregistret LMV
+| street | varchar(60) | 1:a villagatan | street name in address
 | number | varchar(10) | 1 | number of the street in address
 | letter | char(5) | A | letter of the street in address
 | postal_code | varchar(7) | 65341 | postal code
