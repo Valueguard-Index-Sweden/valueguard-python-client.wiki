@@ -124,12 +124,12 @@ print (vgClient.residential_registry_markups(offset=0, limit=limit, search_crite
 | postal_area | varchar(40) | Karlstad | postal area
 | house_nr | mediumint(5) | 1 | unique number on every house belonging to the same property
 | apartment_nr | smallint(4) | 1101 | unique number on every apartment at the same address
-| living_space | double | 137 | area of residence (only for houses) <br> source: Lägenhetsregistret washed with Fastighetsregistret LMV
-| apartment_area | smallint(4) | 137 | area of residence (all home types) <br> source: Lägenhetsregistret LMV
+| living_space | double | 137 | area of residence in sqm (only for houses) <br> source: Lägenhetsregistret washed with Fastighetsregistret LMV
+| apartment_area | smallint(4) | 137 | area of residence in sqm (all home types) <br> source: Lägenhetsregistret LMV
 | rooms | double | 5 | number of rooms for areas above 7sqm, excluding kitchen and bathroom (not available for houses)
 | floor | double | 2 | the floor of the residence
 | floors | double | 2 | the highest floor on the address
-| apartment_category | tinyint(2) | 1 | 1 = ordinary apartment <br> 2 = special apartment customized for elderly or disabled <br> 3 = student residence, 4 = other special residence, 9 = missing 
+| apartment_category | tinyint(2) | 1 | 1 = ordinary apartment <br> 2 = special apartment customized for elderly or disabled <br> 3 = student residence <br> 4 = other special residence <br> 9 = missing 
 | kitchen_type | tinyint(2) | 1 | 1 = kitchen <br> 2 = kitchenette <br> 3 = kitchen cabinet <br> 4 = no kitchen equipment <br> 9 = unknown
 | building_purpose | tinyint(2) | 1 | 1 = home <br> 2 = industry <br> 3 = society <br> 4 = organization <br> 5 = business building <br> 6 = complement buildning <br> 7 = other buildning
 | sweref99x | int(7) | 6583373 | X-coordinate (longitude) from SWEREF <br> a Swedish positioning system by LMV used from 2007
@@ -144,10 +144,10 @@ print (vgClient.residential_registry_markups(offset=0, limit=limit, search_crite
 | type_code | smallint(3) | 320 | 113 = farm unit (building value < 50000 SEK) <br> 120 = farm unit (built-up) <br> 213 = house (building value < 50000 SEK) <br> 220 = house (built-up) <br> 221* = house (cottege) <br> 222* = house (3 or more residence buildnings) <br> 320 = rental (residences) <br> 321 = rental (residences & local places) <br> 325 = rental (local places) <br> 823 = special unit. <br> * = type code ended in 2015 but is in the register. These are the codes for number of residences of 10000 or more. Complete list can be found at the Swedish Tax Agency.
 | home_type | varchar(20) | lägenhet | the different types of residence are divided into: <br> row house <br> apartment <br> terrace house <br> house <br> farm <br> other houses <br> other farms <br> unknown
 | ownership_type | varchar(30) | bostadsrätt | the different types of ownership are divided into: <br> property rights <br> co-operative apartment <br> rented apartment <br> unknown
-| living_area | smallint(5) | 130 | area of residence, source: Fastighetsregistret LMV
-| ancillary_area | smallint(5) | 40 | ancillary area, not part of the primary building area
+| living_area | smallint(5) | 130 | area of residence in sqm <br> source: Fastighetsregistret LMV
+| ancillary_area | smallint(5) | 40 | ancillary area in sqm, not part of the primary building area
 | standard_points | tinyint(2) | 32 | a number between 0-59 based on assessed value measuring the condition of the residence, higher number represents better condition (not available for co-operative apartments)
-| plot_area | int(9) | 896 | area of the plot belonging to the residence
+| plot_area | int(9) | 896 | area of the plot belonging to the residence in sqm
 | error_code | tinyint(1) | 0 | 1 = suspected error in data <br> 0 = no suspected error in data
 | deleted | tinyint(1) | 0 | 0 = not deleted <br> 1 = deleted <br> 2 = maybe deleted (see probablity_deleted)
 | probability_deleted | decimal(3,2) | 0.00 | percentage that it no longer exists
