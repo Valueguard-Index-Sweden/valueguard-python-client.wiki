@@ -125,7 +125,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | id | The id of the object | 481515 |
-| address | address with postal code | 1:a villagatan 1, 65341 |
+| address | address with postal code **NOTE this is treated as a "like", so 'Torgatan' will return both Torgatan and Storgatan** | 1:a villagatan 1, 65341 |
 | apartment_area_max | Maximum apartment area | 200 |
 | apartment_area_min | Minimum apartment area | 80 |
 | apartment_category | Category of apartment | 4 |
