@@ -147,6 +147,12 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | rooms_max | Maximum number of rooms | 5 |
 | rooms_min | Minimum number of rooms | 2 |
 | updated_at_min | Minimum update date | 2016-08-10 |
+| street | Street name | villagatan |
+| letter | House's address letter | A |
+| number | House's address number | 34 |
+| property_key | Property's unique id | 170053749 |
+| ownership_type | Type of ownership | bostadsrätt |
+| building_type | Type of building | 21 (See **Field list** for more details) |
 
 ## Raw request
 ### GET
