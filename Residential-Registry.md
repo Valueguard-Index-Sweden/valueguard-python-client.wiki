@@ -152,7 +152,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | number | House's address number | 34 |
 | property_key | Property's unique id | 170053749 |
 | ownership_type | Type of ownership | bostadsrätt |
-| building_type | Type of building | 21 (See **Field list** for more details) |
+| building_type | Type of building | 21 |
 
 ## Raw request
 ### GET
