@@ -21,7 +21,7 @@ print(vgClient.taxation_registry_units(offset=i, limit=limit, search_criteria={"
 | Field name  | Lantm,namn  | Type | Description |
 | ------------- |------------- | ------------- | ------------- | 
 | residential_registry_id  | -  | int(8)    | Unique id (serial number) for all residences. Source: Valueguard. NOTE: Only for 1:1 matches between taxation- and residential registries
-| property_key  | FNR*  | int(8)    | FASTIGHETSNYCKEL
+| property_key  | FNR*  | int(8)    | PROPERTY KEY
 | county_id  | LANKOD  | int(7)  | COUNTY CODE <br> According to Statistics Sweden's regional division.
 | municipality_id  | KOMKOD  | int(7)  | MUNICIPAL CODE <br> According to Statistics Sweden's regional division
 | property_unit_designation_municipality | KOMMUN  | varchar(16)  | KOMMUN/REGISTEROMRÅDE
