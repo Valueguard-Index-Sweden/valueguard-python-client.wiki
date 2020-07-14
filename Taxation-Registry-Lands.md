@@ -20,7 +20,7 @@ print(vgClient.taxation_registry_lands(offset=i, limit=limit, search_criteria={"
 | property_key* | FNR | varchar(9) |  PROPERTY KEY |
 | year* | AR | varchar(4) |  ÅRTAL(Fastighetslängdsår plus 1) Det år uppgifterna skall hållas tillgängliga i fastighetsregistret. Exempel : 2004 hålls 2003 års fastighetslängd tillgänglig. (2003 års fastighetslängd  innehåller fastighetsbeståndet 1 jan. 2003). |
 | id_taxation_unit* | ID-TAXENHET* | varchar(8) |  SSKATTEVERKET'S NATIONAL KEY FOR TAXING UNIT |
-| id_valuation_unit* | ID-VE* | bigint(10) |  SSKATTEVERKET'S IDENTITY ON VALUATION UNIT |
+| id_valuation_unit* | ID-VE* | bigint(10) |  SKATTEVERKET'S IDENTITY ON VALUATION UNIT |
 | assessed_value_plot | JVARDE  | int(7) |   Tax value in tkr after adjustment.
 | adjustment_code_plot  | JUSTKOD  |  varchar(3) |   Code for cause of adjustment on a valuation unit
 | no_identical_val_units   | VEANTLIK  | int(5)  |   The number of merged valuation units with identical content.
