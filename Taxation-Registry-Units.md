@@ -16,7 +16,7 @@ print(vgClient.taxation_registry_units(offset=i, limit=limit, search_criteria={"
 print(vgClient.taxation_registry_units(offset=i, limit=limit, search_criteria={"property_key":property_key}))
 print(vgClient.taxation_registry_units(offset=i, limit=limit, search_criteria={"property_uuid":property_uuid}))
 ```
-##Field list
+## Field list
 
 | Field name  | Lantm,namn  | Type | Description |
 | ------------- |------------- | ------------- | ------------- | 
