@@ -1,3 +1,7 @@
+## Get taxation buildings registry data
+
+The code below gives an example of how you would use the client to fetch data from the taxation buildings registry
+
 ```Python
 import valueguard
 
