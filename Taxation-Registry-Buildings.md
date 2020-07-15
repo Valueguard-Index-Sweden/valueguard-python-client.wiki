@@ -19,23 +19,23 @@ print(vgClient.taxation_registry_buildings(offset=i, limit=limit, search_criteri
 
 | Field name  | Lantm,namn  | Type | Description |
 | ------------- |------------- | ------------- | ------------- |
-| property_key* | FNR | varchar(9) |  FASTIGHETSNYCKEL |
-| year* | AR | varchar(4) | ÅRTAL(Fastighetslängdsår plus 1) Det år uppgifterna skall hållas tillgängliga i fastighetsregistret. Exempel : 2004 hålls 2003 års fastighetslängd tillgänglig. (2003 års fastighetslängd  innehåller fastighetsbeståndet 1 jan. 2003). |
-| id_taxation_unit* | ID-TAXENHET | varchar(8) |  SKATTEVERKETS RIKSNYCKEL FÖR TAXERINGSENHET |
-| id_valuation_unit* | ID-VE | bigint(10) |  SKATTEVERKETS IDENTITET PÅ VÄRDERINGSENHET |
-| assessed_value_plot | JVARDE  | int(7) |   Taxvärde i tkr efter justering |
-| adjustment_code_plot  | JUSTKOD  |  varchar(3)  | Kod för justeringsorsak på en värderingsenhet |
-| no_identical_val_units   | VEANTLIK  | int(5)  |   Antalet sammanslagna värderingsenheter med identiskt innehåll. | 
-| detached_house_type  | TYPBEBY  | varchar(2)   | Typ av bebyggelse på småhusmark <br> 00 = Uppgift saknas <br> 01 = Friliggande <br> 02 = Kedjehus <br> 03 = Radhus | 
-| living_space | YTABOST  | int(5) |  Boyta enligt svensk standard |
-| ancillary_area | YTABI  | int(5)  | Biarea enligt svensk standard |
-| total_valuation_area  | YTAVARDE  | int(5)  | Sammanlagd värdegrundande yta | 
-| construction_year  | BYGGAR  | varchar(4) | Årtal för nybyggnad |
-| alteration_year  | TILLBYAR  | varchar(4)  |  Årtal för om- eller tillbyggnad |
-| valuation_year  | ARVARDE  | varchar(4)  | Årtal som ligger till grund för värdering | 
-| alteration_area  | YTATILLB  | int(5) | Till- eller ombyggnadsyta som påverkar boytans storlek | 
-| subdivision_type | FASTFOR  | varchar(2)  | Fastighetsrättsliga förhållanden på småhusmark <br> 00 = Uppgift saknas <br>  01 = Självständig <br>  02 = Avstyckningsbar <br>  03 = Ej avstyckningsbar | 
-| standard_points  | STDSUM  | int(3) |  Summa standardpoäng för en småhusbyggnad |
-| under_construction  | KODUBYGG  | varchar(1)  | Under byggnad eller ej. <br>  J = ja <br>N = nej | 
-| value_before_adjustment  | VARDEFJUST  | int(9)  | Värde i tkr före ev justering |
-| id_valuation_unit_land  | IDVEMARK  | int(10) | Koppling till värderingsenhet mark |
+| property_key* | FNR | varchar(9) | Property key |
+| year* | AR | varchar(4) | The year the information in this table is to be available in the registry |
+| id_taxation_unit* | ID-TAXENHET* | varchar(8) | The Swedish Tax Agency's id key for a taxation unit |
+| id_valuation_unit* | ID-VE* | bigint(10) | The Swedish Tax Agency's id key for a valuation unit |
+| assessed_value_building | JVARDE  | int(7) |   Tax value in tkr after adjustment |
+| adjustment_code_building | JUSTKOD | varchar(3) | Code for cause of adjustment on a valuation unit |
+| no_identical_val_units   | VEANTLIK  | int(5)  | The number of merged valuation units with identical content |
+| detached_house_type  | TYPBEBY  | varchar(2)   | Type of building on land: <br> 00 = Information missing <br> 01 = Fully detached <br> 02 = Chain house <br> 03 = Townhouse |
+| living_space | YTABOST  | int(5) | Living area accoring the Swedish standards |
+| ancillary_area | YTABI  | int(5) | Ancilliary area accoring the Swedish standards |
+| total_valuation_area | YTAVARDE | int(5) | Total building area for valuation | 
+| construction_year  | BYGGAR  | varchar(4) | Construction year |
+| alteration_year  | TILLBYAR  | varchar(4)  |  Year for adding to or altering the building |
+| valuation_year  | ARVARDE  | varchar(4)  | Year on which valuation is based | 
+| alteration_area  | YTATILLB  | int(5) | Added or altered area affecting the area of the building | 
+| subdivision_type | FASTFOR  | varchar(2)  | Property law conditions on land: <br> 00 = Information missing <br> 01 = Independent <br> 02 = Detachable <br> 03 = Not detachable |
+| standard_points  | STDSUM  | int(3) |  Sum standard points for detached house |
+| under_construction  | KODUBYGG  | varchar(1)  | Under construction or not. <br>  J = yes <br> N = no | 
+| value_before_adjustment  | VARDEFJUST | int(9)| Value in tkr before any adjustment |
+| id_valuation_unit_land  | IDVEMARK  | int(10) | Connection to valuation unit of land |
