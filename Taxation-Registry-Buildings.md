@@ -27,8 +27,8 @@ print(vgClient.taxation_registry_buildings(offset=i, limit=limit, search_criteri
 | adjustment_code_building | JUSTKOD | varchar(3) | Code for cause of adjustment on a valuation unit |
 | no_identical_val_units   | VEANTLIK  | int(5)  | The number of merged valuation units with identical content |
 | detached_house_type  | TYPBEBY  | varchar(2)   | Type of building on land: <br> 00 = Information missing <br> 01 = Fully detached <br> 02 = Chain house <br> 03 = Townhouse |
-| living_space | YTABOST  | int(5) | Living area accoring the Swedish standards |
-| ancillary_area | YTABI  | int(5) | Ancilliary area accoring the Swedish standards |
+| living_space | YTABOST  | int(5) | Living area accoring to Swedish standards |
+| ancillary_area | YTABI  | int(5) | Ancilliary area accoring to Swedish standards |
 | total_valuation_area | YTAVARDE | int(5) | Total building area for valuation | 
 | construction_year  | BYGGAR  | varchar(4) | Construction year |
 | alteration_year  | TILLBYAR  | varchar(4)  |  Year for adding to or altering the building |
