@@ -1,0 +1,1 @@
+The data here comes from tables 40M and 40O in the official Taxation Regsistry of the Swedish land registry. It consists of information used to set taxation values for properties. In Valueguard's API you can only access information about single-family homes. Do you want to know what construction year was used in the taxation of a specific house? Look no further!
