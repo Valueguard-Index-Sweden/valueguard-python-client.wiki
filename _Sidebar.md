@@ -14,7 +14,6 @@
 * [Residential Registry Valuations](residential-registry-valuations)
 
 ### Taxation Registry 
-#### [Will arrive soon]
 * [General description](taxation-registry-general-description)
 * [Taxation Registry Units](taxation-registry-units)
 * [Taxation Registry Lands](taxation-registry-lands)
