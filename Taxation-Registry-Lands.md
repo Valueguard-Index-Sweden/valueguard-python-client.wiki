@@ -10,6 +10,9 @@ vgClient.authenticate("<username>", "<password>")
 
 property_key = "280192344"
 
+i = 0
+limit = 10
+
 print(vgClient.taxation_registry_lands(offset=i, limit=limit, search_criteria={"property_key":property_key}))
 ```
 
