@@ -154,6 +154,14 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | ownership_type | Type of ownership | bostadsrätt |
 | building_type | Type of building | 21 |
 
+
+## Special search criteria fields
+> requires permission
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| SSN | social security number | 202005302399 |
+
 ## Raw request
 ### GET
 ```bash 
