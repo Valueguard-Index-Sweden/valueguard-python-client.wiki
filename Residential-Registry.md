@@ -118,6 +118,9 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | area_name | varchar(60) | Karlstad_Romstad/Strand | Valueguard's own neighbourhood definitions
 | updated_at | varchar(10) | 2016-06-19 | latest date of update from the sources. <br>  ads: ad date <br> hitta.se: update date with bank-id <br> private_user: date for register in system <br> **public_data: date for delivery from LM** <br> sales: contract date
 | updated_from | varchar(60) | public_data | designates the source of an update <br> **OBS! Only public_data in this registry!** <br> For other sources, see [markups](/Valueguard-Index-Sweden/valueguard-python-client/wiki/residential-registry-markups).
+| county_code | varchar(2)  | 05 | County code
+| municipality_code | varchar(2) | 13 | Municipality code
+| parish_code | varchar(2)  | 02 | Type of building
 
 ## Search Criteria fields
 > OBS! Searching for parameters that you do not have access to will be ignored in the API!
@@ -125,7 +128,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | id | The id of the object | 481515 |
-| address | address with postal code **NOTE this is treated as a "like", so 'Torgatan' will return both Torgatan and Storgatan** | 1:a villagatan 1, 65341 |
+| address | address with postal code <br> **NOTE this is treated as a "like", <br> so 'Torgatan' will return both Torgatan and Storgatan** | 1:a villagatan 1, 65341 |
 | apartment_area_max | Maximum apartment area | 200 |
 | apartment_area_min | Minimum apartment area | 80 |
 | apartment_category | Category of apartment | 4 |
@@ -153,7 +156,9 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | property_key | Property's unique id | 170053749 |
 | ownership_type | Type of ownership | bostadsrätt |
 | building_type | Type of building | 21 |
-
+| county_code | County code | 05 |
+| municipality_code | Municipality code | 13 |
+| parish_code | Type of building | 02 |
 
 ## Special search criteria fields
 > Requires special access. Here you can send in a Swedish social security number and get back information about the residence where that person is registered. No personal information is saved, for GDPR reasons.
