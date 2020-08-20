@@ -155,6 +155,9 @@ print (vgClient.residential_registry_markups(offset=0, limit=limit, search_crite
 | area_name | varchar(60) | Karlstad_Romstad/Strand | Valueguard's own neighbourhood definitions
 | updated_at | varchar(10) | 2016-06-19| latest date of update from the sources. <br> ads: ad date <br> hitta.se: update date with bank-id <br> private_user: date for register in system <br> public_data: date for delivery from LM <br> sales: contract date
 | updated_from | varchar(60) | public_data | designates the source of an update. [List of sources](#Updated_from)
+| county_code | varchar(2)  | 05 | County code
+| municipality_code | varchar(2) | 13 | Municipality code
+| parish_code | varchar(2)  | 02 | Type of building
 
 ## Updated_from
 | name  |  Description |
@@ -178,7 +181,7 @@ We recommend that you set update_at_min to the latest updated_at date you curren
 | id | 1234 |  The id of the object | 
 | updated_at_max | 2019-10-01 | Maximum update date | 
 | updated_at_min | 1995-03-19 | Minimum update date | 
-
+| updated_from | public_data | Designates the source of an update. [List of sources](#Updated_from)
 ## Raw request
 ```
 curl https://api.valueguard.se/v1/residential/registry/markups?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &id="22133"...}
