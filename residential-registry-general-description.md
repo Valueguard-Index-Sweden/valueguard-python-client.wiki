@@ -1,6 +1,6 @@
 * The residential registry contains more than 5.6 million homes in Sweden, of which **2.1 million** are houses and **2.7 million** are apartments. 
 * We have correctly coded **85** percent of all tenancies and **99** percent of all cooperative housing.
-* The variable "year_built" is missing on **9** percent of houses (2-4 percent missing for houses built 1980 and earlier) and **30** percent of apartments, a total of **22** percent of all homes
+* The variable "construction_year" is missing on **9** percent of houses (2-4 percent missing for houses built 1980 and earlier) and **30** percent of apartments, a total of **22** percent of all homes
 * We update the registry every quarter
 * The registry is complete with number of rooms and kitchen type for apartments
 * The matching percentage of sold homes to the registry is **94.3** percent for sales within the last 12 months and **97.5** percent for all older sales
