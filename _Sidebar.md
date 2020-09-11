@@ -15,6 +15,6 @@
 
 ### Taxation Registry 
 * [General description](taxation-registry-general-description)
-* [Taxation Registry Units](taxation-registry-units)
+* [Registry Units](registry-units)
 * [Taxation Registry Lands](taxation-registry-lands)
 * [Taxation Registry Buildings](taxation-registry-buildings)
