@@ -1,4 +1,4 @@
-## Get taxation units registry data
+## Get registry units data
 
 The code below gives an example of how you would use the client to fetch data from the taxation units registry
 
