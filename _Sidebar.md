@@ -13,7 +13,7 @@
 * [Residential Registry Markups](residential-registry-markups)
 * [Residential Registry Valuations](residential-registry-valuations)
 
-### Taxation Registry 
+### Real Estate Registry
 * [General description](taxation-registry-general-description)
 * [Registry Units](registry-units)
 * [Taxation Registry Lands](taxation-registry-lands)
