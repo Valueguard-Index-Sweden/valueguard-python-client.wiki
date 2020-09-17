@@ -1,6 +1,6 @@
 ## Get data
 
-The code below gives an example of how you would use the client to fetch data from 43O - Single Family House Building
+The code below gives an example of how you would use the client to fetch data from 43O - Single Family House Land
 
 ```Python
 import valueguard
