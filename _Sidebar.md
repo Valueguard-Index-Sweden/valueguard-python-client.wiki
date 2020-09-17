@@ -15,11 +15,11 @@
 ## Real Estate Registry
 * [General description](real-estate-registry-general-description)
 
-### Property
+#### Property
 * [General description](property-general-description)
 * [Registry Units](registry-units)
 
-### Taxation Registry
+#### Taxation Registry
 * [General description](taxation-registry-general-description)
 * [Taxation Registry Lands](taxation-registry-lands)
 * [Taxation Registry Buildings](taxation-registry-buildings)
