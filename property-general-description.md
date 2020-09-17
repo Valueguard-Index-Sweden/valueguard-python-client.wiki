@@ -1,0 +1,1 @@
+- This part of the Real Estate Registry deals with basic information primarily used to match different part of the regsitry.
