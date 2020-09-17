@@ -1,1 +1,2 @@
 - This part of the Real Estate Registry deals with basic information primarily used to match different part of the regsitry.
+- Consists of tables 01-19 in the Real Estate Regsitry (_Fastighetsregistret_). For more info: https://www.lantmateriet.se/globalassets/fastigheter/fastighetsinformation/formatbeskrivning_off_11.40.pdf
