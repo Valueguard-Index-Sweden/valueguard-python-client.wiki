@@ -1,7 +1,6 @@
-## Get taxation buildings registry data
+## Get data
 
-The code below gives an example of how you would use the client to fetch data from the taxation buildings registry
-
+The code below gives an example of how you would use the client to fetch data from table 43O - Single-Family House Building
 ```Python
 import valueguard
 
