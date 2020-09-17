@@ -1,3 +1,4 @@
 - As an official retailer and partner of the Swedish Land Registry (Lantmäteriet), we can offer access to all the information in the official Real Estate Registry (_Fastighetsregistret_).
 - In the menu to your right are listed all tables we currently manage. For more information, please visit https://www.lantmateriet.se/en/real-property/Fastighetsinformation/Fastighetsregistret/, or consult the full docuemntation of the Land Registry here: https://www.lantmateriet.se/globalassets/fastigheter/fastighetsinformation/formatbeskrivning_off_11.40.pdf
 - All tables are untouched and raw from the Land Registry. Names are translated into English for easy access for the international developer community, but structure and naming are kept as close to the original as possible.
+- If you want more information, please send us an email at info@valueguard.se
