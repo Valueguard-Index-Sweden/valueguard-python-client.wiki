@@ -1,6 +1,6 @@
-## Get 43O Single Family House Building data
+## Get data
 
-The code below gives an example of how you would use the client to fetch data from the taxation lands registry
+The code below gives an example of how you would use the client to fetch data from 43O - Single Family House Building
 
 ```Python
 import valueguard
