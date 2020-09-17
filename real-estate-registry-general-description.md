@@ -1,0 +1,1 @@
+As an official retailer and partner of the Swedish Land Registry (Lantmäteriet)
