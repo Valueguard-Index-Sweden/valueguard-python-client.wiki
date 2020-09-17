@@ -1,13 +1,12 @@
 [Home](home)
 
-
-### **Authenticate**
+### Authenticate
 * [Access token](access_token)
 * [Refresh token](refresh_token)
 
-## **Functions**
+# Content
 
-### Residential Registry
+## Residential Registry
 * [General description](residential-registry-general-description)
 * [Residential Registry](residential-registry)
 * [Residential Registry Markups](residential-registry-markups)
