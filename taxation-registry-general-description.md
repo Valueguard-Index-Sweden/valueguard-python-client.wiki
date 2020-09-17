@@ -1,10 +1,3 @@
-# Taxation registry
-The data here comes from tables 40M and 40O in the official Taxation Regsistry of the Swedish land registry. It consists of information used to set taxation values for properties. In Valueguard's API you can only access information about single-family homes. Do you want to know what construction year was used in the taxation of a specific house? Look no further!
-
-In order to access this data you need an extra licence. Contact info@valueguard.se for more information.
-
-## Structure
-It consists of three tables:
-* Taxation Registry Units (01A at Swedish Land Regsitry) - used to match between tables
-* Taxation Registry Lands (43M at Swedish Land Regsitry) - taxation information regarding the plot of land the home is built on
-* Taxation Registry Buildings (43OA at Swedish Land Regsitry) - taxation information regarding the actual building
+- This section has information on the taxation of properties, including taxation values as well as other taxation information such as taxation year or lot area used in taxation.
+- The data comes from tables 40-49 in the Real Estate Registry (_Fastighetsregistret_). For further information: https://www.lantmateriet.se/globalassets/fastigheter/fastighetsinformation/formatbeskrivning_off_11.40.pdf
+- If you are interested in this product, please email us at info@valueguard.se
