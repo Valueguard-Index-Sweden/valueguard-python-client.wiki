@@ -23,6 +23,3 @@
 * [General description](taxation-registry-general-description)
 * [43M - Single-Family House Land](43M-single-family-house-land)
 * [43O - Single-Family House Building](43O-single-family-house-building)
-
-* [Taxation Registry Lands](taxation-registry-lands)
-* [Taxation Registry Buildings](taxation-registry-buildings)
