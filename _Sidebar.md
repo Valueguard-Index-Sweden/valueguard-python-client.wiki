@@ -21,8 +21,8 @@
 
 #### Taxation Registry
 * [General description](taxation-registry-general-description)
-* [43M - Small House Land](43M-small-house-lands)
-* [43O - Small House Building](43O-small-house-building)
+* [43M - Single-Family House Land](43M-single-family-house-lands)
+* [43O - Single-Family House Building](43O-single-family-house-building)
 
 * [Taxation Registry Lands](taxation-registry-lands)
 * [Taxation Registry Buildings](taxation-registry-buildings)
