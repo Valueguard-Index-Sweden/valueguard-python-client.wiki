@@ -17,7 +17,7 @@
 
 #### Property
 * [General description](property-general-description)
-* [01A - Registry Units](registry-units)
+* [01A - Registry Units](01A---Registry-Units)
 
 #### Taxation Registry
 * [General description](taxation-registry-general-description)
