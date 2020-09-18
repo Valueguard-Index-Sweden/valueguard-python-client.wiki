@@ -4,7 +4,7 @@
 * [Access token](access_token)
 * [Refresh token](refresh_token)
 
-# Content
+# Functions
 
 ## Residential Registry
 * [General description](residential-registry-general-description)
