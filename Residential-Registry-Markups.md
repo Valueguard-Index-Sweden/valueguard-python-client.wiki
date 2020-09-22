@@ -157,7 +157,7 @@ print (vgClient.residential_registry_markups(offset=0, limit=limit, search_crite
 | updated_from | varchar(60) | public_data | designates the source of an update. [List of sources](#Updated_from)
 | county_code | varchar(2)  | 05 | County code
 | municipality_code | varchar(2) | 13 | Municipality code
-| parish_code | varchar(2)  | 02 | Type of building
+| parish_code | varchar(2)  | 02 | Parish code
 
 ## Updated_from
 | name  |  Description |
