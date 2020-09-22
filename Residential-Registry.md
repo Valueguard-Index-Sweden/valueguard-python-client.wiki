@@ -120,7 +120,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | updated_from | varchar(60) | public_data | designates the source of an update <br> **OBS! Only public_data in this registry!** <br> For other sources, see [markups](/Valueguard-Index-Sweden/valueguard-python-client/wiki/residential-registry-markups).
 | county_code | varchar(2)  | 05 | County code
 | municipality_code | varchar(2) | 13 | Municipality code
-| parish_code | varchar(2)  | 02 | Type of building
+| parish_code | varchar(2)  | 02 | Parish code
 
 ## Search Criteria fields
 > OBS! Searching for parameters that you do not have access to will be ignored in the API!
