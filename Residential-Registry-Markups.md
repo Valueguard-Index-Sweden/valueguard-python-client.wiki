@@ -176,7 +176,7 @@ sales | update originating in sales data
 We recommend that you set update_at_min to the latest updated_at date you currently have for data where updated_from is 'public_data'. That way you will get all changes since then. Do not put the date when you get a notification from Valueguard that new updates are available since this update may include changes entered between this update and the last one.
 
 ## How to interpret NULL
-When you get NULL for a field in this table, that means that it has changed from it's previous state to NULL. It does NOT mean that there is no new value for this field. Example: 
+When you get NULL for a field in this table, that means that it has changed from it's previous state to NULL. It does NOT mean that there is no new value for this field.  
 
 ## Search Criteria fields
 | Field name  |   Example | Description |
