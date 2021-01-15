@@ -8,10 +8,19 @@
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | price | | 1342234|
-| quality | | |
-| time | | |
-| error_code | | |
+| quality | | 2 |
+| time | | 2021-01-15 15:11:54 |
+| error_code | | 0 |
 
+### Error code
+
+| Name  | Description |
+| ------------- | ------------- |
+| 1 | |
+| 2 | |
+| 3 | |
+| 4 | |
+| 5 | |
 
 ## Required Search Criteria fields
 
