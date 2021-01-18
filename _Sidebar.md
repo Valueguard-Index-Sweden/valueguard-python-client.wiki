@@ -24,6 +24,6 @@
 * [43M - Single-Family House Land](43M-single-family-house-land)
 * [43O - Single-Family House Building](43O-single-family-house-building)
 
-## Assessment [coming soon]
-* [General description](assessment-general-description)
-* [Assessment](assessment)
+## Valuations [coming soon]
+* [General description](valuations-general-description)
+* [Valuations](valuations)
