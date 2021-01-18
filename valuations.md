@@ -1,4 +1,5 @@
 ## Make an valuation 
+The code below gives an example of how to use the client to make a valuations.
 ```python3
 
 ```
