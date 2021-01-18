@@ -16,11 +16,16 @@
 
 | Name  | Description |
 | ------------- | ------------- |
+| 0 | |
+
+### Quality
+
+| Name  | Description |
+| ------------- | ------------- |
 | 1 | |
 | 2 | |
 | 3 | |
-| 4 | |
-| 5 | |
+
 
 ## Required Search Criteria fields
 
