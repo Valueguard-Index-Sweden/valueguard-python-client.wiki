@@ -1,7 +1,18 @@
 ## Make an valuation 
 The code below gives an example of how to use the client to make a valuations.
 ```python3
+import valueguard
 
+vgClient = valueguard.Client()
+vgClient.authenticate("<username>", "<password>")
+
+
+print(vgClient.valuation(search_criteria={
+    "category":"apartment",
+    "floor_area_reference":"78",
+    "wgs84lat":"59.864908174031974",
+    "wgs84lon":"17.648463519218435"
+}))
 ```
 
 ## Field list
@@ -58,6 +69,7 @@ The code below gives an example of how to use the client to make a valuations.
 | apartment | |
 
 ## Raw request
+#### Get
 ```bash
-
+curl https://api.valueguard.se/v1/valuation?access_token={access_token}&category={category}&floor_area_reference={floor_area_reference}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}
 ```
