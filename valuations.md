@@ -32,22 +32,22 @@ The code below gives an example of how to use the client to make a valuations.
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| category | | |
-| floor_area_reference | | |
-| wgs84lat | | |
-| wgs84lon | | |
+| category | | apartment |
+| floor_area_reference | | 78 |
+| wgs84lat | | 59.864908174031974 |
+| wgs84lon | | 17.648463519218435 |
 
 ## Optional Search Criteria fields
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| floor_reference | | |
-| lot_size_reference | | |
-| nr_rooms_reference | | |
-| side_area_reference | | |
-| nr_floors_reference | | |
-| build_year_reference | | |
-| monthly_fee_reference | | |
+| floor_reference | | 3 |
+| lot_size_reference | | 52 |
+| nr_rooms_reference | | 4 |
+| side_area_reference | | 21 |
+| nr_floors_reference | | 4 |
+| build_year_reference | | 1976 |
+| monthly_fee_reference | | 6000 |
 | standard_summa_reference | | |
 
 ### Category
