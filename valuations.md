@@ -54,7 +54,7 @@ print(vgClient.valuation(search_criteria={
 | floors_reference | The highest floor on the residence | 4 |
 | build_year_reference | Building year | 1976 |
 | monthly_fee_reference | Monthly fee | 6000 |
-| standard_points_reference | Standard summa | |
+| standard_points_reference | a number between 0-59 based on assessed value measuring the condition of the residence | 30 |
 
 ### Category
 
