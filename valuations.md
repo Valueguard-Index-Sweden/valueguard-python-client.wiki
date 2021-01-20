@@ -30,7 +30,8 @@ print(vgClient.valuation(search_criteria={
 | 1 | |
 | 2 | |
 | 3 | |
-
+| 4 | |
+| 5 | |
 
 ## Required search criteria fields
 
@@ -38,8 +39,10 @@ print(vgClient.valuation(search_criteria={
 | ------------- | ------------- | ------------- | 
 | category | | apartment |
 | floor_area_reference | | 78 |
-| wgs84lat | | 59.864908174031974 |
-| wgs84lon | | 17.648463519218435 |
+| wgs84lat | Y-coordinate (latitude) from WGS84.
+a global positioning system | 59.864908174031974 |
+| wgs84lon | X-coordinate (longitude) from WGS84.
+a global positioning system | 17.648463519218435 |
 
 ## Optional search criteria fields
 
