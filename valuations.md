@@ -24,7 +24,7 @@ print(vgClient.valuation(search_criteria={
 | time | Time when the valuation was made | 2021-01-15 15:11:54 |
 
 ### Quality
-> here
+> The quality field is based on the differences between the object that we are making the valuation for and the comparison objects as well as differences between the comparison objects. Small differences give a high value in the quality field. 
 
 | Name  | Description |
 | ------------- | ------------- |
