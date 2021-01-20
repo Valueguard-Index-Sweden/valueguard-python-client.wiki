@@ -158,6 +158,8 @@ print (vgClient.residential_registry_markups(offset=0, limit=limit, search_crite
 | county_code | varchar(2)  | 05 | County code
 | municipality_code | varchar(2) | 13 | Municipality code
 | parish_code | varchar(2)  | 02 | Parish code
+| vacation_like_home | tinyiny(1)  | 1 | 1 = <br> 0 = 
+| person_registered | tinyiny(1)  | 0 |  1 = <br> 0 =
 
 ## Updated_from
 | name  |  Description |
