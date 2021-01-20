@@ -121,6 +121,8 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | county_code | varchar(2)  | 05 | County code
 | municipality_code | varchar(2) | 13 | Municipality code
 | parish_code | varchar(2)  | 02 | Parish code
+| vacation_like_home | tinyiny(1)  | 1 | 1 = <br> 0 = 
+| person_registered | tinyiny(1)  | 0 |  1 = <br> 0 =
 
 ## Search Criteria fields
 > OBS! Searching for parameters that you do not have access to will be ignored in the API!
