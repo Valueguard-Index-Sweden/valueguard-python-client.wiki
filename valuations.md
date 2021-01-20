@@ -19,9 +19,9 @@ print(vgClient.valuation(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| price | | 1342234|
-| quality | | 2 |
-| time | | 2021-01-15 15:11:54 |
+| price | Price of the valuation | 1342234|
+| quality | Quality of the valuation | 2 |
+| time | Time when the valuation was made | 2021-01-15 15:11:54 |
 
 ### Quality
 
@@ -37,8 +37,8 @@ print(vgClient.valuation(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| category | | apartment |
-| floor_area_reference | | 78 |
+| category | Category of residence | apartment |
+| floor_area_reference | Area of residence in sqm  | 78 |
 | wgs84lat | Y-coordinate (latitude) from WGS84. <br> a global positioning system | 59.864908174031974 |
 | wgs84lon | X-coordinate (longitude) from WGS84. <br> a global positioning system | 17.648463519218435 |
 
@@ -46,14 +46,14 @@ print(vgClient.valuation(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| floor_reference | | 3 |
-| lot_size_reference | | 52 |
-| nr_rooms_reference | | 4 |
-| side_area_reference | | 21 |
-| nr_floors_reference | | 4 |
-| build_year_reference | | 1976 |
-| monthly_fee_reference | | 6000 |
-| standard_summa_reference | | |
+| floor_reference | The floor of the residence | 3 |
+| lot_size_reference | Lot size | 52 |
+| nr_rooms_reference | Number of rooms | 4 |
+| side_area_reference | Side area | 21 |
+| nr_floors_reference | The highest floor on the residence | 4 |
+| build_year_reference | Building year | 1976 |
+| monthly_fee_reference | Monthly fee | 6000 |
+| standard_summa_reference | Standard summa | |
 
 ### Category
 
