@@ -39,7 +39,7 @@ print(vgClient.valuation(search_criteria={
 | 3 | |
 
 
-## Required Search Criteria fields
+## Required search criteria fields
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
@@ -48,7 +48,7 @@ print(vgClient.valuation(search_criteria={
 | wgs84lat | | 59.864908174031974 |
 | wgs84lon | | 17.648463519218435 |
 
-## Optional Search Criteria fields
+## Optional search criteria fields
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
