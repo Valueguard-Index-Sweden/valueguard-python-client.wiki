@@ -24,6 +24,7 @@ print(vgClient.valuation(search_criteria={
 | time | Time when the valuation was made | 2021-01-15 15:11:54 |
 
 ### Quality
+> here
 
 | Name  | Description |
 | ------------- | ------------- |
