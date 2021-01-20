@@ -49,12 +49,12 @@ print(vgClient.valuation(search_criteria={
 | ------------- | ------------- | ------------- | 
 | floor_reference | The floor of the residence | 3 |
 | lot_size_reference | Lot size | 52 |
-| nr_rooms_reference | Number of rooms | 4 |
+| rooms_reference | Number of rooms | 4 |
 | side_area_reference | Side area | 21 |
-| nr_floors_reference | The highest floor on the residence | 4 |
+| floors_reference | The highest floor on the residence | 4 |
 | build_year_reference | Building year | 1976 |
 | monthly_fee_reference | Monthly fee | 6000 |
-| standard_summa_reference | Standard summa | |
+| standard_points_reference | Standard summa | |
 
 ### Category
 
