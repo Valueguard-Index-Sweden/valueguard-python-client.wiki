@@ -22,13 +22,6 @@ print(vgClient.valuation(search_criteria={
 | price | | 1342234|
 | quality | | 2 |
 | time | | 2021-01-15 15:11:54 |
-| error_code | | 0 |
-
-### Error code
-
-| Name  | Description |
-| ------------- | ------------- |
-| 0 | |
 
 ### Quality
 
