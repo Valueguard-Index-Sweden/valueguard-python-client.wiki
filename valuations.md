@@ -9,7 +9,7 @@ vgClient.authenticate("<username>", "<password>")
 
 print(vgClient.valuation(search_criteria={
     "category":"apartment",
-    "floor_area_reference":"78",
+    "living_area_reference":"78",
     "wgs84lat":"59.864908174031974",
     "wgs84lon":"17.648463519218435"
 }))
@@ -39,7 +39,7 @@ print(vgClient.valuation(search_criteria={
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | category | Category of residence | apartment |
-| floor_area_reference | Area of residence in sqm  | 78 |
+| living_area_reference | Area of residence in sqm  | 78 |
 | wgs84lat | Y-coordinate (latitude) from WGS84. <br> a global positioning system | 59.864908174031974 |
 | wgs84lon | X-coordinate (longitude) from WGS84. <br> a global positioning system | 17.648463519218435 |
 
