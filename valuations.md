@@ -31,7 +31,7 @@ print(vgClient.valuation(search_criteria={
 | 2 | |
 | 3 | Okay |
 | 4 | |
-| 5 | Highest quality |
+| 5 | High quality |
 
 ## Required search criteria fields
 
