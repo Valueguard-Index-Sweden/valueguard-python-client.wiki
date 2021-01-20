@@ -27,11 +27,11 @@ print(vgClient.valuation(search_criteria={
 
 | Name  | Description |
 | ------------- | ------------- |
-| 1 | |
+| 1 | Should not be used |
 | 2 | |
-| 3 | |
+| 3 | Okay |
 | 4 | |
-| 5 | |
+| 5 | Highest quality |
 
 ## Required search criteria fields
 
