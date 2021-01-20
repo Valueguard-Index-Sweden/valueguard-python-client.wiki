@@ -57,10 +57,10 @@ print(vgClient.valuation(search_criteria={
 
 ### Category
 
-| Name  | Description |
-| ------------- | ------------- |
-| house | |
-| apartment | |
+| Name  | 
+| ------------- | 
+| house |
+| apartment |
 
 ## Raw request
 #### Get
