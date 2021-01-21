@@ -121,7 +121,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | county_code | varchar(2)  | 05 | County code
 | municipality_code | varchar(2) | 13 | Municipality code
 | parish_code | varchar(2)  | 02 | Parish code
-| vacation_like_home | tinyiny(1)  | 1 | 1 = Estimated to be a vacation home <br> 0 = Estimated to not be a vacation home
+| vacation_like_home | tinyiny(1)  | 1 | 3 = Estimated to be a vacation home <br> 0 = Estimated to not be a vacation home <br> values 2 and 3 to be added
 | person_registered | tinyiny(1)  | 0 |  1 = Someone is registered at the address <br> 0 = No one is registered at the address, or we have not been able to match the address.
 
 ## Search Criteria fields
