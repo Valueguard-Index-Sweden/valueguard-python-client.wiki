@@ -1,6 +1,6 @@
-## Import all valuations
-
 The valuations fetched here are made using the same model described here: https://github.com/Valueguard-Index-Sweden/valueguard-python-client/wiki/valuations
+
+## Import all valuations
 
 The code below gives an example of how to use the client to fetch all the valuations.
 ```python
