@@ -1,0 +1,5 @@
+- This function gives the user access to home valuations from our Automated Valuation Model (AVM)
+- The user sends in home category, coordinates and other input variables and gets a valuation back
+- This function is fast and can handle large volumes
+- Accuracy ranges from excellent, in the case of inner-city apartments, to low, in the case of detached homes in sparesely populated inland areas in the north
+- We also prepare valuations on our residential registry that can be fetched in bulk: https://github.com/Valueguard-Index-Sweden/valueguard-python-client/wiki/residential-registry-valuations
