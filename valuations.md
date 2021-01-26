@@ -47,12 +47,12 @@ print(vgClient.valuation(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| floor_reference | The floor of the residence | 3 |
+| floor_reference | The floor of this particular residence | 3 |
+| floors_reference | The highest floor in the building residence | 4 |
 | lot_size_reference | Lot size | 52 |
 | rooms_reference | Number of rooms | 4 |
 | side_area_reference | Side area | 21 |
-| floors_reference | The highest floor on the residence | 4 |
-| build_year_reference | Building year | 1976 |
+| build_year_reference | Year residence was built | 1976 |
 | monthly_fee_reference | Monthly fee | 6000 |
 | standard_points_reference | a number between 0-59 based on assessed value measuring the condition of the residence | 30 |
 
