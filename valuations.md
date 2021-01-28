@@ -29,9 +29,9 @@ print(vgClient.valuation(search_criteria={
 | Name  | Description |
 | ------------- | ------------- |
 | 1 | Should not be used |
-| 2 | |
+| 2 | Low quality |
 | 3 | Okay |
-| 4 | |
+| 4 | Good |
 | 5 | High quality |
 
 ## Required search criteria fields
