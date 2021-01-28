@@ -43,6 +43,13 @@ print(vgClient.valuation(search_criteria={
 | wgs84lat | Y-coordinate (latitude) from WGS84. <br> a global positioning system | 59.864908174031974 |
 | wgs84lon | X-coordinate (longitude) from WGS84. <br> a global positioning system | 17.648463519218435 |
 
+### Category
+
+| Name  | 
+| ------------- | 
+| house |
+| apartment |
+
 ## Optional search criteria fields
 
 | Field name  | Description | Example |
@@ -56,12 +63,6 @@ print(vgClient.valuation(search_criteria={
 | monthly_fee_reference | Monthly fee | 6000 |
 | standard_points_reference | a number between 0-59 based on assessed value measuring the condition of the residence | 30 |
 
-### Category
-
-| Name  | 
-| ------------- | 
-| house |
-| apartment |
 
 ## Raw request
 #### Get
