@@ -169,6 +169,7 @@ print (vgClient.residential_registry_markups(offset=0, limit=limit, search_crite
  ads | update originating in a broker ad for this object
 sales | update originating in sales data
  hitta.se | update where a user at hitta.se sends in corrections through that website
+ valueguard_internal | Updates of internal variables, for example vacation_like_home
 
 ## How to see if an object is deleted
 - The field "deleted" is a boolean that is 1 when a residence no longer exists
