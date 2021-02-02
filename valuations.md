@@ -67,5 +67,5 @@ print(vgClient.valuation(search_criteria={
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/valuation?access_token={access_token}&category={category}&floor_area_reference={floor_area_reference}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}
+curl https://api.valueguard.se/v1/valuation?access_token={access_token}&category={category}&living_area_reference={floor_area_reference}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}
 ```
