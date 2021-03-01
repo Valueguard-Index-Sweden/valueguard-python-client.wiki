@@ -178,7 +178,7 @@ sales | update originating in sales data
 ## Explanation for deleted and error_code
 - These fields exist to inform the user that an object either doesn't exist or that there's something weird with it
 - deleted = 1 means that a home has been removed from the official registries. The most frequent reason for this is that it has been demolished, the second most frequent reason is that it was wrongly registered and the third most common reason is that it was merged with another home
-- error_code = 1 means that there's something wrong with this object and that it should be used with caution or not at all. The most common reason for a home to get error_code = 1 is that the number of homes grouped together differs depending on definition in ways that it shouldn't, for example that number of duplicates on FNR and coordinates differ. The second most frequent reason is that the coordinates are outside of Sweden. In both cases, something is off and one can even suspect that the object is not a valid home in Sweden.
+- error_code = 1 means that there's something wrong with this object and that it should be used with caution or not at all. The most common reason for a home to get error_code = 1 is that the number of homes grouped together differs depending on definition in ways that it shouldn't, for example that number of duplicates on FNR and coordinates differ. The second most frequent reason is that the coordinates are outside of Sweden. In both cases, something is off and we suspect the data is wrong.
 
 
 
