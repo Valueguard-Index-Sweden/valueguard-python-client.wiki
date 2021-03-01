@@ -171,6 +171,17 @@ sales | update originating in sales data
  hitta.se | update where a user at hitta.se sends in corrections through that website
  valueguard_internal | Updates of internal variables, for example vacation_like_home
 
+
+
+
+
+## Explanation for deleted and error_code
+- These fields exist to inform the user that an object either doesn't exist or that there's something weird with it
+- deleted = 1 means that a home has been removed from the official registries. The most frequent reason for this is that it has been demolished, the second most frequent reason is that it was wrongly registered and the third most common reason is that it was merged with another home
+- error_code = 1 means that there's something wrong with this object and that it should be used with caution or not at all. The most common reason for a home to get error_code = 1 is that the number of homes grouped together differs depending on definition in ways that it shouldn't, for example that number of duplicates on FNR and coordinates differ. The second most frequent reason is that the coordinates are outside of Sweden. In both cases, something is off and one can even suspect that the object is not a valid home in Sweden.
+
+
+
 ## How to see if an object is deleted
 - The field "deleted" is a boolean that is 1 when a residence no longer exists
 - The field "probability_deleted" is the probability that this residence no longer exists when we are unsure. For example, a piece of property which previously had 5 homes may have been rearranged  in a way that 4 of the previous homes no longer exists but we do not know which home still exists. In such a case, all five homes will have 0.80 (4/5 deleted) in this field.
