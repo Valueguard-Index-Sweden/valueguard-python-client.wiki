@@ -148,8 +148,8 @@ print (vgClient.residential_registry_markups(offset=0, limit=limit, search_crite
 | ancillary_area | smallint(5) | 40 | ancillary area in sqm, not part of the primary building area
 | standard_points | tinyint(2) | 32 | a number between 0-59 based on assessed value measuring the condition of the residence, higher number represents better condition (not available for co-operative apartments)
 | plot_area | int(9) | 896 | area of the plot belonging to the residence in sqm
-| error_code | tinyint(1) | 0 | 1 = suspected error in data <br> 0 = no suspected error in data [eplanaxion](https://github.com/Valueguard-Index-Sweden/valueguard-python-client/wiki/Residential-Registry-Markups#explanation-for-deleted-and-error_code)
-| deleted | tinyint(1) | 0 | 0 = not deleted <br> 1 = deleted <br> 2 = maybe deleted (see probablity_deleted) [explanation](https://github.com/Valueguard-Index-Sweden/valueguard-python-client/wiki/Residential-Registry-Markups#explanation-for-deleted-and-error_code)
+| error_code | tinyint(1) | 0 | 1 = suspected error in data <br> 0 = no suspected error in data <br> [Variable explanation](https://github.com/Valueguard-Index-Sweden/valueguard-python-client/wiki/Residential-Registry-Markups#explanation-for-deleted-and-error_code)
+| deleted | tinyint(1) | 0 | 0 = not deleted <br> 1 = deleted <br> 2 = maybe deleted (see probablity_deleted) <br> [Variable explanation](https://github.com/Valueguard-Index-Sweden/valueguard-python-client/wiki/Residential-Registry-Markups#explanation-for-deleted-and-error_code)
 | probability_deleted | decimal(3,2) | 0.00 | percentage that it no longer exists
 | area_id | int(9) | 7850 | id for area_name
 | area_name | varchar(60) | Karlstad_Romstad/Strand | Valueguard's own neighbourhood definitions
