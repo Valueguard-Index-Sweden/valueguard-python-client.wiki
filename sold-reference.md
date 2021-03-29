@@ -1,0 +1,54 @@
+## Make a sold reference search
+The code below gives an example of how to use the client to make a sold reference search.
+```python3
+import valueguard
+
+vgClient = valueguard.Client()
+vgClient.authenticate("<username>", "<password>")
+
+
+print(vgClient.sold_reference(search_criteria={
+    "category":"apartment",
+    "living_area_reference":"78",
+    "wgs84lat":"59.864908174031974",
+    "wgs84lon":"17.648463519218435"
+}))
+```
+
+## Field list
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| address | address of the residence (street, nr, letter, postal code, postal area) | 1:a villagatan 1, 65341 | 
+| rooms | number of rooms for areas above 7sqm, excluding kitchen and bathroom (not available for houses) | 5 | 
+| living_space | area of residence in sqm (only for houses) | 137 | 
+| floor | the floor of the residence | 2 | 
+| construction_year | building year | 1920 | 
+| sold_price | | 1900000 | 
+| monthly_fee | | 3654 |
+| recounted_price | | 2300000 | 
+| sale_date | | 2018-03-12 | 
+
+
+
+
+## Search criteria fields
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| category | Category of residence | apartment |
+| living_area_reference | Area of residence in sqm  | 78 |
+| wgs84lat | Y-coordinate (latitude) from WGS84. <br> a global positioning system | 59.864908174031974 |
+| wgs84lon | X-coordinate (longitude) from WGS84. <br> a global positioning system | 17.648463519218435 |
+| floor_reference | The floor of this particular residence | 3 |
+| floors_reference | The highest floor in the building residence | 4 |
+| rooms_reference | Number of rooms | 4 |
+| side_area_reference | Side area | 21 |
+| build_year_reference | Year residence was built | 1976 |
+| monthly_fee_reference | Monthly fee | 6000 |
+
+## Raw request
+#### Get
+```bash
+curl https://api.valueguard.se/v1/sold/reference?access_token={access_token}&category={category}&living_area_reference={floor_area_reference}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}
+```
