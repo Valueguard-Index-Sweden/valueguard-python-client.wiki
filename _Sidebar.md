@@ -29,5 +29,5 @@
 * [Valuations](valuations)
 
 ## Sales
-* [Sales description](sales-general-description)
+* [General description](sales-general-description)
 * [Sales references](sales-references)
