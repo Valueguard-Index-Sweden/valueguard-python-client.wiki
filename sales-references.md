@@ -1,5 +1,5 @@
 ## Get sales references
-The code below gives an example of how to use the client to make a sold reference search.
+The code below gives an example of how to use the client to get sales references.
 ```python3
 import valueguard
 
