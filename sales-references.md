@@ -1,4 +1,4 @@
-## Make a sold reference search
+## Get sales references
 The code below gives an example of how to use the client to make a sold reference search.
 ```python3
 import valueguard
@@ -7,7 +7,7 @@ vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
 
-print(vgClient.sold_reference(search_criteria={
+print(vgClient.sales_references(search_criteria={
     "category":"apartment",
     "living_area_reference":"78",
     "wgs84lat":"59.864908174031974",
@@ -29,12 +29,10 @@ print(vgClient.sold_reference(search_criteria={
 | standard_points | a number between 0-59 based on assessed value measuring the condition of the residence, higher number represents better condition (not available for co-operative apartments) | 32 |
 | ancillary_area | ancillary area in sqm, not part of the primary building area | 40 | 
 | plot_area | area of the plot belonging to the residence in sqm | 896 | 
-| sold_price | | 1900000 | 
-| monthly_fee | | 3654 |
-| recounted_price | | 2300000 | 
-| sale_date | | 2018-03-12 | 
-
-
+| sold_price | Price the property was sold for | 1900000 | 
+| monthly_fee | Monthly fee | 3654 |
+| recounted_price | Recounted price to current value | 2300000 | 
+| sale_date | Date of sale | 2018-03-12 | 
 
 
 ## Search criteria fields
@@ -55,5 +53,5 @@ print(vgClient.sold_reference(search_criteria={
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/sold/reference?access_token={access_token}&category={category}&living_area_reference={floor_area_reference}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}
+curl https://api.valueguard.se/v1/sold/sales/references?access_token={access_token}&category={category}&living_area_reference={floor_area_reference}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}
 ```
