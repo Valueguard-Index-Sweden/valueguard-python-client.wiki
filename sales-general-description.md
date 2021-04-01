@@ -1,0 +1,3 @@
+In the Sales section of our API you can access individual transactions on the housing market. Sources are the Real Estate Price Registry (Fastighetspriset) from the Land Registry (Lantmäteriet) and brokers active on the Swedish market, primarily through Mäklarstatistik but also through direct connections. A user can generally not fetch transactions in bullk as we are not retailers for this data. Rather, users access it through limited search functions
+
+Refer
