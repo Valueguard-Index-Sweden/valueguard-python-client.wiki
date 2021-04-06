@@ -36,7 +36,7 @@ print(vgClient.sales_reference(search_criteria={
 | sold_price | Price the property was sold for | 1900000 | 
 | monthly_fee | Monthly fee | 3654 |
 | recounted_price | Recounted price to current value | 2300000 | 
-| sale_date | Date of sale | 2018-03-12 | 
+| contract_date | Date of sale | 2018-03-12 | 
 
 
 ## Search criteria fields
