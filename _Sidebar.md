@@ -30,4 +30,4 @@
 
 ## Sales
 * [General description](sales-general-description)
-* [Sales references](sales-references)
+* [Sales reference](sales-reference)
