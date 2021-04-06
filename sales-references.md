@@ -1,4 +1,4 @@
-## Get sales references
+## Get sales reference
 
 The code below gives an example of how to use the client to get sales references.
 ```python3
@@ -8,7 +8,7 @@ vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
 
-print(vgClient.sales_references(search_criteria={
+print(vgClient.sales_reference(search_criteria={
     "category":"apartment",
     "living_area_reference":"78",
     "wgs84lat":"59.864908174031974",
@@ -54,5 +54,5 @@ print(vgClient.sales_references(search_criteria={
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/sales/references?access_token={access_token}&category={category}&living_area_reference={floor_area_reference}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}
+curl https://api.valueguard.se/v1/sales/reference?access_token={access_token}&category={category}&living_area_reference={floor_area_reference}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}
 ```
