@@ -28,15 +28,15 @@ print(vgClient.sales_reference(search_criteria={
 | floor | The floor of the residence | 2 | 
 | floors | The highest floor on the address | 2 |
 | construction_year | Building year | 1920 | 
-| category | TODO | apartment |
-| home_type | TODO | apartment |
+| category | TODO | TODO |
+| home_type | TODO | TODO |
 | standard_points | A number between 0-59 based on assessed value measuring the condition of the residence, higher number represents better condition (not available for co-operative apartments) | 32 |
 | ancillary_area | Ancillary area in sqm, not part of the primary building area | 40 | 
 | plot_area | Area of the plot belonging to the residence in sqm | 896 | 
 | sold_price | Price the property was sold for | 1900000 | 
 | monthly_fee | Monthly fee | 3654 |
 | recounted_price | Recounted price to current value | 2300000 | 
-| contract_date | Date of sale | 2018-03-12 | 
+| contract_date | TODO | 2018-03-12 | 
 
 
 ## Search criteria fields
