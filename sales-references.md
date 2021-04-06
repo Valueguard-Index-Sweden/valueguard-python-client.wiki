@@ -20,9 +20,9 @@ print(vgClient.sales_reference(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| address | Address of the residence (street, nr, letter, postal code, postal area) | 1:a villagatan 1, 65341 | 
+| address | Address of the residence (street, nr, letter, postal code, postal area) | villagatan 1 | 
 | rooms | Number of rooms for areas above 7sqm, excluding kitchen and bathroom (not available for houses) | 5 | 
-| living_area | Area of residence in sqm (only for houses) | 137 | 
+| living_area | Area of residence in sqm | 137 | 
 | floor | The floor of the residence | 2 | 
 | floors | The highest floor on the address | 2 |
 | construction_year | Building year | 1920 | 
