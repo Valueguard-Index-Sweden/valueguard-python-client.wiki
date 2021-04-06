@@ -23,7 +23,7 @@ print(vgClient.sales_reference(search_criteria={
 | street | Street name in address | 1:a villagatan | 
 | number | Number of the street in address | 1 | 
 | letter | Letter of the street in address | A | 
-| rooms | Number of rooms for areas above 7sqm, excluding kitchen and bathroom | 5 | 
+| rooms | Number of rooms for areas above 7sqm, <br> excluding kitchen and bathroom | 5 | 
 | living_area | Area of residence in sqm | 137 | 
 | floor | The floor of the residence | 2 | 
 | floors | The highest floor on the address | 2 |
