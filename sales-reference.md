@@ -49,7 +49,7 @@ print(vgClient.sales_reference(search_criteria={
 | floor_reference | The floor of this particular residence | 3 |
 | floors_reference | The highest floor in the building residence | 4 |
 | rooms_reference | Number of rooms | 4 |
-| side_area_reference | Side area | 21 |
+| ancillary_area_reference | TODO | 21 |
 | build_year_reference | Year it was built | 1976 |
 | monthly_fee_reference | Monthly fee | 6000 |
 
