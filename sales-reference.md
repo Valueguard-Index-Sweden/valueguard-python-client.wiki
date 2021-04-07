@@ -21,13 +21,13 @@ print(vgClient.sales_reference(search_criteria={
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | street | Street name in address | 1:a villagatan | 
-| number | Number of the street in address | 1 | 
-| letter | Letter of the street in address | A | 
+| number | Street number in address | 1 | 
+| letter | Letter after street number in address, if any | A | 
 | rooms | Number of rooms for areas above 7sqm, <br> excluding kitchen and bathroom | 5 | 
 | living_area | Area of residence in sqm | 137 | 
 | floor | The floor of the residence | 2 | 
 | floors | The highest floor on the address | 2 |
-| construction_year | Building year | 1920 | 
+| construction_year | Year it was built | 1920 | 
 | category | TODO | apartment |
 | home_type | TODO | TODO |
 | ancillary_area | Ancillary area in sqm, not part of the primary building area | 40 | 
@@ -50,7 +50,7 @@ print(vgClient.sales_reference(search_criteria={
 | floors_reference | The highest floor in the building residence | 4 |
 | rooms_reference | Number of rooms | 4 |
 | side_area_reference | Side area | 21 |
-| build_year_reference | Year residence was built | 1976 |
+| build_year_reference | Year it was built | 1976 |
 | monthly_fee_reference | Monthly fee | 6000 |
 
 ## Raw request
