@@ -47,7 +47,7 @@ print(vgClient.sales_reference(search_criteria={
 | wgs84lat | Y-coordinate (latitude) from WGS84. <br> a global positioning system | 59.864908174031974 |
 | wgs84lon | X-coordinate (longitude) from WGS84. <br> a global positioning system | 17.648463519218435 |
 | floor_reference | The floor of this particular residence | 3 |
-| floors_reference | The highest floor in the building residence | 4 |
+| floors_reference | The highest floor on the address | 4 |
 | rooms_reference | Number of rooms | 4 |
 | ancillary_area_reference | TODO | 21 |
 | construction_year_reference | TODO | 1976 |
