@@ -34,6 +34,13 @@ print(vgClient.valuation(search_criteria={
 | 4 | Good |
 | 5 | High quality |
 
+
+### Error code
+Sometimes we are unable to give a valuation for an object. For example, sometimes there are no valid objects to base it on. In such cases, the value is -1 in both 'price' and 'quality'
+
+
+
+
 ## Required search criteria fields
 
 | Field name  | Description | Example |
