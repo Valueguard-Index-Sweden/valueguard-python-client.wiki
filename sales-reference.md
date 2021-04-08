@@ -35,7 +35,7 @@ print(vgClient.sales_reference(search_criteria={
 | sold_price | Price the property was sold for | 1900000 | 
 | monthly_fee | Monthly fee | 3654 |
 | recounted_price | Recounted price to current value | 2300000 | 
-| contract_date | TODO | 2018-03-12 | 
+| contract_date | The day the sales contract was signed for the | 2018-03-12 | 
 
 
 ## Search criteria fields
@@ -49,8 +49,8 @@ print(vgClient.sales_reference(search_criteria={
 | floor_reference | The floor of this particular residence | 3 |
 | floors_reference | The highest floor on the address | 4 |
 | rooms_reference | Number of rooms | 4 |
-| ancillary_area_reference | TODO | 21 |
-| construction_year_reference | TODO | 1976 |
+| ancillary_area_reference | Ancillary area in sqm, not part of the primary building area| 21 |
+| construction_year_reference | Year it was built| 1976 |
 | monthly_fee_reference | Monthly fee | 6000 |
 
 ## Raw request
