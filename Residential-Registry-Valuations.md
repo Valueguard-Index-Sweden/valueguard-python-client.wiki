@@ -76,14 +76,6 @@ print (vgClient.residential_registry_valuations(offset=0, limit=1, search_criter
 }
 ```
 
-## Quality
-| Name  | Description |
-| ------------- | ------------- |
-| 1 | Should not be used |
-| 2 | Low quality |
-| 3 | Okay |
-| 4 | Good |
-| 5 | High quality |
 
 ## Field list
 
@@ -94,11 +86,30 @@ print (vgClient.residential_registry_valuations(offset=0, limit=1, search_criter
 | value | int(11) | 1234 | Valuation in SEK
 | quality | tinyiny(1) | 4 | Quality of valuations
 
+
+### Quality
+| Name  | Description |
+| ------------- | ------------- |
+| 1 | Should not be used |
+| 2 | Low quality |
+| 3 | Okay |
+| 4 | Good |
+| 5 | High quality |
+
+
+
+### Error code
+Sometimes we are unable to give a valuation for an object. For example, sometimes there are no valid objects to base it on. In such cases, the value is -1 in both 'price' and 'quality'.
+
+
+
 ## Search Criteria fields
 
 | Field name  | Description |
 | ------------- | ------------- |
 | id | The id of the object | 
+
+
 
 
 ## Raw request
