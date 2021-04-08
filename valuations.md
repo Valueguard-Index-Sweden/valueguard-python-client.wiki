@@ -36,7 +36,7 @@ print(vgClient.valuation(search_criteria={
 
 
 ### Error code
-Sometimes we are unable to give a valuation for an object. For example, sometimes there are no valid objects to base it on. In such cases, the value is -1 in both 'price' and 'quality'
+Sometimes we are unable to give a valuation for an object. For example, sometimes there are no valid objects to base it on. In such cases, the value is -1 in both 'price' and 'quality'.
 
 
 
