@@ -19,7 +19,7 @@ print(vgClient.valuation(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| value | Price of the valuation | 1342234 |
+| value | Estimated value, in Swedish crowns | 1342234 |
 | quality | Quality of the valuation | 2 |
 | time | Time when the valuation was made | 2021-01-15 15:11:54 |
 
