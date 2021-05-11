@@ -28,7 +28,7 @@ print(vgClient.sales_reference(search_criteria={
 | floor | The floor of the residence | 2 | 
 | floors | The highest floor on the address | 2 |
 | construction_year | Year it was built | 1920 | 
-| category | TODO| apartment |
+| category | apartment for apartments, house for detached houses, town houses etc.| apartment |
 | home_type | TODO | TODO |
 | ancillary_area | Ancillary area in sqm, not part of the primary building area | 40 | 
 | plot_area | Area of the plot belonging to the residence in sqm | 896 | 
