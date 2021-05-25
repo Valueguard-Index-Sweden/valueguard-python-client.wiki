@@ -41,3 +41,14 @@ print(vgClient.taxation_registry_buildings(offset=i, limit=limit, search_criteri
 | under_construction  | KODUBYGG  | varchar(1)  | Under construction or not. <br>  J = yes <br> N = no | 
 | value_before_adjustment  | VARDEFJUST | int(9)| Value in tkr before any adjustment |
 | id_valuation_unit_land  | IDVEMARK  | int(10) | Connection to valuation unit of land |
+
+## Search Criteria fields
+
+| Field name  | Description |
+| ------------- | ------------- |
+| property_key | Property key | 
+
+## Raw request
+```bash
+curl https://api.valueguard.se/v1/taxation/registry/buildings?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &property_key="123"...} 
+```
