@@ -34,3 +34,14 @@ print(vgClient.taxation_registry_lands(offset=i, limit=limit, search_criteria={"
 | shore_distance_type  | KODBEL | varchar(2)  | Distance from the shoreline of any buildings <br> 01 = (Beach) not more than 75 m and own beach <br> 02 = (Near the beach) not more than 75 m without own beach <br> 03 = (Near the beach) more than 75 m but not more than 150 m <br> 04 = (Not beach or near the beach) more than 150 m |
 | taxation_area  | RIKTVOMR | varchar(7)  | Region for valuation |
 | value_before_adjustment  | VARDEFJUST | int(9)| Value in tkr before any adjustment |
+
+## Search Criteria fields
+
+| Field name  | Description |
+| ------------- | ------------- |
+| property_key | Property key | 
+| valuation_unit_id | Valuation unit id |
+
+## Raw request
+```bash
+curl https://api.valueguard.se/v1/taxation/registry/lands?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &property_key="123"...} 
