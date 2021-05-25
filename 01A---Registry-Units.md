@@ -46,5 +46,5 @@ print(vgClient.taxation_registry_units(offset=i, limit=limit, search_criteria={"
 
 ## Raw request
 ```bash
-curl https://api.valueguard.se/v1/taxation/registry/units?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &id="123"...} 
+curl https://api.valueguard.se/v1/taxation/registry/units?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &property_key="123"...} 
 ```
