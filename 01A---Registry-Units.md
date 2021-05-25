@@ -34,3 +34,17 @@ print(vgClient.taxation_registry_units(offset=i, limit=limit, search_criteria={"
 | property_unit_designation_unit | ENHET  | varchar(4)   | UNIT <br> Lowest level in the property designation. Specific for each unit within each block
 | condominium  | AGARLAG  | varchar(1) | The register unit is a piece of property that is owner-occupied apartment (Y / N)
 | property_uuid  | UUID  | varchar(36)  | UNIVERSAL UNIQUE IDENTITY
+
+
+## Search Criteria fields
+
+| Field name  | Description |
+| ------------- | ------------- |
+| residential_registry_id | Residential registry id | 
+| property_key | Property key | 
+| property_uuid | Property UUID |
+
+## Raw request
+```bash
+curl https://api.valueguard.se/v1/taxation/registry/units?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &id="123"...} 
+```
