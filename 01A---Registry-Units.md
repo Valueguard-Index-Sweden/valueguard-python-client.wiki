@@ -40,7 +40,7 @@ print(vgClient.taxation_registry_units(offset=i, limit=limit, search_criteria={"
 
 | Field name  | Description |
 | ------------- | ------------- |
-| residential_registry_id | Residential registry id | 
+| id_residential_registry | Residential registry id | 
 | property_key | Property key | 
 | property_uuid | Property UUID |
 
