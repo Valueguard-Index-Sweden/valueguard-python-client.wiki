@@ -170,7 +170,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | SSN | Send in social security number and get the home where he/she is registered | 202005302399 |
-| sensitive_data| Signals that a home might be sensitive, for GDPR reasons <br> 0 = Exclude sensitive data, and get only non-sensitive data <br> 1 = Get only sensitive data | 0 |
+| sensitive_data| Signals that a home might be sensitive, for GDPR reasons <br> 0 = Exclude sensitive data, and get only non-sensitive data <br> 1 = Get only sensitive data <br> For all data, just skip this parameter  | 0 |
 
 ## Raw request
 ### GET
