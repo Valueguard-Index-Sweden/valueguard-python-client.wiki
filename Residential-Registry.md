@@ -165,11 +165,12 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | parish_code | Type of building | 02 |
 
 ## Special search criteria fields
-> Requires special access. Here you can send in a Swedish social security number and get back information about the residence where that person is registered. No personal information is saved, for GDPR reasons.
+> Requires special access. 
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| SSN | social security number | 202005302399 |
+| SSN | Send in social security number and get the home where he/she is registered | 202005302399 |
+| sensitive_data| signals that a home might be sensitive or not, for GDPR reasons | 0 or 1 |
 
 ## Raw request
 ### GET
