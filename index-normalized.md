@@ -1,4 +1,4 @@
-## Index
+## Index normalized
 The code below gives an example of how to use the client to get index data
 ```python3
 import valueguard
