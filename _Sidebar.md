@@ -31,3 +31,10 @@
 ## Sales
 * [General description](sales-general-description)
 * [Sales reference](sales-reference)
+
+## Index (COMING SOON)
+* [General description](index-general-description)
+* [Index](index)
+* [publishing calendar](index-publishing-calendar)
+
+
