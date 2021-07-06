@@ -33,57 +33,29 @@ print(vgClient.index_normalized(search_criteria={
     "last_publishing_date": "2006-02-11 09:00:00.0",
     "max_i_average_date": "2006-01-15",
     "values": [
-        {
-            "average_date": "2006-01-15",
-            "value": 122
-        },
-        {
-            "average_date": "2005-12-15",
-            "value": 117
-        },
-        {
-            "average_date": "2005-11-15",
-            "value": 119
-        },
-        {
-            "average_date": "2005-10-15",
-            "value": 118
-        },
-        {
-            "average_date": "2005-09-15",
-            "value": 115
-        },
-        {
-            "average_date": "2005-08-15",
-            "value": 114
-        },
-        {
-            "average_date": "2005-07-15",
-            "value": 107
-        },
-        {
+         {
             "average_date": "2005-06-15",
-            "value": 105
+            "value": 105.17
         },
         {
             "average_date": "2005-05-15",
-            "value": 106
+            "value": 106.13
         },
         {
             "average_date": "2005-04-15",
-            "value": 105
+            "value": 105.0
         },
         {
             "average_date": "2005-03-15",
-            "value": 103
+            "value": 103.75
         },
         {
             "average_date": "2005-02-15",
-            "value": 102
+            "value": 102.04
         },
         {
             "average_date": "2005-01-15",
-            "value": 100
+            "value": 100.0
         }
     ]
 }
