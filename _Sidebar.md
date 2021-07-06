@@ -34,7 +34,7 @@
 
 ## Index (COMING SOON)
 * [General description](index-general-description)
-* [Index](index)
-* [publishing calendar](index-publishing-calendar)
+* [Index normalized](index-normalized)
+* [Publishing calendar](index-publishing-calendar)
 
 
