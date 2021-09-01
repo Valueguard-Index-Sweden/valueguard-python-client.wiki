@@ -71,6 +71,7 @@ print(vgClient.index_normalized(search_criteria={
 ## Optional search criteria fields
 
 | Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
 | reference_date | Reference date | 2017-12-24 | 
 | reference_value | Reference value | 1500000 | 
 
