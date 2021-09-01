@@ -36,5 +36,7 @@
 * [General description](index-general-description)
 * [Index normalized](index-normalized)
 * [Publishing calendar](index-publishing-calendar)
+* [Best index](best-index)
+* [Index recount](index-recount)
 
 
