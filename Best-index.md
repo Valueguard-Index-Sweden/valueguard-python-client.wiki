@@ -8,7 +8,7 @@ vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
 
-print(vgClient.best_index(search_criteria={
+print(vgClient.index_best(search_criteria={
     "id":110001800403,
     "wgs84lat": 59.864908174031974,
     "wgs84lon": 17.648463519218435,
