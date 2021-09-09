@@ -22,7 +22,7 @@ print(vgClient.index_recount(search_criteria={
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | recounted_value | Recounted value  | 2000000 | 
-| recounted_date | Date values is recounted to | 2021-03-15 | 
+| recounted_date | Date value is recounted to | 2021-03-15 | 
 
 
 ## Required search criteria fields
