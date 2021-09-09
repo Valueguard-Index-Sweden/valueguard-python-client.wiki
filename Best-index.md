@@ -28,7 +28,7 @@ print(vgClient.index_best(search_criteria={
 | ------------- | ------------- | ------------- | 
 | wgs84lat | Y-coordinate (latitude) from WGS84. <br> a global positioning system | 59.864908174031974 |
 | wgs84lon | X-coordinate (longitude) from WGS84. <br> a global positioning system | 17.648463519218435 |
-| category | Category of residence | apartment |
+| category | Category of residence | apartment or house |
 
 ## Raw request
 #### Get
