@@ -1,1 +1,1 @@
-# Index general description
+In this section you will find API-functions related to our price indices. You can fetch an index as a series but you can also use our indices to do something, such as determining the current value of a home by indexing a historical sale, valuation or similar to current day level. 
