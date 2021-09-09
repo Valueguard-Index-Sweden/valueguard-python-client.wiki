@@ -32,7 +32,7 @@
 * [General description](sales-general-description)
 * [Sales reference](sales-reference)
 
-## Index (COMING SOON)
+## Index
 * [General description](index-general-description)
 * [Index normalized](index-normalized)
 * [Publishing calendar](index-publishing-calendar)
