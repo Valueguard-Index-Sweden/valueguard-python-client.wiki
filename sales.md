@@ -31,6 +31,7 @@ print(vgClient.sales(search_criteria={
 | sold_price | Price the property was sold for | 1900000 | 
 | monthly_fee | Monthly fee | 3654 |
 | recounted_price | Recounted price to current value | 2300000 | 
+| index_id | index used to recount price | 292392932323 | 
 | contract_date | The day the sales contract was signed for the | 2018-03-12 | 
 | rt90x | rt90 x-coordinate | 6591922.9	 |
 | rt90y | rt90 y-coordinate | 1621232.7 |
