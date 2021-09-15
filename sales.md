@@ -1,0 +1,51 @@
+## Get sales reference
+
+The code below gives an example of how to use the client to get sales references.
+```python3
+import valueguard
+
+vgClient = valueguard.Client()
+vgClient.authenticate("<username>", "<password>")
+
+
+print(vgClient.sales(search_criteria={
+    "id":"234234234234"
+}))
+```
+
+## Field list
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| id | sale id | 324234234234324 | 
+| street | Street name in address | 1:a villagatan | 
+| number | Street number in address | 1 | 
+| letter | Letter after street number in address, if any | A | 
+| rooms | Number of rooms for areas above 7sqm, <br> excluding kitchen and bathroom | 5 | 
+| living_area | Area of residence in sqm | 137 | 
+| floor | The floor of the residence | 2 | 
+| floors | The highest floor on the address | 2 |
+| construction_year | Year it was built | 1920 | 
+| category | apartment for apartments, house for detached houses, town houses etc.| apartment |
+| plot_area | Area of the plot belonging to the residence in sqm | 896 | 
+| sold_price | Price the property was sold for | 1900000 | 
+| monthly_fee | Monthly fee | 3654 |
+| recounted_price | Recounted price to current value | 2300000 | 
+| contract_date | The day the sales contract was signed for the | 2018-03-12 | 
+| rt90x | rt90 x-coordinate | 6591922.9	 |
+| rt90y | rt90 y-coordinate | 1621232.7 |
+
+
+## Search criteria fields
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| category | Category of residence | apartment |
+| id | sale id | 123123123123 |
+
+
+## Raw request
+#### Get
+```bash
+curl https://api.valueguard.se/v1/sales?access_token={access_token}&id={id}
+```
