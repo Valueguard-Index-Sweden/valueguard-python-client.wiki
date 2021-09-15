@@ -1,4 +1,4 @@
-## Get sales reference
+## Get sales
 
 The code below gives an example of how to use the client to get sales references.
 ```python3
