@@ -30,5 +30,5 @@ with open(ad_id + '.pdf', 'wb') as f:
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/ads_pdf?access_token={access_token}&ad_id={Adid}
+curl https://api.valueguard.se/v1/ads_pdf?access_token={access_token}&ad_id={ad_id}
 ```
