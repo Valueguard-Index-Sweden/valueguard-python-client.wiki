@@ -22,7 +22,7 @@ with open(ad_id + '.pdf', 'wb') as f:
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | category | Category of residence | apartment |
-| id | sale id | 12312312 |
+| id | ad id | 12312312 |
 | residential_registry_id | residential_registry_id | 481515 |
 
 
