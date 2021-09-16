@@ -1,6 +1,6 @@
 ## Get ads
 
-The code below gives an example of how to use the client to get sales.
+The code below gives an example of how to use the client to get ads.
 ```python3
 import valueguard
 
@@ -16,7 +16,7 @@ print(vgClient.ads(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| id | sale id | 324234 | 
+| id | ad id | 324234 | 
 | residential_registry_id | residential registry id | unique id (serial number) for all residences <br> source: Valueguard |
 | street | Street name in address | 1:a villagatan | 
 | number | Street number in address | 1 | 
@@ -42,7 +42,7 @@ print(vgClient.ads(search_criteria={
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | category | Category of residence | apartment |
-| id | sale id | 12312312 |
+| id | ad id | 12312312 |
 | residential_registry_id | residential_registry_id | 481515 |
 
 
