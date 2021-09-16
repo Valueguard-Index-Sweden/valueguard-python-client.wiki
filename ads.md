@@ -34,8 +34,8 @@ print(vgClient.ads(search_criteria={
 | registered_date | When the ad was registerd | 2012-03-23 |
 | delete_date | When the ad was removed | 2017-03-23 |
 | url | URL of ad | https://webpage.se/ad/2 |
-| rt90x | double | 6586700 | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 |
-| rt90y | double | 1367905 | Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 |
+| rt90x | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 |  
+| rt90y |  Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007  | 1367905 |
 
 ## Search criteria fields
 
