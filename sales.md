@@ -33,6 +33,7 @@ print(vgClient.sales(search_criteria={
 | recounted_price | Recounted price to current value | 2300000 | 
 | index_id | index used to recount price | 292392932323 | 
 | contract_date | The day the sales contract was signed for the | 2018-03-12 | 
+| error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
 | rt90x | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700.0 |  
 | rt90y |  Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007  | 1367905.0 |
 
