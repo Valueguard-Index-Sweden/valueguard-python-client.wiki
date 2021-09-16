@@ -29,6 +29,7 @@ print(vgClient.ads(search_criteria={
 | price | Last price on the ad | 1900000 | 
 | monthly_fee | Monthly fee | 3654 |
 | error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
+| firm | firm | notar |
 | active | that the ad is currently active | True |
 | has_pdf | if the ad has and pdf snapshot | True |
 | registered_date | When the ad was registerd | 2012-03-23 |
@@ -44,7 +45,9 @@ print(vgClient.ads(search_criteria={
 | category | Category of residence | apartment |
 | id | ad id | 12312312 |
 | residential_registry_id | residential_registry_id | 481515 |
-
+| active | that the ad is currently active  | True |
+| has_pdf |  if the ad has and pdf snapshot  | True |
+| firm | firm | notar |
 
 
 ## Raw request
