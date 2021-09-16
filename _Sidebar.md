@@ -33,6 +33,11 @@
 * [Sales](sales)
 * [Sales reference](sales-reference)
 
+## Ads (In progress)
+* [General description](ads-general-description)
+* [Ads](ads)
+* [Ads pdf](ads-pdf)
+
 ## Index
 * [General description](index-general-description)
 * [Index normalized](index-normalized)
