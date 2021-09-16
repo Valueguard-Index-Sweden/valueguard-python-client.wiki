@@ -33,7 +33,7 @@
 * [Sales](sales)
 * [Sales reference](sales-reference)
 
-## Ads (In progress)
+## Ads
 * [General description](ads-general-description)
 * [Ads](ads)
 * [Ads pdf](ads-pdf)
