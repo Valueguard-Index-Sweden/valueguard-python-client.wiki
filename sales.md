@@ -17,7 +17,7 @@ print(vgClient.sales(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| id | sale id | 324234234234324 | 
+| id | sale id | 3242342342 | 
 | street | Street name in address | 1:a villagatan | 
 | number | Street number in address | 1 | 
 | letter | Letter after street number in address, if any | A | 
