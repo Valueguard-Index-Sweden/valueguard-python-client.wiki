@@ -20,6 +20,7 @@ print(vgClient.sales_reference(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
+| id | sale id | 3242342342 | 
 | street | Street name in address | 1:a villagatan | 
 | number | Street number in address | 1 | 
 | letter | Letter after street number in address, if any | A | 
@@ -34,6 +35,7 @@ print(vgClient.sales_reference(search_criteria={
 | monthly_fee | Monthly fee | 3654 |
 | recounted_price | Recounted price to current value | 2300000 | 
 | contract_date | The day the sales contract was signed for the | 2018-03-12 | 
+| relevance | relevance score on the sold residence, lower is better | 0.32 | 
 
 
 ## Search criteria fields
