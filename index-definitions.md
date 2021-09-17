@@ -1,4 +1,3 @@
-## Index normalized
 The code below gives an example of how to get index definitions from a name like search
 ```python3
 import valueguard
