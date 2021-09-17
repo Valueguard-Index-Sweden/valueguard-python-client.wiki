@@ -1,1 +1,1 @@
-> TODO
+More information about the ad-enpoint will arrive here soon.
