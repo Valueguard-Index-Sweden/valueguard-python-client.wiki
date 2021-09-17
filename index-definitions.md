@@ -19,7 +19,7 @@ print(vgClient.index_definitions(search_criteria={
 ## Raw response
 
 ```javascript
-[{
+{'index_definitions':[{
     "id": 110001800403,
     "full_name": "HOX Flats Stockholm",
     "short_name": "Stockholm BR",
@@ -37,7 +37,7 @@ print(vgClient.index_definitions(search_criteria={
     "last_publishing_date": "2006-02-11 09:00:00.0",
     "max_i_average_date": "2006-01-15",
     
-}, ...]
+}, ...]}
 ```
 
 ## Search criteria fields
