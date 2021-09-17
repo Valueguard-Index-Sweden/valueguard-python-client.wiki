@@ -42,7 +42,7 @@ print(vgClient.ads(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| category | Category of residence | apartment |
+| category | category of residence | apartment |
 | id | ad id | 12312312 |
 | residential_registry_id | residential_registry_id | 481515 |
 | active | that the ad is currently active  | True |
