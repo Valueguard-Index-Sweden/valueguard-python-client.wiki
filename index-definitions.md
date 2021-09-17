@@ -51,5 +51,5 @@ print(vgClient.index_definitions(search_criteria={
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/index/definitions?access_token={access_token}&name_like={id}
+curl https://api.valueguard.se/v1/index/definitions?access_token={access_token}&name_like={name_like}
 ```
