@@ -30,18 +30,18 @@
 
 ## Sales
 * [General description](sales-general-description)
-* [Sales](sales)
+* [Sales*](sales)
 * [Sales reference](sales-reference)
 
 ## Ads
-* [General description](ads-general-description)
-* [Ads](ads)
-* [Ads pdf](ads-pdf)
+* [General description*](ads-general-description)
+* [Ads*](ads)
+* [Ads pdf*](ads-pdf)
 
 ## Index
 * [General description](index-general-description)
 * [Index normalized](index-normalized)
-* [Index definitions](index-definitions)
+* [Index definitions*](index-definitions)
 * [Publishing calendar](index-publishing-calendar)
 * [Best index](best-index)
 * [Index recount](index-recount)
