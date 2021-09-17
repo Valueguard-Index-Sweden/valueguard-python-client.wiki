@@ -41,6 +41,7 @@
 ## Index
 * [General description](index-general-description)
 * [Index normalized](index-normalized)
+* [Index definitions](index-definitions)
 * [Publishing calendar](index-publishing-calendar)
 * [Best index](best-index)
 * [Index recount](index-recount)
