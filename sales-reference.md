@@ -36,6 +36,7 @@ print(vgClient.sales_reference(search_criteria={
 | recounted_price | Recounted price to current value | 2300000 | 
 | contract_date | The day the sales contract was signed for the | 2018-03-12 | 
 | relevance | relevance score on the sold residence, lower is better | 0.32 | 
+| own_sale | if the sale is from the same real estate agency as the logged-in user. <br>  <b>null</b> = No brokerage agency set <br> <b>True</b> = From the same real estate agency <br> <b>False</b> = Not from the same real estate agency| True | 
 
 
 ## Search criteria fields
