@@ -5,10 +5,19 @@ import valueguard
 vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
-
 print(vgClient.index_normalized(search_criteria={
     "id":110001800403
 }))
+```
+
+To get a public index
+```python3
+
+import valueguard
+vgClient = valueguard.Client()
+print(vgClient.index_normalized(search_criteria={
+    "id":701012009000044
+}, public=True))
 ```
 
 ## Raw response
@@ -74,8 +83,30 @@ print(vgClient.index_normalized(search_criteria={
 | reference_date | Reference date | 2017-12-24 | 
 | reference_value | Reference value | 1500000 | 
 
+## Public index
+| Index id  | Index name | 
+| ------------- | ------------- |
+| 110001800403 | HOX Flats Stockholm |
+| 110012800403 | HOX Flats Malmoe |
+| 110014800403 | HOX Flats Gothenburg |
+| 110090000421 | HOX Flats Medium Cities Sweden |
+| 110099990421 | HOX Flats Sweden|
+| 701012009000044 | HOX Houses Sweden |
+| 701012009999044 | HOX Houses Medium Cities Sweden |
+| 201012007191044 | HOX Malmö Villa |
+| 201012007211044 | HOX Göteborg Villa |
+| 701012007011044 | HOX Stockholm Villa |
+| 701019009000044 | HOX Sverige |
+
+
 ## Raw request
 #### Get
 ```bash
 curl https://api.valueguard.se/v1/index/normalized?access_token={access_token}&id={id}
+```
+
+## Raw public index request
+#### Get
+```bash
+curl https://api.valueguard.se/v1/index/normalized/public?&id={id}
 ```
