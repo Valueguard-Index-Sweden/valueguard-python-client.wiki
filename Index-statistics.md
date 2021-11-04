@@ -41,7 +41,7 @@ print(vgClient.index_statistics(search_criteria={
 | ------------- | ------------- | ------------- | 
 | id | Index id | 701019009000044 |
 
-## Public index id's
+## Public index
 | Index id  | Index name | 
 | ------------- | ------------- |
 | 110001800403 | HOX Flats Stockholm |
