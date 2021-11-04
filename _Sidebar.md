@@ -45,5 +45,6 @@
 * [Publishing calendar](index-publishing-calendar)
 * [Best index](best-index)
 * [Index recount](index-recount)
+* [Index statistics](index-statistics)
 
 
