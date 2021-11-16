@@ -65,7 +65,7 @@ Sometimes we are unable to give a valuation for an object. For example, sometime
 | floors_reference | The highest floor in the building residence | 4 |
 | lot_size_reference | Lot size | 52 |
 | rooms_reference | Number of rooms | 4 |
-| side_area_reference | Side area | 21 |
+| side_area_reference | Side or ancillary area | 21 |
 | build_year_reference | Year residence was built | 1976 |
 | monthly_fee_reference | Monthly fee | 6000 |
 | standard_points_reference | a number between 0-59 based on assessed value measuring the condition of the residence | 30 |
