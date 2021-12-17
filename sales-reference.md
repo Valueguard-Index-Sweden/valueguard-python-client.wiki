@@ -33,6 +33,8 @@ print(vgClient.sales_reference(search_criteria={
 | plot_area | Area of the plot belonging to the residence in sqm | 896 | 
 | sold_price | Price the property was sold for | 1900000 | 
 | monthly_fee | Monthly fee | 3654 |
+| rt90x | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 | 
+| rt90y | Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 1367905 | 
 | recounted_price | Recounted price to current value | 2300000 | 
 | contract_date | The day the sales contract was signed for the | 2018-03-12 | 
 | relevance | relevance score on the sold residence, lower is better | 0.32 | 
