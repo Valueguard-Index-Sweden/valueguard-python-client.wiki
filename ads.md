@@ -21,7 +21,7 @@ print(vgClient.ads(search_criteria={
 | street | Street name in address | 1:a villagatan | 
 | number | Street number in address | 1 | 
 | letter | Letter after street number in address, if any | A | 
-| rooms | Number of rooms for areas above 7sqm, <br> excluding kitchen and bathroom | 5 | 
+| rooms | Number of rooms| 5 | 
 | living_area | Area of residence in sqm | 137 | 
 | construction_year | Year it was built | 1920 | 
 | ancillary_area | Ancillary area in sqm, not part of the primary building area | 23 |
