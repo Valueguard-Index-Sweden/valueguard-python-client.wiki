@@ -1,1 +1,1 @@
-More information about the ad-enpoint will arrive here soon.
+More information about the ad-endpoint will arrive here soon.
