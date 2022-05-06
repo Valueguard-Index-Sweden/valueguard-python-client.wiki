@@ -47,4 +47,6 @@
 * [Index recount](index-recount)
 * [Index statistics](index-statistics)
 
+---
+*= **only for internal use**
 
