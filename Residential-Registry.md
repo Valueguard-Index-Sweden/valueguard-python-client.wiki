@@ -87,7 +87,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | postal_area | varchar(40) | Karlstad | postal area
 | house_nr | mediumint(5) | 1 | unique number on every house belonging to the same property
 | apartment_nr | smallint(4) | 1101 | unique number on every apartment at the same address
-| living_space | double | 137 | area of residence in sqm (only for houses)<br> source: Lägenhetsregistret washed with Fastighetsregistret LMV
+| living_space | double | 137 | area of residence in sqm <br> source: Lägenhetsregistret washed with Fastighetsregistret LMV
 | apartment_area | smallint(4) | 137 | area of residence in sqm (all home types)<br> source: Lägenhetsregistret LMV
 | rooms | double | 5 | number of rooms for areas above 7sqm, excluding kitchen and bathroom (not available for houses)
 | floor | double | 2 | the floor of the residence
