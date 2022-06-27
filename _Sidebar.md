@@ -48,7 +48,7 @@
 * [Index statistics](index-statistics)
 
 ## Area [Coming soon]
-* [Area description](area-general-description)
+* [General description](area-general-description)
 * [Area](area)
 * [Area category](area-category)
 * [Area information](area-information)
