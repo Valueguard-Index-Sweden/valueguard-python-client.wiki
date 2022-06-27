@@ -47,6 +47,15 @@
 * [Index recount](index-recount)
 * [Index statistics](index-statistics)
 
+## Area [Coming soon]
+* [Area description](area-general-description)
+* [Area](area)
+* [Area category](area-category)
+* [Area information](area-information)
+* [Area information key](area-information-key)
+* [Area information tag](area-information-tag)
+* [Area information polygon](area-information-polygon)
+
 ---
 *= **only for internal use**
 
