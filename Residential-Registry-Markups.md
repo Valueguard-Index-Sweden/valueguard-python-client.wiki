@@ -202,8 +202,12 @@ When you get NULL for a field in this table, that means that it has changed from
 | updated_at_max | 2019-10-01 | Maximum update date | 
 | updated_at_min | 1995-03-19 | Minimum update date | 
 | updated_from | public_data | Designates the source of an update. [List of sources](#Updated_from)
+
 ## Raw request
 ```
 curl https://api.valueguard.se/v1/residential/registry/markups?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &id="22133"...}
 ```
+
+## Normal use cases in Jupyter notebook
+* [Residential_registry_markups (Update from public data)](./notebooks/valueguard_api/residential_registry/residential_registry_full_download.ipynb)
 
