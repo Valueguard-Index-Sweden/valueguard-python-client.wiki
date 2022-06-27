@@ -209,5 +209,5 @@ curl https://api.valueguard.se/v1/residential/registry/markups?access_token={ACC
 ```
 
 ## Normal use case in Jupyter notebook
-* [Residential_registry_markups (Update from public data)](./notebooks/valueguard_api/residential_registry/residential_registry_full_download.ipynb)
+* [Residential_registry_markups (Update from public data)](https://github.com/Valueguard-Index-Sweden/valueguard-jupyter-notebooks/notebooks/valueguard_api/residential_registry/residential_registry_full_download.ipynb)
 
