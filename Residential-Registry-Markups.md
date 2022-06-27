@@ -208,6 +208,6 @@ When you get NULL for a field in this table, that means that it has changed from
 curl https://api.valueguard.se/v1/residential/registry/markups?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &id="22133"...}
 ```
 
-## Normal use cases in Jupyter notebook
+## Normal use case in Jupyter notebook
 * [Residential_registry_markups (Update from public data)](./notebooks/valueguard_api/residential_registry/residential_registry_full_download.ipynb)
 
