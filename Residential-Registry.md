@@ -179,3 +179,8 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 curl https://api.valueguard.se/v1/residential/registry?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &address="Vangsbyvägen"...}
 ```
 
+## Normal use case in Jupyter notebook
+* [Residential_registry (Full download)](./notebooks/valueguard_api/residential_registry/residential_registry_full_download.ipynb)
+
+
+
