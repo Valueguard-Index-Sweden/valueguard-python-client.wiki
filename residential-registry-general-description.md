@@ -7,3 +7,6 @@ You can use this either to update the Residential Registry without downloading t
 * The variable "construction_year" is missing on **9** percent of houses (2-4 percent missing for houses built 1980 and earlier) and **30** percent of apartments, a total of **22** percent of all homes. It is possible to mark up the build year in around 20 percent of these objects by using swedb_markup (sales and ads).
 * The registry is complete with number of rooms and kitchen type for apartments
 * The matching percentage of sold homes to the registry is **94.3** percent for sales within the last 12 months and **97.5** percent for all older sales
+
+## Markups Logic
+awdawd
