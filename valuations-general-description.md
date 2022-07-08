@@ -18,6 +18,7 @@ In December of 2020, Valueguard analyzed uncertainty levels for our valuations. 
 
 Share of valuations in each category, per feb-mar 2022:
 | Quality | Share |
+| ------------- | ------------- |
 | 1 | <0.5% |
 | 2 | 8% |
 | 3 | 29% |
