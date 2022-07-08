@@ -1,3 +1,5 @@
+For an explanation of the Markups logic, please see [General Description](https://github.com/Valueguard-Index-Sweden/valueguard-jupyter-notebooks/blob/main/notebooks/valueguard-residential-registry-full.ipynb)
+
 ## Update the residential registry data
 The code below gives an example of how you would use the client to fetch all markups.
 ```python
