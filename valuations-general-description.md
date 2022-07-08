@@ -6,7 +6,7 @@
 
 
 ### Deviation across different quality levels
-In December of 2020, Valueguard analyzed uncertainty levels for our valuations. This is the result.
+In December of 2020, Valueguard analyzed uncertainty levels for our valuations. Valuations were made with all parameters, i.e. no missing fields such as build year. This is the result.
 | Quality | Median deviation | Share within 10% | Deviation at 95th percentile |
 | ------------- | ------------- | ------------- | ------------- |
 | | Detached house - Flat | Detached house - Flat | Detached house - Flat |
@@ -16,3 +16,10 @@ In December of 2020, Valueguard analyzed uncertainty levels for our valuations. 
 | 4 - good | 9% - 6% | 52% - 71% | 34% - 21% |
 | 5 - high certainty | 6% - 6% | 76% - 79% | 19% - 18% |
 
+Share of valuations in each category, per feb-mar 2022:
+| Quality | Share |
+| 1 | <0.5% |
+| 2 | 8% |
+| 3 | 29% |
+| 4 | 61% |
+| 5 | 3% |
