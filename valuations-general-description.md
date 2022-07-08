@@ -4,6 +4,9 @@
 - Accuracy ranges from excellent, in the case of inner-city apartments, to low, in the case of detached homes in sparsely populated inland areas in the north
 - We also prepare valuations on our residential registry that can be fetched in bulk: https://github.com/Valueguard-Index-Sweden/valueguard-python-client/wiki/residential-registry-valuations
 
-Quality | Median deviation | Share within 10% | Deviation at 95th percentile
- | Detached house - Flat | | Detached house - Flat | Detached house - Flat
+
+### Deviation across different quality levels
+| Quality | Median deviation | Share within 10% | Deviation at 95th percentile
+| | Detached house - Flat | | Detached house - Flat | Detached house - Flat
+| ------------- | ------------- | ------------- | ------------- |
 1 - high uncertainty | 
