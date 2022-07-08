@@ -8,5 +8,5 @@
 ### Deviation across different quality levels
 | Quality | Median deviation | Share within 10% | Deviation at 95th percentile |
 | ------------- | ------------- | ------------- | ------------- |
-| | Detached house - Flat | Detached house - Flat | Detached house - Flat
+| | Detached house - Flat | Detached house - Flat | Detached house - Flat |
 | 1 - high uncertainty | 46% - 47% | 0% - 0% | 586% - 47% |
