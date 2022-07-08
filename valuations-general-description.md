@@ -10,3 +10,8 @@
 | ------------- | ------------- | ------------- | ------------- |
 | | Detached house - Flat | Detached house - Flat | Detached house - Flat |
 | 1 - high uncertainty | 46% - 47% | 0% - 0% | 586% - 47% |
+| 2 - uncertain | 26% - 21% | 22% - 25% | 112% - 55% |
+| 3 - decent | 17% - 10% | 30% - 48% | 70% - 38% |
+| 4 - good | 9% - 6% | 52% - 71% | 34% - 21% |
+| 5 - high certainty | 6% - 6% | 76% - 79% | 19% - 18% |
+
