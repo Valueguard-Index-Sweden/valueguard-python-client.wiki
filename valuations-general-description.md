@@ -6,6 +6,7 @@
 
 
 ### Deviation across different quality levels
+In December of 2020, Valueguard analyzed uncertainty levels for our valuations. This is the result.
 | Quality | Median deviation | Share within 10% | Deviation at 95th percentile |
 | ------------- | ------------- | ------------- | ------------- |
 | | Detached house - Flat | Detached house - Flat | Detached house - Flat |
