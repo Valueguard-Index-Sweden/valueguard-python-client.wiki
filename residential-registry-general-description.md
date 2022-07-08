@@ -9,4 +9,4 @@ You can use this either to update the Residential Registry without downloading t
 * The matching percentage of sold homes to the registry is **94.3** percent for sales within the last 12 months and **97.5** percent for all older sales
 
 ## Markups Logic
-awdawd
+The main residential registry table contains a snapshot of what homes exist in Sweden today, and what they are like. This snapshot is updated quarterly. All changes to this table are recorded in the Markups table. This means that you can use it to track changes over time and go back and look at what the Swedish housing market looked like X years ago. The Markups table also contains extra information from other sources, such as ads. For example, the build year of a house might be wrong or missing in the Land Registry database but we have recorded an ad saying it is X. We then add that in the Markups table, but not in the main residential registry table since that one contains only public information. Build year is a good example since it is often missing or faulty in the public records, especially for homes built before 1929 or for newly built homes. 
