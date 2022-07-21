@@ -173,7 +173,7 @@ print (vgClient.residential_registry_markups(offset=0, limit=limit, search_crite
  private_user | update from someone who manually writes us to inform us of an error (usually resident)
  ads | update originating in a broker ad for this object
 sales | update originating in sales data
- commercial_site | update where a user at hitta.se sends in corrections through that website
+ commercial_site | update where a user at some commercial site sends in corrections through that website
  valueguard_internal | Updates of internal variables, for example vacation_like_home
 
 
