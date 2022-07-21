@@ -155,7 +155,7 @@ print (vgClient.residential_registry_markups(offset=0, limit=limit, search_crite
 | probability_deleted | decimal(3,2) | 0.00 | percentage that it no longer exists
 | area_id | int(9) | 7850 | id for area_name
 | area_name | varchar(60) | Karlstad_Romstad/Strand | Valueguard's own neighbourhood definitions
-| updated_at | varchar(10) | 2016-06-19| latest date of update from the sources. <br> ads: ad date <br> hitta.se: update date with bank-id <br> private_user: date for register in system <br> public_data: date for delivery from LM <br> sales: contract date
+| updated_at | varchar(10) | 2016-06-19| latest date of update from the sources. <br> ads: ad date <br> commercial_site: update date with bank-id <br> private_user: date for register in system <br> public_data: date for delivery from LM <br> sales: contract date
 | updated_from | varchar(60) | public_data | designates the source of an update. [List of sources](#Updated_from)
 | county_code | varchar(2)  | 05 | County code
 | municipality_code | varchar(2) | 13 | Municipality code
@@ -173,7 +173,7 @@ print (vgClient.residential_registry_markups(offset=0, limit=limit, search_crite
  private_user | update from someone who manually writes us to inform us of an error (usually resident)
  ads | update originating in a broker ad for this object
 sales | update originating in sales data
- hitta.se | update where a user at hitta.se sends in corrections through that website
+ commercial_site | update where a user at hitta.se sends in corrections through that website
  valueguard_internal | Updates of internal variables, for example vacation_like_home
 
 
