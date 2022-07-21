@@ -116,7 +116,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | probability_deleted | decimal(3,2) | 0.00 | sometimes we know 3/4 out of a group of homes are deleted, but we do not know which 3. Then all get 0.75 here
 | area_id | int(9) | 7850 | id for area_name
 | area_name | varchar(60) | Karlstad_Romstad/Strand | Valueguard's own neighbourhood definitions
-| updated_at | varchar(10) | 2016-06-19 | latest date of update from the sources. <br>  ads: ad date <br> hitta.se: update date with bank-id <br> private_user: date for register in system <br> **public_data: date for delivery from LM** <br> sales: contract date
+| updated_at | varchar(10) | 2016-06-19 | latest date of update from the sources. <br>  ads: ad date <br> commercial_site: update date with bank-id <br> private_user: date for register in system <br> **public_data: date for delivery from LM** <br> sales: contract date
 | updated_from | varchar(60) | public_data | designates the source of an update <br> **OBS! Only public_data in this registry!** <br> For other sources, see [markups](/Valueguard-Index-Sweden/valueguard-python-client/wiki/residential-registry-markups).
 | county_code | varchar(2)  | 05 | County code
 | municipality_code | varchar(2) | 13 | Municipality code
