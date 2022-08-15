@@ -10,11 +10,10 @@ vgClient = valueguard.Client()
 vgClient.server_url = api_host
 vgClient.authenticate("<username>", "<password>")
 
-vgClient.access_token
+print(vgClient.area(search_criteria={
+"name":"Huddinge"
+}))
 
-url = api_host + "/v1/area?access_token=" + vgClient.access_token + "<search criteria>"
-response = requests.request("GET", url, headers={}, data={})
-pandas.DataFrame(response.json()['areas'])
 ```
 
 ## Search criteria fields
