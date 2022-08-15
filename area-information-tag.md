@@ -16,7 +16,7 @@ print(vgClient.area_information_tags(search_criteria={
 | ------------- | ------------- | ------------- | 
 | name | Name of the information tag | Befolkningsstatistik | 
 | id | ID of the information tag | 2 | 
-| product | Boolean of ??? | False | 
+| product | Is it a product? | False | 
 
 ## Raw request
 #### Get
