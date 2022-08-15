@@ -5,7 +5,7 @@ import valueguard
 vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
-print(vgClient.area_information_field(search_criteria={
+print(vgClient.area_information_fields(search_criteria={
 "name":"Befolkningsmängd"
 }))
 ```
