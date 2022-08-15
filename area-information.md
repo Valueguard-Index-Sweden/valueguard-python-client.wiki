@@ -14,7 +14,7 @@ vgClient.access_token
 
 url = api_host + "/v1/area/information?access_token=" + vgClient.access_token + "&area_ids=5&key_ids=1"
 response = requests.request("GET", url, headers={}, data={})
-pandas.DataFrame(response.json()['area_information'])[:10]
+pandas.DataFrame(response.json()['area_information'])
 ```
 
 ## Search criteria fields
