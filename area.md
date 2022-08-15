@@ -17,6 +17,15 @@ response = requests.request("GET", url, headers={}, data={})
 pandas.DataFrame(response.json()['areas'])[:10]
 ```
 
+## Search criteria fields
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| name | Name of municipality | Huddinge | 
+| id | ID | 6 | 
+| key | Key | 0126 | 
+Add Category_id&name&municipality(?)
+
 ## Raw request
 #### Get
 ```bash
