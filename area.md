@@ -21,10 +21,11 @@ pandas.DataFrame(response.json()['areas'])[:10]
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| name | Name of municipality | Huddinge | 
-| id | ID | 6 | 
-| key | Key | 0126 | 
-Add Category_id&name&municipality(?)
+| name | Name of area | Huddinge | 
+| id | ID of area | 6 | 
+| key | Key of area | 0126 | 
+| category_id | ID of category | 1 | 
+| category_name | Name of category | municipality | 
 
 ## Raw request
 #### Get
