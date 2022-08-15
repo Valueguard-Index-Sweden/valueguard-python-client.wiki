@@ -14,7 +14,7 @@ print(vgClient.area_polygons(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| area_ids | List of area IDs | 1, 2, 3 | 
+| area_ids | List of area IDs | {1, 2, 3} | 
 
 ## Raw request
 #### Get
