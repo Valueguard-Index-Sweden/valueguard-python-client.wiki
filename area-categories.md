@@ -11,5 +11,5 @@ print(vgClient.area_categories())
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/area/category?access_token={access_token}&id={id}
+curl https://api.valueguard.se/v1/area/category?access_token={access_token}
 ```
