@@ -1,20 +1,13 @@
 The code below gives an example of how to use the client to get area information tag data
 ```python3
 import valueguard
-import requests
-import pandas
-
-api_host="<api_host>"
 
 vgClient = valueguard.Client()
-vgClient.server_url = api_host
 vgClient.authenticate("<username>", "<password>")
 
-vgClient.access_token
-
-url = api_host + "/v1/area/information/tag?access_token=" + vgClient.access_token +"<search criteria>"
-response = requests.request("GET", url, headers={}, data={})
-pandas.DataFrame(response.json()['area_information_tags'])
+print(vgClient.area_information_tag(search_criteria={
+"name":"Befolkningsstatistik"
+}))
 ```
 
 ## Search criteria fields
