@@ -1,20 +1,13 @@
 The code below gives an example of how to use the client to get area information polygon data
 ```python3
 import valueguard
-import requests
-import pandas
-
-api_host="<api_host>"
 
 vgClient = valueguard.Client()
-vgClient.server_url = api_host
 vgClient.authenticate("<username>", "<password>")
 
-vgClient.access_token
-
-url = api_host + "/v1/area/polygon?access_token=" + vgClient.access_token +"<search criteria>"
-response = requests.request("GET", url, headers={}, data={})
-response.json()['area_polygons']
+print(vgClient.area(search_criteria={
+"area_ids":1, 2, 3
+}))
 ```
 
 ## Required search criteria fields
