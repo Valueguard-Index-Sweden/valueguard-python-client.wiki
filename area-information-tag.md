@@ -12,7 +12,7 @@ vgClient.authenticate("<username>", "<password>")
 
 vgClient.access_token
 
-url = api_host + "/v1/area/information/tag?access_token=" + vgClient.access_token +"<search_criteria>"
+url = api_host + "/v1/area/information/tag?access_token=" + vgClient.access_token +"<search criteria>"
 response = requests.request("GET", url, headers={}, data={})
 pandas.DataFrame(response.json()['area_information_tags'])
 ```
