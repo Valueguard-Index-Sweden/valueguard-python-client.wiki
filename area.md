@@ -1,13 +1,8 @@
 The code below gives an example of how to use the client to get area data
 ```python3
 import valueguard
-import requests
-import pandas
-
-api_host="<api_host>"
 
 vgClient = valueguard.Client()
-vgClient.server_url = api_host
 vgClient.authenticate("<username>", "<password>")
 
 print(vgClient.area(search_criteria={
