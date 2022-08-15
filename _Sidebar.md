@@ -50,7 +50,7 @@
 ## Area [Coming soon]
 * [General description](area-general-description)
 * [Area](area)
-* [Area category](area-category)
+* [Area categories](area-categories)
 * [Area information](area-information)
 * [Area information field](area-information-field)
 * [Area information tag](area-information-tag)
