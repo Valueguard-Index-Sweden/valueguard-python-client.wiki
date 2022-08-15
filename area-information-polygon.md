@@ -17,7 +17,7 @@ response = requests.request("GET", url, headers={}, data={})
 response.json()['area_polygons']
 ```
 
-## Search criteria fields
+## Required search criteria fields
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
