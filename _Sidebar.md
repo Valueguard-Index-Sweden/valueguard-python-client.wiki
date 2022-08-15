@@ -52,7 +52,7 @@
 * [Area](area)
 * [Area category](area-category)
 * [Area information](area-information)
-* [Area information key](area-information-key)
+* [Area information field](area-information-field)
 * [Area information tag](area-information-tag)
 * [Area information polygon](area-information-polygon)
 
