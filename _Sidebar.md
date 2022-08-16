@@ -47,7 +47,7 @@
 * [Index recount](index-recount)
 * [Index statistics](index-statistics)
 
-## Area [Coming soon]
+## Area
 * [General description](area-general-description)
 * [Area](area)
 * [Area categories](area-categories)
