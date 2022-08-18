@@ -6,7 +6,7 @@ vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
 print(vgClient.area_polygons(search_criteria={
-"area_ids":{1, 2, 3}
+"area_ids":"1, 2, 3"
 }))
 ```
 
