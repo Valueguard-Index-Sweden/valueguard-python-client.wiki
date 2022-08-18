@@ -12,7 +12,8 @@ print(vgClient.area_categories())
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| areaCategories | Category of areas | municipality | 
+| id | ID of category | 1 | 
+| name | Name of category | municipality |
 
 ## Raw request
 #### Get
