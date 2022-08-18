@@ -10,6 +10,12 @@ print(vgClient.area_polygons(search_criteria={
 }))
 ```
 
+## Field list
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| areaPolygons | List of coordinates | [17.78989779155691, 59.3178420664637] | 
+
 ## Required search criteria fields
 
 | Field name  | Description | Example |
