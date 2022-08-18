@@ -19,10 +19,6 @@ print(vgClient.areas(search_criteria={
 | id | ID of area | 6 | 
 | key | Key of area | 0126 | 
 | category | Category of area | 1 | 
-| boundaryWgs84LatMin | Lowest acceptable latitude coordinate | 59.334591 | 
-| boundaryWgs84LonMin | Lowest acceptable longitude coordinate | 18.063240 |
-| boundaryWgs84LatMax | Highest acceptable latitude coordinate | 59.434591 |
-| boundaryWgs84LonMax | Highest acceptable longitude coordinate | 18.163240 |
 
 ## Search criteria fields
 | Field name  | Description | Example |
