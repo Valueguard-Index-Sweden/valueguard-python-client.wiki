@@ -11,7 +11,7 @@ print(vgClient.areas(search_criteria={
 
 ```
 
-## Search criteria fields
+## Field list
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
@@ -20,6 +20,13 @@ print(vgClient.areas(search_criteria={
 | key | Key of area | 0126 | 
 | category_id | ID of category | 1 | 
 | category_name | Name of category | municipality | 
+
+## Search criteria fields
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| ids | ID of areas | {1,2,3} | 
+| category_ids | ID of categories | {1,2,3} |  
+| names | names of areas | Vallentuna | 
 
 ## Raw request
 #### Get
