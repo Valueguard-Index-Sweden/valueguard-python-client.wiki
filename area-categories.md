@@ -8,6 +8,12 @@ vgClient.authenticate("<username>", "<password>")
 print(vgClient.area_categories())
 ```
 
+## Field list
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| areaCategories | Category of areas | municipality | 
+
 ## Raw request
 #### Get
 ```bash
