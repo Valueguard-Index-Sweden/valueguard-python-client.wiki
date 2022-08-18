@@ -31,5 +31,5 @@ print(vgClient.areas(search_criteria={
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/area?access_token={access_token}&id={id}
+curl https://api.valueguard.se/v1/area?access_token={access_token}&ids={id}
 ```
