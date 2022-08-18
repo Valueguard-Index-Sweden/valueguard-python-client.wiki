@@ -10,12 +10,18 @@ print(vgClient.area_information_fields(search_criteria={
 }))
 ```
 
-## Search criteria fields
+## Field list
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | name | Name of information field | Befolkningsmängd | 
 | id | ID of information field | 1 | 
+
+## Search criteria fields
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| area_ids | ID of areas | {1, 2, 3} | 
 
 ## Raw request
 #### Get
