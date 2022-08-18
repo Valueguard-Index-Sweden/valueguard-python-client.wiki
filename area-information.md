@@ -27,6 +27,8 @@ print(vgClient.area_information(search_criteria={
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | area_ids | ID of areas | {1, 2, 3} | 
+| key_ids | ID of keys | {1, 2, 3} | 
+
 
 ## Raw request
 #### Get
