@@ -14,13 +14,17 @@ print(vgClient.area_information(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| area_id | ID of area | 5 | 
-| field_id | ID of field | 1 | 
-| field_name | Name of the information field | Befolkningsmängd | 
+| id | ID of area information entity | 1 | 
+| areaId | ID of area | 5 | 
+| field | field information | {'id': 1, 'name': 'Befolkningsmängd'} | 
 | value | Value of the chosen field | 1407 | 
 | unit | Unit of the chosen field | Antal människor | 
-| information_source_id | ID of the information source | 1 | 
-| information_source_name | Name of the information source | Befolkningsstatistik | 
+| createdAt | Creation datetime | 2022-06-07T22:00:00.000+0000 | 
+| updatedAt | Update datetime | 2022-06-07T22:00:00.000+0000 | 
+| validFrom | Valid from datetime | 2022-06-07T22:00:00.000+0000 | 
+| validTo | Valid to datetime | 2022-06-07T22:00:00.000+0000 | 
+| informationSource | Information about the information source | {'id': 1, 'name': 'Communal Ovevrlords'} | 
+| tags | Information about the area information tag | [{'id': 2, 'name': 'Befolkningsstatistik' ]} | 
 
 ## Search criteria fields
 
