@@ -61,6 +61,7 @@ Sometimes we are unable to give a valuation for an object. For example, sometime
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
+| use_lmv_area | Decider if area data from lantmäteriet is used | TRUE |
 | floor_reference | The floor of this particular residence | 3 |
 | floors_reference | The highest floor in the building residence | 4 |
 | lot_size_reference | Lot size | 52 |
