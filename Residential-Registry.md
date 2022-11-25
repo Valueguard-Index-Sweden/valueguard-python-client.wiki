@@ -174,15 +174,12 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | sensitive_data| Signals that a home might be sensitive, for GDPR reasons <br> 0 = Exclude sensitive data, and get only non-sensitive data <br> 1 = Get only sensitive data <br> For all data, just skip this parameter  | 0 |
 
 ## Explanation for error codes in construction_year
-* construction_year = -1 stands for missing build year in the Residential Registry. However construction_year = 1909 for houses and 1929 for flats/apartments also get recoded to -1 at our end. Se detailed explanation below.
-
-The cause of the "missingness problem" is probably this:
+* construction_year = -1 stands for missing build year in the Residential Registry. However construction_year = 1909 for houses and 1929 for flats/apartments also get recoded to -1 at our end.
+* The cause of the "missingness problem" is probably this:<br>
 A new Real Property Register (fastighetsregister) was created in 1910 which most likely is the cause to why in reality older buildings have a registered build year of 1909 (i.e. many buildings built prior to 1909 have a false build year of 1909 in the register).
 This is why we at our end recode build years equal to 1909 to -1 (missing) - because we can not know if the build year is true or not.
 In the register there are also build years older than 1909 and these may be due to owners having corrected the information about their properties in the register.
-
-Above applies for houses but flats/apartments have the corresponding issue with build year 1929 due to different but similar reasons.
- 
+* Above applies for houses but flats/apartments have the corresponding issue with build year 1929 due to different but similar reasons. 
 * An other reason to missingness is that even newer buildings may lack a build year in the register. This is most likely caused by the taxation register, from which the build year is collected for newer buildings, being updated every third year. This in combination with that we on our end only update our Residential Registry (bostadsregistret) with changes to the apartment information and not changes on the information about the buildings. Thus if the taxation register lacks a build year when we first receave the information about new apartments, we are not able to retrieve the information at a later point in time when the taxation register is updated with the information about the build year.
 
 ## Raw request
