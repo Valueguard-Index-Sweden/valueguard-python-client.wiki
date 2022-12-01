@@ -17,7 +17,7 @@ import valueguard
 vgClient = valueguard.Client()
 print(vgClient.index_normalized(search_criteria={
     "id":701012009000044
-}, public=True))
+}))
 ```
 
 ## Raw response
