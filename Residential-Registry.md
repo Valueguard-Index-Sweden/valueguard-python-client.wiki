@@ -81,7 +81,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | property_key | int(8) | 170053749 | unique id for all properties <br> source: Fastighetsregistret LMV
 | address | varchar(60) | 1:a villagatan 1, 65341 | address of the residence (street, nr, letter, postal code, postal area) <br> source: Fastighetsregistret LMV
 | street | varchar(60) | 1:a villagatan | street name in address
-| number | varchar(10) | 1 | number of the street in address
+| number | list | [1,3,None] | number of the street in address
 | letter | char(5) | A | letter of the street in address
 | postal_code | varchar(7) | 65341 | postal code
 | postal_area | varchar(40) | Karlstad | postal area
