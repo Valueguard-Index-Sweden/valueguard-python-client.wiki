@@ -54,6 +54,7 @@ print(vgClient.sales_reference(search_criteria={
 | rooms_reference | Number of rooms | 4 |
 | construction_year_reference | Year it was built| 1976 |
 | monthly_fee_reference | Monthly fee | 6000 |
+| use_fpr_data | Use data from fastighetsprisregistret | False |
 
 ## Raw request
 #### Get
