@@ -51,7 +51,7 @@
 * [General description](area-general-description)
 * [Area](area)
 * [Area polygon](area-polygon)
-* [Area categories](area-categories)
+* [Area category](area-category)
 * [Area information](area-information)
 * [Area information field](area-information-field)
 * [Area information tag](area-information-tag)
