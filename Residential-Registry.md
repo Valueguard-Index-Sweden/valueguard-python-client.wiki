@@ -83,6 +83,8 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | street | varchar(60) | 1:a villagatan | street name in address
 | number | list | [1,3,None] | number of the street in address
 | letter | char(5) | A | letter of the street in address
+| entrance | varchar(5) | U1 | entance of the address
+| is_meter_address | tinyint(1) | 1 | binary boolean (where 1=True) indicating if the address is a meter address
 | postal_code | varchar(7) | 65341 | postal code
 | postal_area | varchar(40) | Karlstad | postal area
 | house_nr | mediumint(5) | 1 | unique number on every house belonging to the same property
