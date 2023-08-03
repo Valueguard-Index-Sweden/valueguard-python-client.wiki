@@ -84,7 +84,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | number | list | [1,3,None] | number of the street in address
 | letter | char(5) | A | letter of the street in address
 | entrance | varchar(5) | U1 | entance of the address
-| is_meter_address | tinyint(1) | 1 | binary boolean (where 1=True) indicating if the address is a meter address
+| is_meter_address | tinyint(1) | 1 | 1 = the address is a meter address (i.e. the number of the address is of type "302-12") <br> 1 = the address is not a meter address
 | postal_code | varchar(7) | 65341 | postal code
 | postal_area | varchar(40) | Karlstad | postal area
 | house_nr | mediumint(5) | 1 | unique number on every house belonging to the same property
@@ -161,7 +161,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | letter | House's address letter | A |
 | number | House's address number | 34 |
 | entrance| Entrance to the residence | U1 |
-| is_meter_address | Binary boolean (where 1=True) indicating if the address is a meter address | 1 |
+| is_meter_address | 1 = the address is a meter address (i.e. the number of the address is of type "302-12") <br> 1 = the address is not a meter address | 1 |
 | property_key | Property's unique id | 170053749 |
 | ownership_type | Type of ownership | bostadsrätt |
 | building_type | Type of building | 21 |
