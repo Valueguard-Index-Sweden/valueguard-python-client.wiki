@@ -160,6 +160,8 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | street | Street name | villagatan |
 | letter | House's address letter | A |
 | number | House's address number | 34 |
+| entrance| Entrance to the residence | U1 |
+| is_meter_address | Binary boolean (where 1=True) indicating if the address is a meter address | 1 |
 | property_key | Property's unique id | 170053749 |
 | ownership_type | Type of ownership | bostadsrätt |
 | building_type | Type of building | 21 |
