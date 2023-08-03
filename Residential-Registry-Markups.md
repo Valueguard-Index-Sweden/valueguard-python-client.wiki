@@ -123,7 +123,7 @@ print (vgClient.residential_registry_markups(offset=0, limit=limit, search_crite
 | number | varchar(10) | 1 | number of the street in address
 | letter | char(5) | A | letter of the street in address
 | entrance| varchar(5) | U1 | entance of the address
-| is_meter_address| tinyint(1) | 1 | binary boolean (where 1=True) indicating if the address is a *meter address*
+| is_meter_address| tinyint(1) | 1 | 1 = the address is a meter address (i.e. the number of the address is of type "302-12") <br> 1 = the address is not a meter address
 | postal_code | varchar(7) | 65341 | postal code
 | postal_area | varchar(40) | Karlstad | postal area
 | house_nr | mediumint(5) | 1 | unique number on every house belonging to the same property
