@@ -83,7 +83,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | street | varchar(60) | 1:a villagatan | street name in address
 | number | list | [1,3,None] | number of the street in address
 | letter | char(5) | A | letter of the street in address
-| entrance | varchar(5) | U1 | entance of the address, empty sting (i.e. "") if not specified
+| entrance | varchar(5) | U1 | entance of the address, empty string (i.e. "") if not specified
 | is_meter_address | tinyint(1) | 1 | 1 = the address is a meter address (i.e. the number of the address is of type "302-12") <br> 0 = the address is not a meter address
 | postal_code | varchar(7) | 65341 | postal code
 | postal_area | varchar(40) | Karlstad | postal area
