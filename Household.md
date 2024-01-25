@@ -19,7 +19,7 @@ print(vgClient.household(search_criteria={"ssn":"yyyymmddxxxx"})))
 | address | Full address  | 1342234 Doktor Liborius gata 20 B lgh 1202 |
 | street | Name of the street | Doktor Liborius gata |
 | number | Street number associated with the address | 20 |
-| entrance | Specific entrance of the building, if applicable | B |
+| letter | Specific entrance of the building, if applicable | B |
 | apartment_nr | Specific apartment number within the building | 1202 |
 | postal_code | Postal code for the area | 41323 |
 | postal_area | The postal area in which the address is located | Göteborg |
