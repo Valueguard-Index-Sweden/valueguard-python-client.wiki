@@ -29,9 +29,9 @@ print(vgClient.residential_home(search_criteria={"ssn":"yyyymmddxxxx"})))
 
 ## Search criteria fields
 
-| Field name  | Description | 
-| ------------- | ------------- |
-| SSN | Social Security number | 
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- |
+| SSN | Social Security number |  yyyymmddxxxx |
 
 
 ## Raw request
