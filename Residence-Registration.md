@@ -32,5 +32,5 @@ vgClient.residence_registration(search_criteria={"address":'Doktor Liborius gata
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/residential/home/registration?access_token={access_token}&address={address}&city={city}&postal_code={postal_code}
+curl https://api.valueguard.se/v1/residence/registration?access_token={access_token}&address={address}&postal_area={postal_area}&postal_code={postal_code}
 ```
