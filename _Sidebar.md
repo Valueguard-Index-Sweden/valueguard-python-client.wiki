@@ -5,7 +5,7 @@
 * [Refresh token](refresh_token)
 
 # Functions
-## household
+## Household
 * [household](household)
 * [household Registration](household-registration)
 
