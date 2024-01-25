@@ -20,9 +20,9 @@ print(vgClient.residential_home(search_criteria={"ssn":"yyyymmddxxxx"})))
 | street | Name of the street | Doktor Liborius gata |
 | number | Street number associated with the address | 20 |
 | entrance | Specific entrance of the building, if applicable | B |
-| postal_code | Postal code for the area | 41323 |
 | apartment_nr | Specific apartment number within the building | 1202 |
-| city | The city in which the address is located | Göteborg |
+| postal_code | Postal code for the area | 41323 |
+| postal_area | The postal area in which the address is located | Göteborg |
 | municipality_code | Municipality code | 1480 |
 | home_registration_date | Date when the residence was registered | 2022-09-01 |
 
