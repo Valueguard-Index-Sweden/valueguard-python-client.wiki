@@ -5,9 +5,9 @@
 * [Refresh token](refresh_token)
 
 # Functions
-## Residential Home
-* [Residential Home](residential-home)
-* [Residential Home Registration](residential-home-registration)
+## Residence
+* [Residence Home](residential-home)
+* [Residence Registration](residential-home-registration)
 
 ## Residential Registry
 * [General description](residential-registry-general-description)
