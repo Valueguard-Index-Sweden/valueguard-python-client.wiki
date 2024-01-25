@@ -6,8 +6,8 @@
 
 # Functions
 ## Residence
-* [Residence Home](residential-home)
-* [Residence Registration](residential-home-registration)
+* [Residence](residence)
+* [Residence Registration](residence-registration)
 
 ## Residential Registry
 * [General description](residential-registry-general-description)
