@@ -25,7 +25,7 @@ vgClient.household_registration(search_criteria={"address":'Doktor Liborius gata
 
 | Field name  | Description |  Example | 
 | ------------- | ------------- | ------------- |
-| address | Full address | Doktor Liborius gata 20 B lgh 1202 |
+| address | Full address, exact match | Doktor Liborius gata 20 B lgh 1202 |
 | postal_area |The postal area in which the address is located | Göteborg |
 | postal_code | Postal code for the area | 41323 |
 
