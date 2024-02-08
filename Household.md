@@ -16,7 +16,7 @@ print(vgClient.household(search_criteria={"ssn":"yyyymmddxxxx"})))
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| address | Full address  | 1342234 Doktor Liborius gata 20 B lgh 1202 |
+| address | Full address  | Doktor Liborius gata 20 B lgh 1202 |
 | street | Name of the street | Doktor Liborius gata |
 | number | Street number associated with the address | 20 |
 | letter | Specific entrance of the building, if applicable | B |
