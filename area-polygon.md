@@ -10,6 +10,13 @@ print(vgClient.area_polygon(search_criteria={
 }))
 ```
 
+## Field list
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| area_id | ID of area | 0180C4830 |
+| area_name | Name of area | 6 |  
+
 ## Required search criteria fields
 
 | Field name  | Description | Example |
