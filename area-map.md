@@ -1,8 +1,45 @@
-## Field list
+## Area map
+
+
+
+## GeoJson
+```json
+{
+    "area_map": {
+        "features": [
+		{
+		  "type": "Feature",
+		  "geometry": {
+			"type": "MultiPolygon",
+			"coordinates": [...],
+			"crs": {
+			  "properties": {
+				"name": "EPSG:4327"
+			   },
+			   "type": "name"
+			}
+		  },
+		  "properties": {
+			"area_display_name": "Vidablick, Norrköping",
+			"area_id": 5987,
+			"field_display_name": "Pris per kvadratmeter - bostadsrätter och småhus, genomsnitt",
+			"field_id": 13,
+			"field_unit": "SEK",
+			"field_value": "22497.0",
+			"valid_from": "2023-09-01",
+			"valid_to": "2023-09-30"
+		  }
+		},...]
+     }
+}
+
+```
+
+
+## Properties
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| geometry | Coordinates of edges | [lat, long], [lat, long], ..., [lat, long] | 
 | area_display_name | Name of area | Vidablick, Norrköping |
 | area_id | ID of area | 5987 |
 | field_display_name | Name of field | Pris per kvadratmeter - bostadsrätter och småhus, genomsnitt |
