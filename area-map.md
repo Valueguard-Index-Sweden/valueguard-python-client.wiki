@@ -55,6 +55,12 @@
 | ------------- | ------------- | ------------- | 
 | information_field_id | ID of information field | 13 | 
 | category_id | ID of category | 2 |
+| area_ids | ID of areas | 2 |
+| min_wgs84lat | Min lat of area | 60.1869 |
+| max_wgs84lat | Max lat of area | 60.8827 |
+| min_wgs84lon | Min long of area | 15.0290 |
+| max_wgs84lon | Max long of area | 15.8293 |
+| valid_at | Filter objects within timeframe between valid_from and valid_to | 2023-09-01 |
 
 
 ## Raw request
