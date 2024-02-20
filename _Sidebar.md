@@ -58,6 +58,7 @@
 * [Area information](area-information)
 * [Area information field](area-information-field)
 * [Area information tag](area-information-tag)
+* [Area map](area-map)
 
 
 ---
