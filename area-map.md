@@ -2,7 +2,7 @@
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| geometry | Coordinates of edges | [wgs84lat, wgs84long], [wgs84lat, wgs84long], ... | 
+| geometry | Coordinates of edges | [lat, long], [lat, long], ... | 
 | area_display_name | Name of area | Vidablick, Norrköping |
 | area_id | ID of area | 5987 |
 | field_display_name | Name of field | Pris per kvadratmeter - bostadsrätter och småhus, genomsnitt |
