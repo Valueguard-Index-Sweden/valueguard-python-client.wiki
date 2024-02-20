@@ -1,5 +1,6 @@
 ## Area map
 
+Returns an area map, polygon and selected information in GeoJson format
 
 
 ## GeoJson
