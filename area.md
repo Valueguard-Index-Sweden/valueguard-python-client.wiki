@@ -19,6 +19,11 @@ print(vgClient.area(search_criteria={
 | id | ID of area | 6 | 
 | key | Key of area | 0126 | 
 | category | Category of area | 1 | 
+| boundary_wgs84_lat_min | Min lat of area | 60.8869 | 
+| boundary_wgs84_lat_max | Max lat area | 60.886 | 
+| boundary_wgs84_lon_min | Min long area | 15.14 | 
+| boundary_wgs84_lon_max | Max long of area | 15.1382 | 
+| size | Size of area | 0.010 |
 
 ## Search criteria fields
 | Field name  | Description | Example |
