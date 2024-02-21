@@ -30,10 +30,10 @@ print(vgClient.area(search_criteria={
 | ------------- | ------------- | ------------- | 
 | ids | ID of areas | {1,2,3} | 
 | category_ids | ID of categories | {1,2,3} | 
-| min_wgs84lat | lowest allowed latitude | 59.6674 |
-| max_wgs84lat | highest allowed latitue | 60.5521 |
-| min_wgs84lon | lowest allowed longitude | 17.4121 |
-| max_wgs84lon | highest allowed longitude | 18.4212 |
+| min_wgs84lat | lowest allowed latitude | 56.6674 |
+| max_wgs84lat | highest allowed latitue | 58.5521 |
+| min_wgs84lon | lowest allowed longitude | 15.5121 |
+| max_wgs84lon | highest allowed longitude | 14.4212 |
 
 ## Raw request
 #### Get
