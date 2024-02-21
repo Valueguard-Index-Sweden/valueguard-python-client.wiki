@@ -6,7 +6,7 @@ vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
 print(vgClient.area(search_criteria={
-"name":"Huddinge"
+"names":"Huddinge"
 }))
 
 ```
