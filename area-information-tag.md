@@ -5,8 +5,8 @@ import valueguard
 vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
-print(vgClient.area_information_tag(search_criteria={
-"name":"Befolkningsstatistik"
+print(vgClient.area_information_tags(search_criteria={
+"area_ids":6
 }))
 ```
 
