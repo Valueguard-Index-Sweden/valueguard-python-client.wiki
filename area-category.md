@@ -5,7 +5,7 @@ import valueguard
 vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
-print(vgClient.area_category())
+print(vgClient.area_categories())
 ```
 
 ## Field list
