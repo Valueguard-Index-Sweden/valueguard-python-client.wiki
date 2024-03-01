@@ -39,6 +39,7 @@ print(vgClient.areas(search_criteria={
 | max_wgs84lat | highest allowed latitue | 58.5521 |
 | min_wgs84lon | lowest allowed longitude | 15.0121 |
 | max_wgs84lon | highest allowed longitude | 15.9284 |
+| limit | Max number of objects returned | 10000 |
 
 ## Raw request
 #### Get
