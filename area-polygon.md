@@ -22,6 +22,7 @@ print(vgClient.area_polygons(search_criteria={
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | area_ids | List of area IDs | {1, 2, 3} | 
+| limit | Max number of objects returned | 10000 |
 
 ## Raw request
 #### Get
