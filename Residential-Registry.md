@@ -168,6 +168,10 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | county_code | County code | 05 |
 | municipality_code | Municipality code | 13 |
 | parish_code | Type of building | 02 |
+| residence_per_building | How many residences in the building | 1 |
+| residence_per_building_min | Minimum amount of residences in the building | 1 |
+| residence_per_building_max | Maximum amount of residences in the building | 10 |
+
 
 ## Special search criteria fields
 > Requires special access. 
