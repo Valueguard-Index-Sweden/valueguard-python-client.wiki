@@ -22,9 +22,9 @@ Returns an area map, polygon and selected information in GeoJson format
 		  },
 		  "properties": {
 			"area_display_name": "Vidablick, Norrköping",
-			"area_id": 5987,
+			"area_ids": 5987,
 			"field_display_name": "Pris per kvadratmeter - bostadsrätter och småhus, genomsnitt",
-			"field_id": 13,
+			"field_ids": 13,
 			"field_unit": "SEK",
 			"field_value": "22497.0",
 			"valid_from": "2023-09-01",
@@ -55,7 +55,7 @@ Returns an area map, polygon and selected information in GeoJson format
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | information_field_id | ID of information field | 13 | 
-| category_id | ID of category | 2 |
+| category_ids | ID of category | 2 |
 | area_ids | ID of areas | 2 |
 | min_wgs84lat | Min lat of area | 58.2131 |
 | max_wgs84lat | Max lat of area | 60.1451 |
@@ -68,5 +68,5 @@ Returns an area map, polygon and selected information in GeoJson format
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/area/map?access_token={access_token}&information_field_id={information_field_id}&category_id={category_id}
+curl https://api.valueguard.se/v1/area/map?access_token={access_token}&information_field_id={information_field_id}&category_ids={category_id}
 ```
