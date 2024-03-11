@@ -18,6 +18,8 @@ print(vgClient.sales_reference(search_criteria={
 
 ## Field list
 
+
+
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | id | sale id | 3242342342 | 
@@ -40,8 +42,9 @@ print(vgClient.sales_reference(search_criteria={
 | relevance | relevance score on the sold residence, lower is better | 0.32 | 
 | own_sale | if the sale is from the same real estate agency as the logged-in user. <br>  <b>null</b> = No real estate agency set <br> <b>True</b> = From the same real estate agency <br> <b>False</b> = Not from the same real estate agency| True | 
 
-
 ## Search criteria fields
+
+### Reference objects
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
@@ -56,6 +59,23 @@ print(vgClient.sales_reference(search_criteria={
 | monthly_fee_reference | Monthly fee | 6000 |
 | use_fpr_data | Use data from fastighetsprisregistret | False |
 
+### Weights 
+
+Reflecting its importance in the reference sales, between 0 to 1000 
+
+| Field Name                 | Description                                                                                                      | Default | Example |
+|----------------------------|------------------------------------------------------------------------------------------------------------------|---------|---------|
+| contract_date_weight       | Weight assigned to the contract date. | 500     | 900     |
+| living_area_weight         | Weight given to the living area. | 500     | 500     |
+| construction_year_weight   | Weight allocated to the year of construction.        | 500     | 350     |
+| monthly_fee_weight         | Weight for the monthly fee.           | 500     | 600     |
+| floor_weight               | Weight of the property's floor level.                    | 500     | 500     |
+| floors_weight              | Weight for the total number of floors in the building. | 500 | 400 |
+| rooms_weight               | Weight assigned to the number of rooms.  | 500     | 700     |
+| population_center_weight   | Weight for the property's proximity to population centers.            | 500     | 500     |
+| distance_weight            | Weight for the distance to the reference sale. | 500     | 800     |
+
+ 
 ## Raw request
 #### Get
 ```bash
