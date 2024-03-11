@@ -97,10 +97,10 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | apartment_category | tinyint(2) | 1 | 1 = ordinary apartment <br> 2 = special apartment customized for elderly or disabled <br> 3 = student residence <br> 4 = other special residence <br> 9 = missing 
 | kitchen_type | tinyint(2) | 1 | 1 = kitchen <br> 2 = kitchenette <br> 3 = kitchen cabinet <br> 4 = no kitchen equipment <br> 9 = unknown
 | building_purpose | tinyint(2) | 1 | 1 = home <br> 2 = industry <br> 3 = society <br> 4 = organization <br> 5 = business building <br> 6 = complement buildning <br> 7 = other buildning
-| sweref99x | int(7) | 6583373 | X-coordinate (longitude) from SWEREF. <br> a Swedish positioning system by LMV used from 2007
-| sweref99y | int(7) | 413689 | Y-coordinate (latitude) from SWEREF. <br> a Swedish positioning system by LMV used from 2007
-| rt90x | double | 6586700 | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007
-| rt90y | double | 1367905 | Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007
+| sweref99x | int(7) | 6583373 | X-coordinate (latitude) from SWEREF. <br> a Swedish positioning system by LMV used from 2007 (note: according to usual standard for sweref-coordinates, the X-coordinate should denote longitude but we have chosen to use the previous standard from the rt90 system in which the x-coordinate denotes latitude)
+| sweref99y | int(7) | 413689 | Y-coordinate (longitude) from SWEREF. <br> a Swedish positioning system by LMV used from 2007 (note: see the note for sweref99x)
+| rt90x | double | 6586700 | X-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007
+| rt90y | double | 1367905 | Y-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007
 | wgs84lat | double | 59.3801951334688 | Y-coordinate (latitude) from WGS84. <br> a global positioning system
 | wgs84lon | double | 13.4808053113366 | X-coordinate (longitude) from WGS84. <br> a global positioning system
 | construction_year | smallint(4) | 1920 | building year <br> The construction_year = 1909 for houses and 1929 for flats/apartments are in some cases used by Lantmäteriet when the true year of construction is unknown. For more info see [detailed explanation](/Valueguard-Index-Sweden/valueguard-python-client/wiki/Residential-Registry-Markups#Overrepresentation-of-years-1909-and-1929-in-construction_year)
