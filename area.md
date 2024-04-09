@@ -5,7 +5,7 @@ import valueguard
 vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
-print(vgClient.areas(search_criteria={
+print(vgClient.area(search_criteria={
 'ids': '1,2,3',
 'min_wgs84lat': '56.6674',
 'max_wgs84lat': '58.5521',
