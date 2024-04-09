@@ -36,9 +36,9 @@ print(vgClient.area_information(search_criteria={
 | ------------- | ------------- | ------------- | 
 | area_ids | ID of areas | {1, 2, 3} | 
 | field_ids | ID of fields | {13, 14} | 
+| category_ids | ID of category | 1 |
 | valid_at | Filter objects within timeframe between valid_from and valid_to | 2023-09-01 |
 | limit | Max number of objects returned | 10000 |
-| category_ids | ID of category | 1 |
 
 
 ## Raw request
