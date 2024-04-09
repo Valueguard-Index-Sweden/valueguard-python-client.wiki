@@ -5,10 +5,12 @@ import valueguard
 vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
+
 print(vgClient.area_information(search_criteria={
 "area_ids":5,
 'field_ids':'13',
-'category_ids':1
+'category_ids':1,
+'valid_at':'2024-01-12'
 }))
 ```
 
