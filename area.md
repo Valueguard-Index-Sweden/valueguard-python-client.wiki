@@ -7,6 +7,7 @@ vgClient.authenticate("<username>", "<password>")
 
 print(vgClient.area(search_criteria={
 'ids': '1,2,3',
+'names': '0760B2010',
 'min_wgs84lat': '56.6674',
 'max_wgs84lat': '58.5521',
 'min_wgs84lon': '15.0121',
