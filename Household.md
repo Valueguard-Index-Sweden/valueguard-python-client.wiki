@@ -9,7 +9,7 @@ vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
 
-print(vgClient.household(search_criteria={"ssn":"yyyymmddxxxx"})))
+print(vgClient.household(search_criteria={"ssn":"yyyymmddxxxx"}))
 ```
 
 ## Field list
