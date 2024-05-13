@@ -39,7 +39,7 @@
 ## Ads
 * [General description*](ads-general-description)
 * [Ads*](ads)
-* [Ads pdf*](ads-pdf)
+* [Ads pdf](ads-pdf)
 
 ## Index
 * [General description](index-general-description)
