@@ -41,6 +41,8 @@
 * [Ads*](ads)
 * [Ads pdf](ads-pdf)
 * [Ads reference*](ads-reference)
+* [Ads market share*](ads-market-share)
+
 
 ## Index
 * [General description](index-general-description)
