@@ -22,10 +22,23 @@ print(vgClient.project.delete(search_criteria={
 | updated_at | Date when the project was updated | 2024-01-01 |
 | search_criteria | saved search_criteria | {} |
 
-## Search_criteria json
+
+## Search criteria fields
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| id | ID of the project | a5bb766e-453d-4e85-a92c-f2c51b86c332 |
+| name | Name of the project | Bergslagsresan 155 |
+
+
+## Json body
 
 ```json
 {
+"id": "1fb9ca75-590a-42de-8269-5312b854917b"
+"name": "Kantorsgatan 53, Uppsala"
+"created_at": "2023-01-23",
+"updated_at": "2024-11-23"
 "search_criteria":{
   "ads_reference":{
       "category":"apartment",
@@ -50,16 +63,8 @@ print(vgClient.project.delete(search_criteria={
 ```
 
 
-## Search criteria fields
-
-| Field name  | Description | Example |
-| ------------- | ------------- | ------------- | 
-| id | ID of the project | a5bb766e-453d-4e85-a92c-f2c51b86c332 |
-| name | Name of the project | Bergslagsresan 155 |
-
-
 ## Raw request
-#### Get
+#### Delete
 ```bash
 curl https://api.valueguard.se/v1/project-delete?access_token={access_token}&id=a5bb766e-453d-4e85-a92c-f2c51b86c332
 ```
