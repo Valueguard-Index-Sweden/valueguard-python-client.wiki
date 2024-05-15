@@ -1,0 +1,66 @@
+
+## Delete projects
+
+The code below gives an example of how to use the client to create or update projects.
+```python3
+import valueguard
+
+vgClient = valueguard.Client()
+vgClient.authenticate("<username>", "<password>")
+
+print(vgClient.project(search_criteria={
+    "id":"a5bb766e-453d-4e85-a92c-f2c51b86c332",
+}))
+```
+## Field list
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| id | ID of the project | a5bb766e-453d-4e85-a92c-f2c51b86c332 |
+| name | Name of the project | Bergslagsresan 155 |
+| created_at | Date when the project was created | 2023-11-23 |
+| updated_at | Date when the project was updated | 2024-01-01 |
+| search_criteria | saved search_criteria | {} |
+
+## Search_criteria json
+
+```json
+{
+"search_criteria":{
+  "ads_reference":{
+      "category":"apartment",
+      "living_area_reference":"78",
+      "wgs84lat":"59.864908174031974",
+      "wgs84lon":"17.648463519218435"
+  }
+  "sales_reference":{
+      "category":"apartment",
+      "living_area_reference":"23",
+      "wgs84lat":"55.864908174031974",
+      "wgs84lon":"17.648463519218435"
+  }
+  "ads_market_share":{
+      "category":"apartment",
+      "rt90x_min":"6586700",
+      "rt90x_max":"6596700",
+      "rt90y_min":"1367905",
+      "rt90y_max":"1377905"
+  }
+}
+```
+
+
+## Search criteria fields
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| id | ID of the project | a5bb766e-453d-4e85-a92c-f2c51b86c332 |
+| name | Name of the project | Bergslagsresan 155 |
+
+
+## Raw request
+#### Get
+```bash
+curl https://api.valueguard.se/v1/delete-project?access_token={access_token}&id=a5bb766e-453d-4e85-a92c-f2c51b86c332
+```
+
