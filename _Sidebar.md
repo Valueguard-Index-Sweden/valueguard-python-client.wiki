@@ -40,6 +40,7 @@
 * [General description*](ads-general-description)
 * [Ads*](ads)
 * [Ads pdf](ads-pdf)
+* [Ads reference*](ads-reference)
 
 ## Index
 * [General description](index-general-description)
