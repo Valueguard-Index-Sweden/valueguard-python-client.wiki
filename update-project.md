@@ -9,7 +9,7 @@ vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
 print(vgClient.project.update(search_criteria={
-    "id":"a5bb766e-453d-4e85-a92c-f2c51b86c332",
+     "id":"a5bb766e-453d-4e85-a92c-f2c51b86c332",
      "name": "Updated Project Name",
      "updated_at": "2024-05-15",
      "search_criteria": {
