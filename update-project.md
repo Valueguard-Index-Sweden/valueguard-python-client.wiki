@@ -8,7 +8,7 @@ import valueguard
 vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
-print(vgClient.project(search_criteria={
+print(vgClient.update.project(search_criteria={
     "id":"a5bb766e-453d-4e85-a92c-f2c51b86c332",
 }))
 ```
@@ -61,6 +61,6 @@ print(vgClient.project(search_criteria={
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/project?access_token={access_token}&id=a5bb766e-453d-4e85-a92c-f2c51b86c332
+curl https://api.valueguard.se/v1/update-project?access_token={access_token}&id=a5bb766e-453d-4e85-a92c-f2c51b86c332
 ```
 
