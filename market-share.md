@@ -1,4 +1,4 @@
-## Get market percentage of brokers
+## Get market share of brokers in percentage
 
 The code below gives an example of how to use the client to get the market percentage of brokers involved in active sales for the area.
 ```python3
@@ -19,7 +19,7 @@ print(vgClient.market(search_criteria={
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | firm | Firm | notar |
-| percentage | Percentage of total ads in the area | 30 |
+| market_share | Percentage of total ads in the area | 30 |
 
 
 ## Search criteria fields
