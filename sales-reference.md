@@ -61,7 +61,7 @@ print(vgClient.sales_reference(search_criteria={
 
 ### Weights 
 
-Reflecting importance in the reference sales searach, between 0 to 1000 
+Reflecting importance in the reference sales search, between 0 to 1000 
 
 | Field Name                 | Description                                                                                                      | Default | Example |
 |----------------------------|------------------------------------------------------------------------------------------------------------------|---------|---------|
