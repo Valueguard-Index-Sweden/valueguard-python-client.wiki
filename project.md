@@ -1,7 +1,16 @@
+## Get project
 
-## Example url
-> https://api.valueguard.se/v1/project/1fb9ca75-590a-42de-8269-5312b854917
+The code below gives an example of how to use the client to get a project.
+```python3
+import valueguard
 
+vgClient = valueguard.Client()
+vgClient.authenticate("<username>", "<password>")
+
+print(vgClient.project(search_criteria={
+    "id":"1fb9ca75-590a-42de-8269-5312b854917b",
+}))
+```
 
 ## Example project
 ```json
@@ -31,4 +40,10 @@
       "rt90y_max":"1377905"
   }
 }
+```
+
+## Raw request
+#### Get
+```bash
+curl https://api.valueguard.se/v1/project/access_token={access_token}&id=1fb9ca75-590a-42de-8269-5312b854917b
 ```
