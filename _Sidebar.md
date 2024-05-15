@@ -64,6 +64,11 @@
 * [Area information dates](area-information-dates)
 * [Area map](area-map)
 
+## Project
+* [Projects*](projects)
+* [Project*](project)
+* [Update Project*](update-project)
+* [Delete Project*](delete-project)
 
 ---
 *= **only for internal use**
