@@ -1,7 +1,7 @@
 
 ## Delete projects
 
-The code below gives an example of how to use the client to create or update projects.
+The code below gives an example of how to use the client to delete a project.
 ```python3
 import valueguard
 
