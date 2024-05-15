@@ -51,7 +51,6 @@ print(vgClient.project_update(search_criteria={
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | id | ID of the project | a5bb766e-453d-4e85-a92c-f2c51b86c332 |
-| name | Name of the project | Bergslagsresan 155 |
 
 
 ## Json body
