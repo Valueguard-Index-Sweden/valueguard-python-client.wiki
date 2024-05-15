@@ -1,4 +1,4 @@
-## Get sales reference
+## Get ads reference
 
 The code below gives an example of how to use the client to get ads references.
 ```python3
