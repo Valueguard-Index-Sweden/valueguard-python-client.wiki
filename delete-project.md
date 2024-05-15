@@ -8,7 +8,7 @@ import valueguard
 vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
-print(vgClient.project.delete(search_criteria={
+print(vgClient.project_delete(search_criteria={
     "id":"a5bb766e-453d-4e85-a92c-f2c51b86c332",
 }))
 ```
