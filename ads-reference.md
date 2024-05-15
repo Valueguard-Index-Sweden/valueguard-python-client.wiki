@@ -37,7 +37,6 @@ print(vgClient.ads_reference(search_criteria={
 | active | That the ad is currently active | True |
 | has_pdf | If the ad has and pdf snapshot | True |
 | registered_date | When the ad was registered | 2012-03-23 |
-| delete_date | When the ad was removed | 2017-03-23 |
 | url | Url of ad | https://webpage.se/ad/2 |
 | rt90x | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 |  
 | rt90y |  Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007  | 1367905 |
@@ -67,7 +66,7 @@ Reflecting importance in the reference ads search, between 0 to 1000
 
 | Field Name                 | Description                                                                                                      | Default | Example |
 |----------------------------|------------------------------------------------------------------------------------------------------------------|---------|---------|
-| contract_date_weight       | Weight assigned to the contract date. | 500     | 900     |
+| registered_date_weight       | Weight assigned to the contract date. | 500     | 900     |
 | living_area_weight         | Weight given to the living area. | 500     | 500     |
 | construction_year_weight   | Weight allocated to the year of construction.        | 500     | 350     |
 | monthly_fee_weight         | Weight for the monthly fee.           | 500     | 600     |
