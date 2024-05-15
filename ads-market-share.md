@@ -8,6 +8,7 @@ vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
 print(vgClient.ads_market_share(search_criteria={
+    "category":"apartment",
     "rt90x_min":"6586700",
     "rt90x_max":"6596700",
     "rt90y_min":"1367905",
