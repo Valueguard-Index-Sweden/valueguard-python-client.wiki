@@ -43,7 +43,7 @@ print(vgClient.project.update(search_criteria={
 | name | Name of the project | Bergslagsresan 155 |
 | created_at | Date when the project was created | 2023-11-23 |
 | updated_at | Date when the project was updated | 2024-01-01 |
-| search_criteria | saved search_criteria | {} |
+| search_criteria | saved search_criteria | { ads_reference{}, sales_reference{} } |
 
 
 ## Search criteria fields
