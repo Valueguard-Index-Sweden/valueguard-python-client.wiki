@@ -67,7 +67,7 @@
 ## Project
 * [Projects*](projects)
 * [Project*](project)
-* [Update Project*](update-project)
+* [Create/Update Project*](update-project)
 * [Delete Project*](delete-project)
 
 ---
