@@ -1,7 +1,7 @@
 
 ## Create or update projects
 
-The code below gives an example of how to use the client to create or update projects.
+The code below gives an example of how to use the client to create or update a project.
 ```python3
 import valueguard
 
