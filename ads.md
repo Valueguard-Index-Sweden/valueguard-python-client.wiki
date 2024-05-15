@@ -32,7 +32,7 @@ print(vgClient.ads(search_criteria={
 | firm | Firm | notar |
 | active | That the ad is currently active | True |
 | has_pdf | If the ad has and pdf snapshot | True |
-| registered_date | When the ad was registerd | 2012-03-23 |
+| registered_date | When the ad was registered | 2012-03-23 |
 | delete_date | When the ad was removed | 2017-03-23 |
 | url | Url of ad | https://webpage.se/ad/2 |
 | rt90x | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 |  
