@@ -46,7 +46,7 @@ print(vgClient.ads_reference(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| id | Ad id | 324234 | 
+| id | id of the summary | 324234 | 
 | average_rooms | Average amount of rooms for all objects | 3 |
 | average_living_area | Average living area in sqm for all objects | 72 |
 | average_ancillary_area | Average ancillary area in sqm (not part of the primary building area) for all objects | 15 |
