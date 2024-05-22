@@ -9,7 +9,7 @@ vgClient.authenticate("<username>", "<password>")
 
 
 print(vgClient.housing_society(search_criteria={
-    "id":"1234-45"
+    "organisation_number":"1234-45"
 }))
 ```
 
@@ -26,11 +26,11 @@ print(vgClient.housing_society(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| id | Organisation number of the housing society | 1234-45 | 
+| organisation_number | Organisation number of the housing society | 1234-45 | 
 
 
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/housing_society/{id}?access_token={access_token}
+curl https://api.valueguard.se/v1/housing_society/{organisation_number}?access_token={access_token}
 ```
