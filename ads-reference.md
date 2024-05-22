@@ -43,11 +43,10 @@ print(vgClient.ads_reference(search_criteria={
 
 ## Search criteria fields
 
-### Reference objects
+### Reference object
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| category | Category of residence | apartment |
 | registered_date_reference | When the ad was registered | 2012-03-23 |
 | price_reference | Last price on the ad  | 1900000 |
 | living_area_reference | Area of residence in sqm  | 78 |
@@ -60,12 +59,12 @@ print(vgClient.ads_reference(search_criteria={
 | construction_year_reference | Year it was built| 1976 |
 | monthly_fee_reference | Monthly fee | 6000 |
 
-### Filter objects
+### Ad filter 
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| category | List of categories of residence | {apartment, house} |
-| form_of_ownership | List of form of ownership of residence | {co_operative, property_right} |
+| category | Category of residence | [apartment] |
+| form_of_ownership | List of form of ownership of residence | [co_operative, property_right] |
 | registered_date_min | Earliest date when the ad can be registered | 2022-03-23 |
 | registered_date_max | Latest date when the ad can be registered | 2023-03-23 |
 | price_min | Lowest allowed price on the ad  | 1900000 |
