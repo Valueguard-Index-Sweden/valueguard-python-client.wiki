@@ -8,7 +8,7 @@ vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
 
-print(vgClient.housing_society(search_criteria={
+print(vgClient.housing_association(search_criteria={
     "organisation_number":"1234-45"
 }))
 ```
@@ -18,7 +18,7 @@ print(vgClient.housing_society(search_criteria={
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | organisation_number | Organisation number of the housing society | 1234-45 | 
-| name | Name of the housing society |  Brf Uppsala |
+| name | Name of the housing association |  Brf Uppsala |
 | rt90x | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 |  
 | rt90y |  Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007  | 1367905 |
 
@@ -26,11 +26,11 @@ print(vgClient.housing_society(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| organisation_number | Organisation number of the housing society | 1234-45 | 
+| organisation_number | Organisation number of the housing association | 1234-45 | 
 
 
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/housing_society/{organisation_number}?access_token={access_token}
+curl https://api.valueguard.se/v1/housing_association/{organisation_number}?access_token={access_token}
 ```
