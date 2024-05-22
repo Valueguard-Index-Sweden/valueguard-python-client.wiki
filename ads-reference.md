@@ -98,7 +98,7 @@ print(vgClient.ads_reference(search_criteria={
 | advertising_days_max | Highest amount of days the ad is allowed to have been active | 30 |
 | error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
 | is_close_to_population_centre | If the property needs to be in proximity to population centers. | 0 |
-| is_new_constructions_conversions | Show obejcts that are likely new constructions and conversions. | 0 |
+| is_new_construction | Show obejcts that are likely new constructions. | 0 |
 
 ### Weights 
 
