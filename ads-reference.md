@@ -15,8 +15,9 @@ print(vgClient.ads_reference(search_criteria={
     "wgs84lon":"17.648463519218435"
 }))
 ```
+## Response
 
-## Field list
+### Field list
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
@@ -40,6 +41,24 @@ print(vgClient.ads_reference(search_criteria={
 | url | Url of ad | https://webpage.se/ad/2 |
 | rt90x | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 |  
 | rt90y |  Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007  | 1367905 |
+
+### Summary
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| id | Ad id | 324234 | 
+| average_rooms | Average amount of rooms for all objects | 3 |
+| average_living_area | Average living area in sqm for all objects | 72 |
+| average_ancillary_area | Average ancillary area in sqm (not part of the primary building area) for all objects | 15 |
+| average_construction_year | Average construction year for all objects | 1985 |
+| average_price | Average price for all objects | 2100000 |
+| average_price_today | Average price today for all objects | 2300000 |
+| average_monthly_fee | Average monthly fee for all objects | 2300 |
+| average_registered_date | Average registered date for all objects | "2024-02-02" |
+| average_advertising_days | Average amount of advertising days for all objects | 35 |
+| average_monthly_fee_per_square | Average monthly fee per sqm for all objects | 305 |
+| average_price_per_square | Average price per square for all objects | 17000 |
+| average_distance | Average distance between all objects in meters | 28 |
 
 ## Search criteria fields
 
