@@ -48,7 +48,6 @@ print(vgClient.sales_reference(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| category | Category of residence | apartment |
 | living_area_reference | Area of residence in sqm  | 78 |
 | wgs84lat | Y-coordinate (latitude) from WGS84. <br> a global positioning system | 59.864908174031974 |
 | wgs84lon | X-coordinate (longitude) from WGS84. <br> a global positioning system | 17.648463519218435 |
@@ -63,8 +62,8 @@ print(vgClient.sales_reference(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| category | List of categories of residence | {apartment, house} |
-| form_of_ownership | List of form of ownership of residence | {co_operative, property_right} |
+| category | List of categories of residence | [apartment, house] |
+| form_of_ownership | List of form of ownership of residence | [co_operative, ownership] |
 | registered_date_min | Earliest date when the ad can be registered | 2022-03-23 |
 | registered_date_max | Latest date when the ad can be registered | 2023-03-23 |
 | price_min | Lowest allowed price on the ad  | 1900000 |
