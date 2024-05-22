@@ -64,7 +64,7 @@ print(vgClient.ads_reference(search_criteria={
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | category | Category of residence | [apartment] |
-| form_of_ownership | List of form of ownership of residence | [co_operative, property_right] |
+| ownership_type | List of form of ownership of residence | [co_operative, property_right] |
 | registered_date_min | Earliest date when the ad can be registered | 2022-03-23 |
 | registered_date_max | Latest date when the ad can be registered | 2023-03-23 |
 | price_min | Lowest allowed price on the ad  | 1900000 |
