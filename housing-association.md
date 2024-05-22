@@ -1,4 +1,4 @@
-## Get housing society
+## Get housing association
 
 The code below gives an example of how to use the client to get a housing association.
 ```python3
