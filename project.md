@@ -45,5 +45,5 @@ print(vgClient.project(search_criteria={
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/project/access_token={access_token}&id=1fb9ca75-590a-42de-8269-5312b854917b
+curl https://api.valueguard.se/v1/project?access_token={access_token}&id=1fb9ca75-590a-42de-8269-5312b854917b
 ```
