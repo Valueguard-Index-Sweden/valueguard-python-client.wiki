@@ -99,6 +99,7 @@ print(vgClient.ads_reference(search_criteria={
 | error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
 | is_close_to_population_centre | If the property needs to be in proximity to population centers. | 0 |
 | is_new_construction | Show obejcts that are likely new constructions. | 0 |
+| excluded_ads | list of ads that have been filtered out | {324234, 325634, 244263} |
 | limit | Maximum number of responses | 20 |
 
 ### Weights 
