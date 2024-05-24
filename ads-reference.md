@@ -77,7 +77,6 @@ print(vgClient.ads_reference(search_criteria={
 | ancillary_area_reference | Ancillary area in sqm, not part of the primary building area | 23 |
 | construction_year_reference | Year it was built| 1976 |
 | monthly_fee_reference | Monthly fee | 6000 |
-| limit | Maximum number of responses | 20 |
 
 ### Ad filter 
 
@@ -100,6 +99,7 @@ print(vgClient.ads_reference(search_criteria={
 | error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
 | is_close_to_population_centre | If the property needs to be in proximity to population centers. | 0 |
 | is_new_construction | Show obejcts that are likely new constructions. | 0 |
+| limit | Maximum number of responses | 20 |
 
 ### Weights 
 
