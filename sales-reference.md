@@ -96,7 +96,7 @@ print(vgClient.sales_reference(search_criteria={
 | error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
 | is_close_to_population_centre | If the property needs to be in proximity to population centers. | 0 |
 | is_new_construction | Show obejcts that are likely new construction. | 0 |
-| excluded_sales_ids | list of sales that have been filtered out | [324234, 325634, 244263] |
+| excluded_ids | list of sales that have been filtered out | [324234, 325634, 244263] |
 | limit | Maximum number of responses | 20 |
 
 ### Weights 
