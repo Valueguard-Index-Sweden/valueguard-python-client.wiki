@@ -52,7 +52,7 @@ print(vgClient.sales_reference(search_criteria={
 | average_ancillary_area | Average ancillary area in sqm (not part of the primary building area) for all objects | 15 |
 | average_construction_year | Average construction year for all objects | 1985 |
 | average_price | Average price for all objects | 2100000 |
-| average_price_today | Average price today for all objects | 2300000 |
+| average_recounted_price| Average price today for all objects | 2300000 |
 | average_monthly_fee | Average monthly fee for all objects | 2300 |
 | average_registered_date | Average registered date for all objects | "2024-02-02" |
 | average_monthly_fee_per_square | Average monthly fee per sqm for all objects | 305 |
@@ -74,7 +74,6 @@ print(vgClient.sales_reference(search_criteria={
 | construction_year_reference | Year it was built| 1976 |
 | monthly_fee_reference | Monthly fee | 6000 |
 | use_fpr_data | Use data from fastighetsprisregistret | False |
-| limit | Maximum number of responses | 20 |
 
 ### Filter objects
 
@@ -97,6 +96,7 @@ print(vgClient.sales_reference(search_criteria={
 | error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
 | is_close_to_population_centre | If the property needs to be in proximity to population centers. | 0 |
 | is_new_construction | Show obejcts that are likely new construction. | 0 |
+| limit | Maximum number of responses | 20 |
 
 ### Weights 
 
