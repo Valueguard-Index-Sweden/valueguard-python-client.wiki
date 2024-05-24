@@ -33,6 +33,6 @@ print(vgClient.project_delete(search_criteria={
 ## Raw request
 #### Delete
 ```bash
-curl https://api.valueguard.se/v1/project-delete?access_token={access_token}&id=a5bb766e-453d-4e85-a92c-f2c51b86c332
+curl https://api.valueguard.se/v1/projects/{id}?access_token={access_token}
 ```
 
