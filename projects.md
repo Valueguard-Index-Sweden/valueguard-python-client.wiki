@@ -12,7 +12,15 @@ print(vgClient.projects(search_criteria={
     "limit":"10",
 }))
 ```
-## Field list
+## Response
+
+### Field list
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| project_responses | List of projects | project_responses |
+
+## Project
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
