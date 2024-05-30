@@ -15,13 +15,21 @@ print(vgClient.ads_market_share(search_criteria={
     "rt90y_max":"1377905"
 }))
 ```
-## Field list
+## Response
+
+### Field list
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | firm | Firm | notar |
 | market_share | Percentage of total ads in the area | 30 |
+| number_of_ads | Number of ads for this firm | 50 |
 
+### Summary
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| total_ads | Total number of ads combined for all firms | 200 |
 
 ## Search criteria fields
 
