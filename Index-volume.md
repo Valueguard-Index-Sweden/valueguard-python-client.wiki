@@ -28,7 +28,7 @@ print(vgClient.index_volume(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| id | Index id | 701019009000044 |
+| index_id | Index id | 701019009000044 |
 
 ## Optional search criteria fields
 
