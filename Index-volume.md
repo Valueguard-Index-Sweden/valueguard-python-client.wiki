@@ -21,7 +21,7 @@ print(vgClient.index_volume(search_criteria={
 | i_id | Index id | 701019009000044 | 
 | valid_from | Valid from date | 2022-06-01 | 
 | valid_to | Valid to date | 2022-06-30  | 
-| volume | Total volume for the index | 10270.0 | 
+| volume | Total volume for the index | 1070.0 | 
 
 
 ## Search criteria fields
