@@ -52,6 +52,8 @@
 * [Best index](best-index)
 * [Index recount](index-recount)
 * [Index statistics](index-statistics)
+* [Index volume](Index-volume)
+
 
 ## Area
 * [General description](area-general-description)
