@@ -18,7 +18,7 @@ print(vgClient.index_volume(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| i_id | Index id | 701019009000044 | 
+| id | Index id | 701019009000044 | 
 | valid_from | Valid from date | 2022-06-01 | 
 | valid_to | Valid to date | 2022-06-30  | 
 | volume | Total volume for the index | 1070.0 | 
@@ -28,7 +28,7 @@ print(vgClient.index_volume(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| index_id | Index id | 701019009000044 |
+| id | Index id | 701019009000044 |
 
 ## Optional search criteria fields
 
