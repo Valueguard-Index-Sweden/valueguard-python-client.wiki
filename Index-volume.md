@@ -9,7 +9,7 @@ vgClient.authenticate("<username>", "<password>")
 
 
 print(vgClient.index_volume(search_criteria={
-    "index_id":701019009000044,
+    "id":701019009000044,
     "valid_at":2022-06-05
 }))
 ```
