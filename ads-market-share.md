@@ -8,7 +8,7 @@ vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
 print(vgClient.ads_market_share(search_criteria={
-    "category":"apartment",
+    "home_type":"apartment",
     "rt90x_min":"6586700",
     "rt90x_max":"6596700",
     "rt90y_min":"1367905",
@@ -35,7 +35,7 @@ print(vgClient.ads_market_share(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| category | Category of residence | apartment |
+| home_type | Category of residence | apartment |
 | rooms_min | Minimum number of rooms| 3 | 
 | rooms_max | Maximum number of rooms| 5 | 
 | living_area_min | Minimum area of residence in sqm | 117 | 
@@ -58,5 +58,5 @@ print(vgClient.ads_market_share(search_criteria={
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/ads/market_share?access_token={access_token}&rt90x_min={6586700}&rt90y_min={1367905}&rt90x_max={6596700}&rt90y_max={1377905}
+curl https://api.valueguard.se/v1/ads/market-share?access_token={access_token}&rt90x_min={6586700}&rt90y_min={1367905}&rt90x_max={6596700}&rt90y_max={1377905}
 ```
