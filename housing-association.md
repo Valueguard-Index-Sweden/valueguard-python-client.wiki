@@ -32,5 +32,5 @@ print(vgClient.housing_association(search_criteria={
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/housing_association/{organisation_number}?access_token={access_token}
+curl https://api.valueguard.se/v1/housing-association/{organisation_number}?access_token={access_token}
 ```
