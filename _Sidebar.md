@@ -66,6 +66,9 @@
 * [Area information dates](area-information-dates)
 * [Area map](area-map)
 
+## Housing association
+* [Housing association](housing-association)
+
 ## Project
 * [Projects*](projects)
 * [Project*](project)
