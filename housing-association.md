@@ -22,6 +22,7 @@ print(vgClient.housing_association(search_criteria={
 | rt90x | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 |  
 | rt90y |  Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007  | 1367905 |
 
+
 ## Search criteria fields
 
 | Field name  | Description | Example |
