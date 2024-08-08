@@ -9,7 +9,7 @@ vgClient.authenticate("<username>", "<password>")
 
 
 print(vgClient.housing_association(search_criteria={
-    "organisation_number":"1234-45"
+    "id":"1234-45"
 }))
 ```
 
