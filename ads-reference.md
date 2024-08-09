@@ -56,9 +56,10 @@ print(vgClient.ads_reference(search_criteria={
 | average_monthly_fee | Average monthly fee for all objects | 2300 |
 | average_registered_date | Average registered date for all objects | "2024-02-02" |
 | average_advertising_days | Average amount of advertising days for all objects | 35 |
-| average_monthly_fee_per_square | Average monthly fee per sqm for all objects | 305 |
-| average_price_per_square | Average price per square for all objects | 17000 |
+| average_monthly_fee_sqm | Average monthly fee per sqm for all objects | 305 |
+| average_price_sqm | Average price per square for all objects | 17000 |
 | average_distance | Average distance between all objects in meters | 28 |
+| average_plot_area | Average plot area in sqm for all objects  | 28 |
 
 ## Search criteria fields
 
