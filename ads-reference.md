@@ -99,7 +99,8 @@ print(vgClient.ads_reference(search_criteria={
 | error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
 | is_close_to_population_centre | If the property needs to be in proximity to population centers. | 0 |
 | is_new_construction | Show obejcts that are likely new constructions. | 0 |
-| excluded_ids | list of ads that have been filtered out | [324234, 325634, 244263] |
+| excluded_ids | List of ads that have been filtered out | ["550e8400-e29b-41d4-a716-446655440000", "550e8400-e29b-41d4-a716-446655440001"] |
+| selected_ids | List of ad UUIDs to include in the reply | ["550e8400-e29b-41d4-a716-446655440002", "550e8400-e29b-41d4-a716-446655440003"] |
 | limit | Maximum number of responses | 20 |
 
 ### Weights 
