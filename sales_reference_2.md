@@ -9,7 +9,7 @@ vgClient.authenticate("<username>", "<password>")
 
 
 print(vgClient.sales_reference(search_criteria={
-    "category":"apartment",
+    "home_type":["apartment"],
     "living_area_reference":"78",
     "wgs84lat":"59.864908174031974",
     "wgs84lon":"17.648463519218435"
@@ -22,25 +22,58 @@ print(vgClient.sales_reference(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| id | sale id | 3242342342 | 
-| street | Street name in address | 1:a villagatan | 
-| number | Street number in address | 1 | 
-| letter | Letter after street number in address, if any | A | 
-| rooms | Number of rooms for areas above 7sqm, <br> excluding kitchen and bathroom | 5 | 
-| living_area | Area of residence in sqm | 137 | 
-| floor | The floor of the residence | 2 | 
-| floors | The highest floor on the address | 2 |
-| construction_year | Year it was built | 1920 | 
-| category | apartment for apartments, house for detached houses, town houses etc.| apartment |
-| plot_area | Area of the plot belonging to the residence in sqm | 896 | 
-| sold_price | Price the property was sold for | 1900000 | 
-| monthly_fee | Monthly fee | 3654 |
-| rt90x | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 | 
-| rt90y | Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 1367905 | 
-| recounted_price | Recounted price to current value | 2300000 | 
-| contract_date | The day the sales contract was signed for the | 2018-03-12 | 
-| relevance | relevance score on the sold residence, lower is better | 0.32 | 
-| own_sale | if the sale is from the same real estate agency as the logged-in user. <br>  <b>null</b> = No real estate agency set <br> <b>True</b> = From the same real estate agency <br> <b>False</b> = Not from the same real estate agency| True | 
+| **id** | sale id | 3242342342 | 
+| **street** | Street name in address | 1:a villagatan | 
+| **number** | Street number in address | 1 | 
+| **letter** | Letter after street number in address, if any | A | 
+| **rooms** | Number of rooms for areas above 7sqm, <br> excluding kitchen and bathroom | 5 | 
+| **living_area** | Area of residence in sqm | 137 | 
+| **floor** | The floor of the residence | 2 | 
+| **floors** | The highest floor on the address | 2 |
+| **construction_year** | Year it was built | 1920 | 
+| **category** | apartment for apartments, house for detached houses, town houses etc.| apartment |
+| **plot_area** | Area of the plot belonging to the residence in sqm | 896 | 
+| **sold_price** | Price the property was sold for | 1900000 | 
+| **monthly_fee** | Monthly fee | 3654 |
+| **rt90x** | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 | 
+| **rt90y** | Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 1367905 | 
+| **recounted_price** | Recounted price to current value | 2300000 | 
+| **contract_date** | The day the sales contract was signed for the | 2018-03-12 | 
+| **relevance** | relevance score on the sold residence, lower is better | 0.32 | 
+| **own_sale** | if the sale is from the same real estate agency as the logged-in user. <br>  <b>null</b> = No real estate agency set <br> <b>True</b> = From the same real estate agency <br> <b>False</b> = Not from the same real estate agency| True | 
+| **is_fpr**                | TODO                                                             | False                                    |
+| **recounted_price_sqm**   | The recalculated price per square meter     | 45000            |
+| **assessed_value**        | The official property value assessed by the authorities, usually for tax purposes. (TODO)                                                                                                                                                                       | 2,500,000                                |
+| **property_unit_designation** | TODO                                                                                                                                            | TODO                               |
+| **valuation_year**        | The year the property's value was last assessed or appraised.                                                                                                                                                                                            | 2023                                     |
+| **ownership_type**        | The type of ownership for the property                                                                                                                                                                     | co_operative_apartment                         |
+| **owner_name**            | The name of the BRF of the property.                                                                                                                                                                                                           | "BRF Uppsala 2"                               |
+| **owner_id**              | The organisation number of the BRF | "717600-8143"       |
+| **allabrf_url**           | URL to the "AllaBrf" page, a Swedish website that provides detailed information about housing associations.                                                                                                                                              | "https://www.allabrf.se/association/123" |
+| **allabolag_url**         | URL to the "AllaBolag" page, a Swedish website that provides business information about companies, including housing associations.                                                                                                                         | "https://www.allabolag.se/bolag/123"     |
+| **shore_distance_type**   | The classification of the property's distance to the shore or waterfront.                                                                                                                                | TODO                                  |
+| **water_sewerage_type**   | The type of water and sewerage system available for the property                                                                                                                                              | TODO      |
+| **alteration_year**       | The year when significant alterations or renovations were made to the property.    TODO??                                                                                                                                                                      | 2018                                     |
+| **standard_points**       | A scoring system indicating the standard or quality level of the property, usually based on factors like condition, age, and amenities.                                                                                                                   | 75                                       |
+| **leasehold_fee**         | The annual fee paid by the property owner for leasehold land, if applicable.                                                                                                                                                                             | 10,000                                   |
+| **subdivision_type**      | TODO | TODO                         |
+| **ad_registered_date**    | The date when the property advertisement was first registered or posted online. | "2024-07-01"|
+| **ad_delete_date**        | The date when the property advertisement was removed or taken down.  | "2024-08-01" |
+| **ad_days_on_market**     | The total number of days the property advertisement remained online or on the market.| 30  |
+| **ad_price**              | The asking price listed in the property advertisement.   | 3,000,000     |
+| **ad_price_sqm**          | The asking price per square meter listed in the property advertisement. | 50000|
+| **prospect_url**          | URL to the property's prospect or detailed information PDF. | "https://api.valueguard.se/v0/ad/pdf/123"|
+| **sold_price_sqm**        | The final sale price per square meter of the property after the transaction is completed.| 48000 | 
+| **price_taxation_ratio**  | The ratio between the property's sale price and its assessed tax value.| 1.2 |
+| **monthly_fee_sqm**       | The monthly association fee per square meter for properties like condominiums or cooperatives. | 5000 |
+| **assessment_year**       | The year when the property's tax assessment was last conducted.| 2023 |
+| **source**                | The origin or data source of the property information, such as MLS, Public Records, or a Real Estate Agency.| TODO |
+| **ad_real_estate_agency** | The name of the real estate agency that listed the property advertisement. | "Real Estate Agency AB" |
+| **leasehold_period**      | The duration or term of the leasehold agreement, if applicable. | TODO   |
+| **distance**              | The measured distance in meters from the property to a the reference object.| 500 |
+
+
+
 
 ### Summary
 
@@ -117,7 +150,7 @@ Reflecting importance in the reference sales search, between 0 to 1000
 
  
 ## Raw request
-#### Get
+#### POST
 ```bash
 curl https://api.valueguard.se/v1/sales/reference?access_token={access_token}&category={category}&living_area_reference={floor_area_reference}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}
 ```
