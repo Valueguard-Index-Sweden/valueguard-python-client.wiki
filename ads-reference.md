@@ -30,7 +30,7 @@ print(vgClient.ads_reference(search_criteria={
 | living_area | Area of residence in sqm | 137 | 
 | construction_year | Year it was built | 1920 | 
 | ancillary_area | Ancillary area in sqm, not part of the primary building area | 23 |
-| category | Apartment for apartments, house for detached houses, town houses etc.| apartment |
+| home_type | Apartment for apartments, house for detached houses, town houses etc.| apartment |
 | price | Last price on the ad | 1900000 | 
 | monthly_fee | Monthly fee | 3654 |
 | error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
