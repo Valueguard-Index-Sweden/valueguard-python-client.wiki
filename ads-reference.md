@@ -9,7 +9,7 @@ vgClient.authenticate("<username>", "<password>")
 
 
 print(vgClient.ads_reference(search_criteria={
-    "category":"apartment",
+    "home_type":["apartment"],
     "living_area_reference":"78",
     "wgs84lat":"59.864908174031974",
     "wgs84lon":"17.648463519218435"
