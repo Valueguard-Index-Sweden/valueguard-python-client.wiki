@@ -85,11 +85,25 @@ print(vgClient.sales_reference(search_criteria={
 | average_ancillary_area | Average ancillary area in sqm (not part of the primary building area) for all objects | 15 |
 | average_construction_year | Average construction year for all objects | 1985 |
 | average_price | Average price for all objects | 2100000 |
-| average_recounted_price| Average price today for all objects | 2300000 |
+| average_price_today | TODO | TODO |
+| average_contract_date  | TODO | TODO |
+| average_price_sqm  | TODO | TODO |
+| average_plot_area  | TODO | TODO |
+| average_assessed_value  | TODO | TODO |
+| average_assessment_year  | TODO | TODO |
+| average_price_taxation_ratio  | TODO | TODO |
+| average_ad_delete_date  | TODO | TODO | 
+| average_ad_days_on_market  | TODO | TODO |
+| average_ad_price  | TODO | TODO |
+| average_ad_price_sqm  | TODO | TODO  |
+| average_leasehold_fee  | TODO | TODO |
+| average_valuation_year  | TODO | TODO |
+| average_leasehold_period  | TODO | TODO |
+| average_price_today| Average price today for all objects | 2300000 |
 | average_monthly_fee | Average monthly fee for all objects | 2300 |
-| average_registered_date | Average registered date for all objects | "2024-02-02" |
-| average_monthly_fee_per_square | Average monthly fee per sqm for all objects | 305 |
-| average_price_per_square | Average price per square for all objects | 17000 |
+| average_ad_registered_date | Average registered date for all ads | "2024-02-02" |
+| average_monthly_fee_sqm | Average monthly fee per sqm for all objects | 305 |
+| average_price_sqm | Average price per square for all objects | 17000 |
 | average_distance | Average distance between all objects in meters | 28 |
 
 ## Search criteria fields
@@ -152,5 +166,8 @@ Reflecting importance in the reference sales search, between 0 to 1000
 ## Raw request
 #### POST
 ```bash
-curl https://api.valueguard.se/v1/sales/reference?access_token={access_token}&category={category}&living_area_reference={floor_area_reference}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}
+curl --location 'https://api.valueguard.se/v1/sales/reference?access_token=<ACCESS_TOKEN>' \
+-site' \
+--header 'TE: trailers' \
+--data '{"living_area_reference":81,"rooms_reference":2,"advertising_days_min":0,"advertising_days_max":500,"home_type":["apartment","house"],"construction_year_min":1850,"construction_year_max":2024,"contract_date_start":"1850-01-01","contract_date_end":"2024-08-05","error_code":0,"limit":15,"living_area_min":0,"living_area_max":500,"monthly_fee_min":0,"monthly_fee_max":12000,"new_constructions_conversions":false,"orgNr":false,"price_min":0,"price_max":12000000,"rooms_min":0,"rooms_max":10,"registered_date_start":"1850-01-01","registered_date_end":"2024-08-05","selected_ids":null,"excluded_ids":null,"wgs84lat":"59.85856380000001","wgs84lon":"17.6389267"}'
 ```
