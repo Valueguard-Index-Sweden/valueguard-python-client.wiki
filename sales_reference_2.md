@@ -145,7 +145,71 @@ print(vgClient.sales_reference(search_criteria={
 | is_new_construction | Show obejcts that are likely new construction. | 0 |
 | excluded_ids | list of sales that have been filtered out | [324234, 325634, 244263] |
 | limit | Maximum number of responses | 20 |
+| Polygons | GeoJSON format for the search region | [View Example](#GeoJson) |
 
+
+### GeoJson
+Here is a simple example of a GeoJSON format that can be used for filtering.
+## Polygon
+```json
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [17.5288, 59.7500],
+            [17.8094, 59.7500],
+            [17.8094, 60.0000],
+            [17.5288, 60.0000],
+            [17.5288, 59.7500]
+          ]
+        ]
+      },
+      "properties": {}
+    }
+  ]
+}
+```
+
+## Multipolygon
+```json
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [17.638927, 59.858562],
+              [17.641931, 59.858562],
+              [17.641931, 59.860562],
+              [17.638927, 59.860562],
+              [17.638927, 59.858562]
+            ]
+          ],
+          [
+            [
+              [17.650927, 59.857562],
+              [17.653931, 59.857562],
+              [17.653931, 59.859562],
+              [17.650927, 59.859562],
+              [17.650927, 59.857562]
+            ]
+          ]
+        ]
+      },
+      "properties": {}
+    }
+  ]
+}
+```
 ### Weights 
 
 Reflecting importance in the reference sales search, between 0 to 1000 
