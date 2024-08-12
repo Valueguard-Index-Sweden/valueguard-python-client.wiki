@@ -46,7 +46,7 @@ print(vgClient.sales_reference(search_criteria={
 
 ### GeoJson
 Here is a simple example of a GeoJSON format that can be used for filtering.
-## Polygon
+#### Polygon
 ```json
 {
   "type": "FeatureCollection",
@@ -71,7 +71,7 @@ Here is a simple example of a GeoJSON format that can be used for filtering.
 }
 ```
 
-## Multipolygon
+#### Multipolygon
 ```json
 {
   "type": "FeatureCollection",
