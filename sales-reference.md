@@ -41,6 +41,71 @@ print(vgClient.sales_reference(search_criteria={
 | contract_date | The day the sales contract was signed for the | 2018-03-12 | 
 | relevance | relevance score on the sold residence, lower is better | 0.32 | 
 | own_sale | if the sale is from the same real estate agency as the logged-in user. <br>  <b>null</b> = No real estate agency set <br> <b>True</b> = From the same real estate agency <br> <b>False</b> = Not from the same real estate agency| True | 
+| polygons | GeoJSON format for the search region | [View Example](#GeoJson) |
+
+
+### GeoJson
+Here is a simple example of a GeoJSON format that can be used for filtering.
+## Polygon
+```json
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [17.5288, 59.7500],
+            [17.8094, 59.7500],
+            [17.8094, 60.0000],
+            [17.5288, 60.0000],
+            [17.5288, 59.7500]
+          ]
+        ]
+      },
+      "properties": {}
+    }
+  ]
+}
+```
+
+## Multipolygon
+```json
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [17.638927, 59.858562],
+              [17.641931, 59.858562],
+              [17.641931, 59.860562],
+              [17.638927, 59.860562],
+              [17.638927, 59.858562]
+            ]
+          ],
+          [
+            [
+              [17.650927, 59.857562],
+              [17.653931, 59.857562],
+              [17.653931, 59.859562],
+              [17.650927, 59.859562],
+              [17.650927, 59.857562]
+            ]
+          ]
+        ]
+      },
+      "properties": {}
+    }
+  ]
+}
+```
 
 ### Summary
 
