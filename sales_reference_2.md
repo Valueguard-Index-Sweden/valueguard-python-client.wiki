@@ -43,20 +43,20 @@ print(vgClient.sales_reference(search_criteria={
 | **own_sale** | if the sale is from the same real estate agency as the logged-in user. <br>  <b>null</b> = No real estate agency set <br> <b>True</b> = From the same real estate agency <br> <b>False</b> = Not from the same real estate agency| True | 
 | **is_fpr**                | TODO                                                             | False                                    |
 | **recounted_price_sqm**   | The recalculated price per square meter     | 45000            |
-| **assessed_value**        | The official property value assessed by the authorities, usually for tax purposes. (TODO)                                                                                                                                                                       | 2,500,000                                |
-| **property_unit_designation** | TODO                                                                                                                                            | TODO                               |
+| **assessed_value**        | The official property value assessed by the authorities, usually for tax purposes.                                                                                                                                                                      | 2,500,000                                |
+| **property_unit_designation** | Old Land Registry designation for a piece of property                                                                                                                                            | Huddinge Lillsjön 4:19|
 | **valuation_year**        | The year the property's value was last assessed or appraised.                                                                                                                                                                                            | 2023                                     |
 | **ownership_type**        | The type of ownership for the property                                                                                                                                                                     | co_operative_apartment                         |
 | **owner_name**            | The name of the BRF of the property.                                                                                                                                                                                                           | "BRF Uppsala 2"                               |
 | **owner_id**              | The organisation number of the BRF | "717600-8143"       |
 | **allabrf_url**           | URL to the "AllaBrf" page, a Swedish website that provides detailed information about housing associations.                                                                                                                                              | "https://www.allabrf.se/association/123" |
 | **allabolag_url**         | URL to the "AllaBolag" page, a Swedish website that provides business information about companies, including housing associations.                                                                                                                         | "https://www.allabolag.se/bolag/123"     |
-| **shore_distance_type**   | The classification of the property's distance to the shore or waterfront.                                                                                                                                | TODO                                  |
-| **water_sewerage_type**   | The type of water and sewerage system available for the property                                                                                                                                              | TODO      |
-| **alteration_year**       | The year when significant alterations or renovations were made to the property.    TODO??                                                                                                                                                                      | 2018                                     |
-| **standard_points**       | A scoring system indicating the standard or quality level of the property, usually based on factors like condition, age, and amenities.                                                                                                                   | 75                                       |
-| **leasehold_fee**         | The annual fee paid by the property owner for leasehold land, if applicable.                                                                                                                                                                             | 10,000                                   |
-| **subdivision_type**      | TODO | TODO                         |
+| **shore_distance_type**   | The classification of the property's distance to the shore or waterfront.                                                                                                                                | 4 |
+| **water_sewerage_type**   | The type of water and sewerage system available for the property                                                                                                                                              | 11 |
+| **alteration_year**       | The year when significant alterations or renovations were made to the property.                                                      | 2018                                     |
+| **standard_points**       | A scoring system indicating the standard or quality level of the property, usually based on factors like condition, age, and amenities.  | 75                                       |
+| **leasehold_fee**         | The annual fee paid by the property owner for leasehold land, if applicable.                                                                                                                                                                             | 10,000      |
+| **subdivision_type**      | FASTFOR in the Land Registry. Indicates whether the property can be split in two or otherwise subdivided.  | 02              |
 | **ad_registered_date**    | The date when the property advertisement was first registered or posted online. | "2024-07-01"|
 | **ad_delete_date**        | The date when the property advertisement was removed or taken down.  | "2024-08-01" |
 | **ad_days_on_market**     | The total number of days the property advertisement remained online or on the market.| 30  |
@@ -67,9 +67,9 @@ print(vgClient.sales_reference(search_criteria={
 | **price_taxation_ratio**  | The ratio between the property's sale price and its assessed tax value.| 1.2 |
 | **monthly_fee_sqm**       | The monthly association fee per square meter for properties like condominiums or cooperatives. | 5000 |
 | **assessment_year**       | The year when the property's tax assessment was last conducted.| 2023 |
-| **source**                | The origin or data source of the property information, such as MLS, Public Records, or a Real Estate Agency.| TODO |
+| **source**                | The origin or data source of the property information, such as MLS, Public Records, or a Real Estate Agency.| Real Estate Agency |
 | **ad_real_estate_agency** | The name of the real estate agency that listed the property advertisement. | "Real Estate Agency AB" |
-| **leasehold_period**      | The duration or term of the leasehold agreement, if applicable. | TODO   |
+| **leasehold_period**      | The duration or term of the leasehold agreement, if applicable. | 10 |
 | **distance**              | The measured distance in meters from the property to a the reference object.| 500 |
 
 
@@ -85,20 +85,20 @@ print(vgClient.sales_reference(search_criteria={
 | average_ancillary_area | Average ancillary area in sqm (not part of the primary building area) for all objects | 15 |
 | average_construction_year | Average construction year for all objects | 1985 |
 | average_price | Average price for all objects | 2100000 |
-| average_price_today | TODO | TODO |
-| average_contract_date  | TODO | TODO |
-| average_price_sqm  | TODO | TODO |
-| average_plot_area  | TODO | TODO |
-| average_assessed_value  | TODO | TODO |
-| average_assessment_year  | TODO | TODO |
-| average_price_taxation_ratio  | TODO | TODO |
-| average_ad_delete_date  | TODO | TODO | 
-| average_ad_days_on_market  | TODO | TODO |
-| average_ad_price  | TODO | TODO |
-| average_ad_price_sqm  | TODO | TODO  |
-| average_leasehold_fee  | TODO | TODO |
-| average_valuation_year  | TODO | TODO |
-| average_leasehold_period  | TODO | TODO |
+| average_price_today | Average price of all objects after indexation | 2200000 |
+| average_contract_date  | average time since the objects where sold | 3,4 years |
+| average_price_sqm  | Average price per square meter for all objects | 2100000 |
+| average_plot_area  | Average plot area for homes in m2, where applicable| 950 |
+| average_assessed_value  | Average taxation value of objects, set by the Swedish Tax Agency | 3500000|
+| average_assessment_year  | Average time since valuations | 1,2 years |
+| average_price_taxation_ratio  | The average ratio between the sale price and assessed tax values for all objects.| 1.2 |
+| average_ad_delete_date  | Average time since shown ads where deleted | 2,6 years | 
+| average_ad_days_on_market  | Average time shown ads spent on market| 21 |
+| average_ad_price  | Average ad price for all objects| 3500000 |
+| average_ad_price_sqm  | Average ad price per square meter for all objects| 49 000 |
+| average_leasehold_fee  | The average of annual fees for all objects paid by the property owner for leasehold land, if applicable. | 10000|
+| average_valuation_year  | verage time since valuations | 1,2 years |
+| average_leasehold_period  | The average duration or term of the leasehold agreement, where applicable. | 11|
 | average_price_today| Average price today for all objects | 2300000 |
 | average_monthly_fee | Average monthly fee for all objects | 2300 |
 | average_ad_registered_date | Average registered date for all ads | "2024-02-02" |
