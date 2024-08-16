@@ -41,11 +41,11 @@ print(vgClient.sales_reference(search_criteria={
 | **contract_date** | The day the sales contract was signed for the | 2018-03-12 | 
 | **relevance** | relevance score on the sold residence, lower is better | 0.32 | 
 | **own_sale** | if the sale is from the same real estate agency as the logged-in user. <br>  <b>null</b> = No real estate agency set <br> <b>True</b> = From the same real estate agency <br> <b>False</b> = Not from the same real estate agency| True | 
-| **is_fpr**                | TODO                                                             | False                                    |
 | **recounted_price_sqm**   | The recalculated price per square meter     | 45000            |
-| **assessed_value**        | The official property value assessed by the authorities, usually for tax purposes.                                                                                                                                                                      | 2,500,000                                |
+| **assessed_value**        | The official property value assessed by the authorities, usually for tax purposes.                                                                                                                                                                      | 2,500,000           |
+| **assessment_year**       | The year when the property's tax assessment was last conducted.| 2023 |
+| **valuation_year**        | The year the property's value was last assessed or appraised.                                                                                                                                                                                            | 2023      |
 | **property_unit_designation** | Old Land Registry designation for a piece of property                                                                                                                                            | Huddinge Lillsjön 4:19|
-| **valuation_year**        | The year the property's value was last assessed or appraised.                                                                                                                                                                                            | 2023                                     |
 | **ownership_type**        | The type of ownership for the property                                                                                                                                                                     | co_operative_apartment                         |
 | **owner_name**            | The name of the BRF of the property.                                                                                                                                                                                                           | "BRF Uppsala 2"                               |
 | **owner_id**              | The organisation number of the BRF | "717600-8143"       |
@@ -56,7 +56,7 @@ print(vgClient.sales_reference(search_criteria={
 | **alteration_year**       | The year when significant alterations or renovations were made to the property.                                                      | 2018                                     |
 | **standard_points**       | A scoring system indicating the standard or quality level of the property, usually based on factors like condition, age, and amenities.  | 75                                       |
 | **leasehold_fee**         | The annual fee paid by the property owner for leasehold land, if applicable.                                                                                                                                                                             | 10,000      |
-| **subdivision_type**      | FASTFOR in the Land Registry. Indicates whether the property can be split in two or otherwise subdivided.  | 02              |
+| **subdivision_type**      | FASTFOR in the Land Registry. Indicates whether the property can be split in two or otherwise subdivided.  | 02  |
 | **ad_registered_date**    | The date when the property advertisement was first registered or posted online. | "2024-07-01"|
 | **ad_delete_date**        | The date when the property advertisement was removed or taken down.  | "2024-08-01" |
 | **ad_days_on_market**     | The total number of days the property advertisement remained online or on the market.| 30  |
@@ -66,7 +66,6 @@ print(vgClient.sales_reference(search_criteria={
 | **sold_price_sqm**        | The final sale price per square meter of the property after the transaction is completed.| 48000 | 
 | **price_taxation_ratio**  | The ratio between the property's sale price and its assessed tax value.| 1.2 |
 | **monthly_fee_sqm**       | The monthly association fee per square meter for properties like condominiums or cooperatives. | 5000 |
-| **assessment_year**       | The year when the property's tax assessment was last conducted.| 2023 |
 | **source**                | The origin or data source of the property information, such as MLS, Public Records, or a Real Estate Agency.| Real Estate Agency |
 | **ad_real_estate_agency** | The name of the real estate agency that listed the property advertisement. | "Real Estate Agency AB" |
 | **leasehold_period**      | The duration or term of the leasehold agreement, if applicable. | 10 |
