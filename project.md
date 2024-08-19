@@ -1,4 +1,4 @@
-## Get integration
+## Post integration
 
 ## Example integration
 ```json
