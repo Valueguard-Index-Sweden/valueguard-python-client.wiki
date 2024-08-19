@@ -1,5 +1,3 @@
-## Post integration
-
 ## Example integration
 ```json
 {
