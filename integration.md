@@ -1,28 +1,27 @@
 ## Example integration
 ```json
 {
-"integration": {
     "integration_source": "exampleSource",
     "integration_id": 123,
-    "ads_reference_search_criteria": {
-        "home_type": ["apartment"],
+    "ads_reference": {
+        "home_type": "apartment",
         "price_reference": 2000000
     },
-    "ads_market_share_search_criteria": {
-        "home_type": ["apartment"],
+    "ads_market_share": {
+        "home_type": "apartment",
         "price_min": 1000000
     },
-    "sales_reference_search_criteria": {
-        "home_type": ["apartment"],
+    "sales_reference": {
+        "home_type": "apartment",
         "living_area_reference":"78"
     },
-    "index_normalized_search_criteria": {
+    "index_normalized": {
         "id": 1,
         "reference_value": 100.0,
         "reference_date": "2024-01-01"
     },
-    "pdf_url": "http://example.com/my-pdf.pdf"
-  }
+    "customer_report_url": "http://example.com/my-customer-report.pdf",
+    "report_url": "http://example.com/my-report.pdf"
 }
 ```
 
