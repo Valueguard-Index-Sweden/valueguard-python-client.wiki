@@ -45,7 +45,21 @@
             "registered_date": "2024-03-01",
             "url": "http://example.com/8"
         }
-    ]
+    ],
+     "summary": {
+        "average_rooms": 3,
+        "average_living_area": 120,
+        "average_ancillary_area": 30,
+        "average_construction_year": 1995,
+        "average_price": 2500000,
+        "average_price_today": 2600000,
+        "average_monthly_fee": 1500,
+        "average_registered_date": "2024-02-02",
+        "average_advertising_days": 45,
+        "average_monthly_fee_psm": 30,
+        "average_price_psm": 22500,
+        "average_distance": 230
+    }
     },
     "ads_market_share_response": [
     {
@@ -170,6 +184,18 @@
             "distance": 1.678901234E7
         }
     ]
+      "summary": {
+         "average_rooms": 3,
+         "average_living_area": 75,
+         "average_ancillary_area": 10,
+         "average_construction_year": 2010,
+         "average_price": 3000000,
+         "average_price_today": 3200000,
+         "average_monthly_fee": 7000,
+         "average_monthly_fee_psm": 93.33,
+         "average_price_psm": 42666.67,
+         "average_distance": 2.5
+      }
     },
     "index_value_response": {
         "id": 923456789012345,
