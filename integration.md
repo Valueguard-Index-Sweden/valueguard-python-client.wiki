@@ -197,7 +197,7 @@
          "average_distance": 2.5
       }
     },
-    "index_value_response": {
+    "index_normalized_response": {
         "id": 923456789012345,
         "full_name": "Valueguard Index Stockholm Södermalm BR 3 mån",
         "short_name": "Stockholm Södermalm BR",
