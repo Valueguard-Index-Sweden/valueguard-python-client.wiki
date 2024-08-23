@@ -3,7 +3,7 @@
 {
     "integration_source": "exampleSource",
     "integration_id": 123,
-    "ads_references": {
+    "ads_reference_response": {
        "ads": [
         {
             "street": "Sveavägen",
@@ -47,7 +47,7 @@
         }
     ]
     },
-    "ads_market_share": [
+    "ads_market_share_response": [
     {
         "firm": "Exempel Mäkleri",
         "number_of_ads": 13,
@@ -59,7 +59,7 @@
         "market_share": 50.0
     }
   ]
-    "sales_references": {
+    "sales_reference_response": {
       "sales": [
         {
             "id": "a1b2c3d4-e5f6-11ee-b123-456789abcdef",
@@ -171,7 +171,7 @@
         }
     ]
     },
-    "index_normalized": {
+    "index_value_response": {
         "id": 923456789012345,
         "full_name": "Valueguard Index Stockholm Södermalm BR 3 mån",
         "short_name": "Stockholm Södermalm BR",
