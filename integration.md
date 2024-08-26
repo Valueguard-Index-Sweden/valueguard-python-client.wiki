@@ -61,18 +61,21 @@
         "average_distance": 230
     }
     },
-    "ads_market_share_response": [
-    {
-        "firm": "Exempel Mäkleri",
-        "number_of_ads": 13,
-        "market_share": 50.0
-    },
-    {
-        "firm": "Exempel Fastighetsförmedling",
-        "number_of_ads": 13,
-        "market_share": 50.0
-    }
-  ]
+    "ads_market_share_response":{
+        "ads_market_share": [
+        {
+            "firm": "Exempel Mäkleri",
+            "number_of_ads": 13,
+            "market_share": 50.0
+        },
+        {
+            "firm": "Exempel Fastighetsförmedling",
+            "number_of_ads": 13,
+            "market_share": 50.0
+        }
+    ],
+    "total_ads": 1020652
+  },
     "sales_reference_response": {
       "sales": [
         {
@@ -130,7 +133,7 @@
             "distance": 1.567890123E7
         },
         {
-            "id": "b2c3d4e5-f6g7-22ee-b234-567890abcdef",
+            "id": "b2c3d4e5-f6f7-22ee-b234-567890abcdef",
             "street": "Sturegatan",
             "number": "8",
             "letter": "B",
@@ -183,7 +186,7 @@
             "leasehold_period": null,
             "distance": 1.678901234E7
         }
-    ]
+    ],
       "summary": {
          "average_rooms": 3,
          "average_living_area": 75,
