@@ -13,14 +13,6 @@ print(vgClient.project_update(search_criteria={
         "name": "Kantorsgatan 53, Uppsala",
         "created_at": "2023-01-23",
         "updated_at": "2023-11-23",
-        "ads_reference_selected_ad_ids": [
-            "1fb9ca75-590a-42de-8269-5312b854917b",
-            "1fb9ca75-590a-42de-8129-5312l274092t"
-        ],
-        "ads_reference_excluded_ad_ids": [
-            "1fb9ca75-590a-42de-8129-5312l274092t",
-            "5ac5fc11-9a4e-86gi-2565-9756p618436x"
-        ],
         "ad_references_search_criteria": {
             "category": null,
             "wgs84lat": null,
@@ -33,6 +25,14 @@ print(vgClient.project_update(search_criteria={
             "ancillary_area_reference": null,
             "construction_year_reference": null,
             "monthly_fee_reference": null,
+            "selected_ids": [
+              "1fb9ca75-590a-42de-8269-5312b854917b",
+              "1fb9ca75-590a-42de-8129-5312l274092t"
+            ],
+            "excluded_ids": [
+              "1fb9ca75-590a-42de-8129-5312l274092t",
+              "5ac5fc11-9a4e-86gi-2565-9756p618436x"
+            ],
             "limit": 20,
             "registered_date_weight": 500,
             "living_area_weight": 500,
@@ -45,14 +45,6 @@ print(vgClient.project_update(search_criteria={
             "distance_weight": 500,
             "ancillary_area_weight": 500
         },
-        "sales_reference_selected_sale_ids": [
-            "2fa8cb84-671b-53df-9238-6423m385103u",
-            "3ec7da93-782c-64eg-0347-7534n496214v"
-        ],
-        "sales_reference_excluded_sale_ids": [
-            "4bd6eb02-893d-75fh-1456-8645o507325w",
-            "6db4gd20-ab5f-97hj-3674-a867q729547y"
-        ],
         "sale_references_search_criteria": {
             "category": null,
             "living_area_reference": null,
@@ -68,6 +60,14 @@ print(vgClient.project_update(search_criteria={
             "use_fpr_data": false,
             "contract_date_weight": 500,
             "living_area_weight": 500,
+            "selected_ids": [
+              "2fa8cb84-671b-53df-9238-6423m385103u",
+              "3ec7da93-782c-64eg-0347-7534n496214v"
+            ],
+            "excluded_ids": [
+             "4bd6eb02-893d-75fh-1456-8645o507325w",
+             "6db4gd20-ab5f-97hj-3674-a867q729547y"
+            ],
             "construction_year_weight": 500,
             "monthly_fee_weight": 500,
             "floor_weight": 500,
