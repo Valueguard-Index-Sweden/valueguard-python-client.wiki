@@ -41,6 +41,8 @@ print(vgClient.ads_reference(search_criteria={
 | url | Url of ad | https://webpage.se/ad/2 |
 | rt90x | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 |  
 | rt90y |  Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007  | 1367905 |
+| wgs84lon | longitude from wgs84 | 17.651505 | 
+| wgs84lat | latitude from wgs84 | 59.868478 | 
 
 ### Summary
 
