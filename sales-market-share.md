@@ -32,7 +32,7 @@ print(vgClient.sales_market_share(search_criteria={
       "number_of_sales": 700
     }
   ],
-  "broker_shares": [
+  "transactions_per_broker": [
     {
       "email": "Erik@broker.se",
       "number_of_sales": 50
