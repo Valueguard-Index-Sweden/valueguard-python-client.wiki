@@ -17,6 +17,38 @@ print(vgClient.sales_market_share(search_criteria={
 ```
 ## Response
 
+```json
+
+{
+  "sales_market_shares": [
+    {
+      "firm": "your firm",
+      "market_share": 30.0,
+      "number_of_sales": 300
+    },
+    {
+      "firm": "other",
+      "market_share": 70.0,
+      "number_of_sales": 700
+    }
+  ],
+  "broker_shares": [
+    {
+      "email": "Erik@broker.se",
+      "number_of_sales": 50
+    },
+    {
+      "email": "unknown",
+      "number_of_sales": 650
+    }
+  ],
+  "number_of_sales": 1000
+}
+
+```
+
+
+
 ### Firm list
 
 | Field name  | Description | Example |
@@ -30,7 +62,7 @@ print(vgClient.sales_market_share(search_criteria={
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | email | email | Erik@broker.se |
-| number_of_ads | Number of ads for that broker | 50 |
+| number_of_sales | Number of ads for that broker | 50 |
 
 ### Summary
 
