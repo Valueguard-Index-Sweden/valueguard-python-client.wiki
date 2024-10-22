@@ -87,8 +87,8 @@ print(vgClient.sales_market_share(search_criteria={
 | price_max | Maximum last price on the ad | 2100000 |
 | monthly_fee_min | Minimum monthly fee | 3554 |
 | monthly_fee_max | Maximum monthly fee | 3954 |
-| registered_date_min | Earliest allowed date the advertisement was registered | 2012-03-23 |
-| registered_date_max | Latest allowed date the advertisement was registered | 2012-04-23 |
+| contract_date_min | The earliest permitted contract date | 2012-03-23 |
+| contract_date_max | The latest permitted contract date | 2012-04-23 |
 | rt90x_min | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 |
 | rt90y_min | Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007  | 1367905 |
 | rt90x_max | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6596700 |  
