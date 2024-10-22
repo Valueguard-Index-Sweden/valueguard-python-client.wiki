@@ -54,21 +54,21 @@ print(vgClient.sales_market_share(search_criteria={
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | firm | Firm | (Your firm / Others) |
-| market_share | Percentage of total ads in the area | 30 |
-| number_of_ads | Number of ads for this firm | 50 |
+| market_share | Percentage of total sales in the area | 30 |
+| number_of_sales | Number of sales for this firm | 50 |
 
 ### Broker list
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | email | email | Erik@broker.se |
-| number_of_sales | Number of ads for that broker | 50 |
+| number_of_sales | Number of sales for that broker | 50 |
 
 ### Summary
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| total_ads | Total number of ads combined for all firms | 200 |
+| total_sales | Total number of sales combined for all firms | 200 |
 
 ## Search criteria fields
 
