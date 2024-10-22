@@ -35,6 +35,7 @@
 * [General description](sales-general-description)
 * [Sales*](sales)
 * [Sales reference](sales-reference)
+* [Sales market share*](sales-market-share)
 
 ## Ads
 * [General description*](ads-general-description)
