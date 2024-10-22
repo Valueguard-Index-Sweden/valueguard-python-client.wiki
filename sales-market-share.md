@@ -17,7 +17,7 @@ print(vgClient.sales_market_share(search_criteria={
 ```
 ## Response
 
-### Field list
+### Firm list
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
