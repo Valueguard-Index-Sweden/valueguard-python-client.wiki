@@ -31,7 +31,7 @@ print(vgClient.sales_reference(search_criteria={
 | floor | The floor of the residence | 2 | 
 | floors | The highest floor on the address | 2 |
 | construction_year | Year it was built | 1920 | 
-| category | apartment for apartments, house for detached houses, town houses etc.| apartment |
+| home_type | apartment<br>house<br>farm<br>plot<br>terraced_house<br>townhouse| apartment |
 | plot_area | Area of the plot belonging to the residence in sqm | 896 | 
 | sold_price | Price the property was sold for | 1900000 | 
 | monthly_fee | Monthly fee | 3654 |
@@ -40,7 +40,7 @@ print(vgClient.sales_reference(search_criteria={
 | wgs84lon | longitude from wgs84 | 17.651505 | 
 | wgs84lat | latitude from wgs84 | 59.868478 | 
 | recounted_price | Recounted price to current value | 2300000 | 
-| contract_date | The day the sales contract was signed for the | 2018-03-12 | 
+| contract_date | The day the sales contract was signed for the object | 2018-03-12 | 
 | relevance | relevance score on the sold residence, lower is better | 0.32 | 
 | own_sale | if the sale is from the same real estate agency as the logged-in user. <br>  <b>null</b> = No real estate agency set <br> <b>True</b> = From the same real estate agency <br> <b>False</b> = Not from the same real estate agency| True | 
 | polygons | GeoJSON format for the search region | [View Example](#GeoJson) |
