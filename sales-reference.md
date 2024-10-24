@@ -31,7 +31,7 @@ print(vgClient.sales_reference(search_criteria={
 | floor | The floor of the residence | 2 | 
 | floors | The highest floor on the address | 2 |
 | construction_year | Year it was built | 1920 | 
-| home_type | apartment<br>house<br>farm<br>plot<br>terraced_house<br>townhouse| apartment |
+| home_type | Type of residence| apartment |
 | plot_area | Area of the plot belonging to the residence in sqm | 896 | 
 | sold_price | Price the property was sold for | 1900000 | 
 | monthly_fee | Monthly fee | 3654 |
@@ -146,7 +146,7 @@ Here is a simple example of a GeoJSON format that can be used for filtering.
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| category | List of categories of residence | [apartment, house] |
+| home_type | List of type of residence | [apartment, house, farm, plot, terraced_house, townhouse] |
 | form_of_ownership | List of form of ownership of residence | [co_operative, ownership] |
 | registered_date_min | Earliest date when the ad can be registered | 2022-03-23 |
 | registered_date_max | Latest date when the ad can be registered | 2023-03-23 |
