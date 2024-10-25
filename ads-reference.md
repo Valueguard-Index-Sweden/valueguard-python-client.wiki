@@ -30,7 +30,7 @@ print(vgClient.ads_reference(search_criteria={
 | living_area | Area of residence in sqm | 137 | 
 | construction_year | Year it was built | 1920 | 
 | ancillary_area | Ancillary area in sqm, not part of the primary building area | 23 |
-| home_type | Apartment for apartments, house for detached houses, town houses etc.| apartment |
+| home_type | Type of residence: apartment, house, plot, terraced_house, townhouse, unknown| apartment |
 | price | Last price on the ad | 1900000 | 
 | monthly_fee | Monthly fee | 3654 |
 | error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
@@ -85,7 +85,7 @@ print(vgClient.ads_reference(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| home_type | Category of residence | [apartment] |
+| home_type | Type of residence | [apartment] |
 | ownership_type | List of form of ownership of residence | [co_operative, property_right] |
 | registered_date_min | Earliest date when the ad can be registered | 2022-03-23 |
 | registered_date_max | Latest date when the ad can be registered | 2023-03-23 |
