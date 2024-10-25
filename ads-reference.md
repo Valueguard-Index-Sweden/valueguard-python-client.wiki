@@ -105,7 +105,7 @@ print(vgClient.ads_reference(search_criteria={
 | excluded_ids | List of ads that have been filtered out | ["550e8400-e29b-41d4-a716-446655440000", "550e8400-e29b-41d4-a716-446655440001"] |
 | selected_ids | List of ad UUIDs to include in the reply | ["550e8400-e29b-41d4-a716-446655440002", "550e8400-e29b-41d4-a716-446655440003"] |
 | limit | Maximum number of responses | 20 |
-| active | 1 =  if the ad should be currently active<br> 0 = the ad should be currently inactive | 1 |
+| active | 1 = the ad should be currently active<br> 0 = the ad should be currently inactive | 1 |
 
 ### Weights 
 
