@@ -31,7 +31,7 @@ print(vgClient.sales_reference(search_criteria={
 | floor | The floor of the residence | 2 | 
 | floors | The highest floor on the address | 2 |
 | construction_year | Year it was built | 1920 | 
-| home_type | Type of residence| apartment |
+| home_type | Type of residence: apartment, house, plot, terraced_house, townhouse| apartment |
 | plot_area | Area of the plot belonging to the residence in sqm | 896 | 
 | sold_price | Price the property was sold for | 1900000 | 
 | monthly_fee | Monthly fee | 3654 |
