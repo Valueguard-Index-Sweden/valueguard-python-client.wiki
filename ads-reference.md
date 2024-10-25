@@ -35,7 +35,7 @@ print(vgClient.ads_reference(search_criteria={
 | monthly_fee | Monthly fee | 3654 |
 | error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
 | firm | Firm | notar |
-| active | That the ad is currently active | True |
+| active | 1 =  the ad is currently active<br> 1 = the ad is currently inactive| 1 |
 | has_pdf | If the ad has and pdf snapshot | True |
 | registered_date | When the ad was registered | 2012-03-23 |
 | url | Url of ad | https://webpage.se/ad/2 |
