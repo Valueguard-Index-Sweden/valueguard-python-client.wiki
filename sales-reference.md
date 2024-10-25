@@ -147,7 +147,7 @@ Here is a simple example of a GeoJSON format that can be used for filtering.
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | home_type | List of type of residence | [apartment, house, farm, plot, terraced_house, townhouse] |
-| form_of_ownership | List of form of ownership of residence | [co_operative, ownership] |
+| ownership_type | List of type of ownership of residence | [co_operative_apartment, lease, property_rights, site_leasehold, unknown] |
 | registered_date_min | Earliest date when the ad can be registered | 2022-03-23 |
 | registered_date_max | Latest date when the ad can be registered | 2023-03-23 |
 | price_min | Lowest allowed price on the ad  | 1900000 |
@@ -163,7 +163,7 @@ Here is a simple example of a GeoJSON format that can be used for filtering.
 | error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
 | is_close_to_population_centre | If the property needs to be in proximity to population centers. | 0 |
 | is_new_construction | Show obejcts that are likely new construction. | 0 |
-| excluded_ids | list of sales that have been filtered out | [324234, 325634, 244263] |
+| excluded_ids | list of sales that have been filtered out | ["f840b503-7b97-11ef-b390-0242ac110006", "f840d718-0075-11ed-80f2-0242ac110002", "f840ff7e-7b97-11ef-b390-0242ac110006"] |
 | limit | Maximum number of responses | 20 |
 
 ### Weights 
