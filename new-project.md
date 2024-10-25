@@ -145,7 +145,6 @@ print(vgClient.new_project())
         }
     }
 }
-}
 ```
 
 ## Raw request
