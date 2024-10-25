@@ -36,7 +36,7 @@ print(vgClient.ads_reference(search_criteria={
 | error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
 | firm | Firm | notar |
 | active | 1 =  the ad is currently active<br> 0 = the ad is currently inactive| 1 |
-| has_pdf | If the ad has and pdf snapshot | True |
+| has_pdf | If the ad has a pdf snapshot | True |
 | registered_date | When the ad was registered | 2012-03-23 |
 | url | Url of ad | https://webpage.se/ad/2 |
 | rt90x | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 |  
@@ -85,8 +85,8 @@ print(vgClient.ads_reference(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| home_type | Type of residence | [apartment] |
-| ownership_type | List of form of ownership of residence | [co_operative, property_right] |
+| home_type | List of type of residence | [apartment, house, plot, terraced_house, townhouse, unknown] |
+| ownership_type | List of type of ownership of residence | [co_operative_apartment, property_rights, site_leasehold, unknown] |
 | registered_date_min | Earliest date when the ad can be registered | 2022-03-23 |
 | registered_date_max | Latest date when the ad can be registered | 2023-03-23 |
 | price_min | Lowest allowed price on the ad  | 1900000 |
@@ -105,7 +105,7 @@ print(vgClient.ads_reference(search_criteria={
 | excluded_ids | List of ads that have been filtered out | ["550e8400-e29b-41d4-a716-446655440000", "550e8400-e29b-41d4-a716-446655440001"] |
 | selected_ids | List of ad UUIDs to include in the reply | ["550e8400-e29b-41d4-a716-446655440002", "550e8400-e29b-41d4-a716-446655440003"] |
 | limit | Maximum number of responses | 20 |
-| active | If the ad is still active | 1 |
+| active | 1 =  if the ad should be currently active<br> 0 = the ad should be currently inactive | 1 |
 
 ### Weights 
 
