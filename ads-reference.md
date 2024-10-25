@@ -21,7 +21,7 @@ print(vgClient.ads_reference(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| id | Ad id | 324234 | 
+| id | Ad id | 4b966449-5a34-11ef-b390-0242ac110006 | 
 | residential_registry_id | Residential registry id | unique id (serial number) for all residences <br> source: Valueguard |
 | street | Street name in address | 1:a villagatan | 
 | number | Street number in address | 1 | 
