@@ -116,14 +116,14 @@ Here is a simple example of a GeoJSON format that can be used for filtering.
 | id | Id of the summary | 324234 | 
 | average_rooms | Average amount of rooms for all objects | 3 |
 | average_living_area | Average living area in sqm for all objects | 72 |
-| average_ancillary_area | Average ancillary area in sqm (not part of the primary building area) for all objects | 15 |
+| average_ancillary_area | Average ancillary area in sqm (not part of the primary building area) for all objects | 25 |
 | average_construction_year | Average construction year for all objects | 1985 |
 | average_price | Average price for all objects | 2100000 |
-| average_recounted_price| Average price today for all objects | 2300000 |
+| average_recounted_price| Average price today for all objects | 2600000 |
 | average_monthly_fee | Average monthly fee for all objects | 2300 |
 | average_registered_date | Average registered date for all objects | "2024-02-02" |
-| average_monthly_fee_per_square | Average monthly fee per sqm for all objects | 305 |
-| average_price_per_square | Average price per square for all objects | 17000 |
+| average_monthly_fee_per_square | Average monthly fee per sqm for all objects | 45 |
+| average_price_per_square | Average price per square for all objects | 24000 |
 | average_distance | Average distance between all objects in meters | 28 |
 
 ## Search criteria fields
