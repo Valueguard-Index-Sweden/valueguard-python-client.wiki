@@ -71,10 +71,13 @@
 * [Housing association](housing-association)
 
 ## Project
+* [Get new projects](new-project)
 * [Projects*](projects)
 * [Project*](project)
 * [Create/Update Project*](update-project)
 * [Delete Project*](delete-project)
+* [Change Project name](change-project-name)
+
 
 ---
 *= **only for internal use**
