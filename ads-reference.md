@@ -54,7 +54,6 @@ print(vgClient.ads_reference(search_criteria={
 | average_ancillary_area | Average ancillary area in sqm (not part of the primary building area) for all objects | 15 |
 | average_construction_year | Average construction year for all objects | 1985 |
 | average_price | Average price for all objects | 2100000 |
-| average_recounted_price | Average price today for all objects | 2300000 |
 | average_monthly_fee | Average monthly fee for all objects | 2300 |
 | average_registered_date | Average registered date for all objects | "2024-02-02" |
 | average_advertising_days | Average amount of advertising days for all objects | 35 |
