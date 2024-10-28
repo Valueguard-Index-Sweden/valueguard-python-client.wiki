@@ -27,6 +27,10 @@ print(vgClient.new_project())
 | ads_market_share_search_criteria | Search criteria for ads_market_share | See ads market share |
 | index_normalized_search_criteria | Search criteria for index_normalized | See index normalized |
 
+## Optional search criteria fields
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| id | Project ID to reset | a5bb766e-453d-4e85-a92c-f2c51b86c332 |
 
 ## Json body
 
