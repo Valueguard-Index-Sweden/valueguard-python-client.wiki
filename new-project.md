@@ -38,7 +38,7 @@ print(vgClient.new_project())
 {
     "project": {
         "id": null,
-        "name": "Nytt projekt",
+        "name": "Ny värdering",
         "user_id": null,
         "created_at": null,
         "updated_at": null,
