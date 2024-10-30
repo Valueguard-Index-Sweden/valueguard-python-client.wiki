@@ -13,14 +13,48 @@ print(vgClient.index_polygon(search_criteria={
 }))
 ```
 
-## Field list
-
-| Field name  | Description | Example |
-| ------------- | ------------- | ------------- | 
-| crs_properties_name | The coordinate system used | EPSG:4326 | 
-| properties_area_name | Name of the area | Stockholms testarea | 
-| properties_area_id | Id of the area | 529833 | 
-| coordinates | coordinates that makes up the polygon | [18.093692, 59.318709],[18.088857,59.319425], [18.088379,59.319496] | 
+#### Polygon
+```json
+{
+    "area_polygons": {
+        "features": [
+            {
+                "type": "Feature",
+                "geometry": {
+                    "type": "Polygon",
+                    "coordinates": [
+                        [
+                            [
+                                18.037137,
+                                59.247748
+                            ],
+                            [
+                                18.036833,
+                                59.247819
+                            ],
+                            [
+                                17.993514,
+                                59.260877
+                            ]
+                        ]
+                    ],
+                    "crs": {
+                        "type": "name",
+                        "properties": {
+                            "name": "EPSG:4326"
+                        }
+                    }
+                },
+                "properties": {
+                    "area_name": "Stockholm testområde",
+                    "area_id": 534286
+                }
+            }
+        ],
+        "type": "FeatureCollection"
+    }
+}
+```
 
 
 ## Search criteria fields
