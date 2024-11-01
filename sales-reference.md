@@ -184,7 +184,12 @@ Reflecting importance in the reference sales search, between 0 to 1000
 
  
 ## Raw request
-#### Get
+#### POST
 ```bash
-curl https://api.valueguard.se/v1/sales/reference?access_token={access_token}&category={category}&living_area_reference={floor_area_reference}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}
+## Raw request
+#### Post
+```bash
+curl --location 'https://api.valueguard.se/v1/sales/reference?access_token=<ACCESS_TOKEN>' \
+--data '{"living_area_reference":78,"rooms_reference":1,"advertising_days_min":0,"advertising_days_max":500,"home_type":["apartment","house"],
+"ownership_type":["property_rights"],"living_area_min":0,"living_area_max":500,"rooms_min":0,"rooms_max":10,"error_code":0,"excluded_ids":[],"limit":15,"selected_ids":[],"wgs84lat":"59.85856380000001","wgs84lon":"17.6389267"}'
 ```
