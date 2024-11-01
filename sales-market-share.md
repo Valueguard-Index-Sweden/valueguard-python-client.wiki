@@ -84,8 +84,8 @@ print(vgClient.sales_market_share(search_criteria={
 | construction_year_max | Latest allowed construction year of the property | 1950 | 
 | ancillary_area_min | Minimum ancillary area in sqm, not part of the primary building area | 21 |
 | ancillary_area_max | Maximum ancillary area in sqm, not part of the primary building area | 25 |
-| price_min | Minimum last price on the ad | 1700000 | 
-| price_max | Maximum last price on the ad | 2100000 |
+| recounted_price_min | Minimum recounted price | 1700000 | 
+| recounted_price_max | Maximum recounted price | 2100000 |
 | monthly_fee_min | Minimum monthly fee | 3554 |
 | monthly_fee_max | Maximum monthly fee | 3954 |
 | contract_date_min | The earliest permitted contract date | 2012-03-23 |
