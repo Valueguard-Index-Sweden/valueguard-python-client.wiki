@@ -128,5 +128,6 @@ Here is a simple example of a GeoJSON format that can be used for filtering.
 ## Raw request
 #### POST
 ```bash
-curl https://api.valueguard.se/v1/sales/market-share?access_token={access_token}&rt90x_min={6586700}&rt90y_min={1367905}&rt90x_max={6596700}&rt90y_max={1377905}
+curl --location 'https://api.valueguard.se/v1/sales/market-share?access_token=<ACCESS_TOKEN>' \
+--data '{"rt90x_min":78,"rooms_reference":1,"rt90y_min":0}'
 ```
