@@ -93,6 +93,36 @@ print(vgClient.sales_market_share(search_criteria={
 | rt90y_min | Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007  | 1367905 |
 | rt90x_max | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6596700 |  
 | rt90y_max | Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007  | 1377905 |
+| rt90y_max | Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007  | 1377905 |
+| polygons | GeoJSON format for the search region  | [View Example](#GeoJson) |
+
+
+### GeoJson
+Here is a simple example of a GeoJSON format that can be used for filtering.
+#### Polygon
+```json
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [17.5288, 59.7500],
+            [17.8094, 59.7500],
+            [17.8094, 60.0000],
+            [17.5288, 60.0000],
+            [17.5288, 59.7500]
+          ]
+        ]
+      },
+      "properties": {}
+    }
+  ]
+}
+```
 
 ## Raw request
 #### Get
