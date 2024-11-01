@@ -95,7 +95,7 @@ print(vgClient.sales_market_share(search_criteria={
 | rt90y_max | Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007  | 1377905 |
 | rt90y_max | Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007  | 1377905 |
 | polygons | GeoJSON format for the search region  | [View Example](#GeoJson) |
-
+| area_ids | Area ID to the polygons in the Area endpoint |[540542,540543,540544] | 
 
 ### GeoJson
 Here is a simple example of a GeoJSON format that can be used for filtering.
