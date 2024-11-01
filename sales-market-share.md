@@ -74,7 +74,8 @@ print(vgClient.sales_market_share(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| home_type | Category of residence | apartment |
+| home_type | List of type of residence | [apartment, house, farm, plot, terraced_house, townhouse] |
+| ownership_type | List of type of ownership of residence | [co_operative_apartment, lease, property_rights, site_leasehold, unknown] |
 | rooms_min | Minimum number of rooms| 3 | 
 | rooms_max | Maximum number of rooms| 5 | 
 | living_area_min | Minimum area of residence in sqm | 117 | 
