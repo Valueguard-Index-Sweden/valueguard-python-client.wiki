@@ -35,8 +35,8 @@ print(vgClient.sales_reference(search_criteria={
 | plot_area | Area of the plot belonging to the residence in sqm | 896 | 
 | sold_price | Price the property was sold for | 1900000 | 
 | monthly_fee | Monthly fee | 3654 |
-| rt90x | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 | 
-| rt90y | Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 1367905 | 
+| rt90x | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700.0 | 
+| rt90y | Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 1367905.0 | 
 | wgs84lon | longitude from wgs84 | 17.651505 | 
 | wgs84lat | latitude from wgs84 | 59.868478 | 
 | recounted_price | Recounted price to current value | 2300000 | 
