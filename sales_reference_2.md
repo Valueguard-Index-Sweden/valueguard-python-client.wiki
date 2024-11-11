@@ -22,7 +22,7 @@ print(vgClient.sales_reference(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| **id** | sale id | 3242342342 | 
+| **id** | sale id | ef0d6559-0358-11ef-b390-0242ac110006 | 
 | **street** | Street name in address | 1:a villagatan | 
 | **number** | Street number in address | 1 | 
 | **letter** | Letter after street number in address, if any | A | 
@@ -31,14 +31,14 @@ print(vgClient.sales_reference(search_criteria={
 | **floor** | The floor of the residence | 2 | 
 | **floors** | The highest floor on the address | 2 |
 | **construction_year** | Year it was built | 1920 | 
-| **category** | apartment for apartments, house for detached houses, town houses etc.| apartment |
+| **home_type** | Type of residence: apartment, house, plot, terraced_house, townhouse| apartment |
 | **plot_area** | Area of the plot belonging to the residence in sqm | 896 | 
 | **sold_price** | Price the property was sold for | 1900000 | 
 | **monthly_fee** | Monthly fee | 3654 |
 | **rt90x** | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 | 
 | **rt90y** | Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 1367905 | 
 | **recounted_price** | Recounted price to current value | 2300000 | 
-| **contract_date** | The day the sales contract was signed for the | 2018-03-12 | 
+| **contract_date** | The day the sales contract was signed for the object | 2018-03-12 | 
 | **relevance** | relevance score on the sold residence, lower is better | 0.32 | 
 | **own_sale** | if the sale is from the same real estate agency as the logged-in user. <br>  <b>null</b> = No real estate agency set <br> <b>True</b> = From the same real estate agency <br> <b>False</b> = Not from the same real estate agency| True | 
 | **recounted_price_sqm**   | The recalculated price per square meter     | 45000            |
@@ -86,7 +86,7 @@ print(vgClient.sales_reference(search_criteria={
 | average_price | Average price for all objects | 2100000 |
 | average_price_today | Average price of all objects after indexation | 2200000 |
 | average_contract_date  | average time since the objects where sold | 3,4 years |
-| average_price_sqm  | Average price per square meter for all objects | 2100000 |
+| average_price_sqm  | Average price per square meter for all objects | 45 |
 | average_plot_area  | Average plot area for homes in m2, where applicable| 950 |
 | average_assessed_value  | Average taxation value of objects, set by the Swedish Tax Agency | 3500000|
 | average_assessment_year  | Average time since valuations | 1,2 years |
@@ -125,8 +125,8 @@ print(vgClient.sales_reference(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| category | List of categories of residence | [apartment, house] |
-| form_of_ownership | List of form of ownership of residence | [co_operative, ownership] |
+| home_type| List of form of ownership of residence | [apartment, house, farm, plot, terraced_house, townhouse] |
+| ownership_type | List of type of ownership of residence | [co_operative_apartment, lease, property_rights, site_leasehold, unknown] |
 | registered_date_min | Earliest date when the ad can be registered | 2022-03-23 |
 | registered_date_max | Latest date when the ad can be registered | 2023-03-23 |
 | price_min | Lowest allowed price on the ad  | 1900000 |
@@ -142,7 +142,7 @@ print(vgClient.sales_reference(search_criteria={
 | error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
 | is_close_to_population_centre | If the property needs to be in proximity to population centers. | 0 |
 | is_new_construction | Show obejcts that are likely new construction. | 0 |
-| excluded_ids | list of sales that have been filtered out | [324234, 325634, 244263] |
+| excluded_ids | list of sales that have been filtered out | ["f840b503-7b97-11ef-b390-0242ac110006", "f840d718-0075-11ed-80f2-0242ac110002", "f840ff7e-7b97-11ef-b390-0242ac110006"] |
 | limit | Maximum number of responses | 20 |
 | Polygons | GeoJSON format for the search region | [View Example](#GeoJson) |
 
