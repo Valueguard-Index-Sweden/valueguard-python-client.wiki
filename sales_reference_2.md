@@ -35,18 +35,18 @@ print(vgClient.sales_reference(search_criteria={
 | **plot_area** | Area of the plot belonging to the residence in sqm | 896 | 
 | **sold_price** | Price the property was sold for | 1900000 | 
 | **monthly_fee** | Monthly fee | 3654 |
-| **rt90x** | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 | 
-| **rt90y** | Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 1367905 | 
+| **rt90x** | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700.0 | 
+| **rt90y** | Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 1367905.0 | 
 | **recounted_price** | Recounted price to current value | 2300000 | 
 | **contract_date** | The day the sales contract was signed for the object | 2018-03-12 | 
 | **relevance** | relevance score on the sold residence, lower is better | 0.32 | 
 | **own_sale** | if the sale is from the same real estate agency as the logged-in user. <br>  <b>null</b> = No real estate agency set <br> <b>True</b> = From the same real estate agency <br> <b>False</b> = Not from the same real estate agency| True | 
 | **recounted_price_sqm**   | The recalculated price per square meter     | 45000            |
-| **assessed_value**        | The official property value assessed by the authorities, usually for tax purposes.                                                                                                                                                                      | 2,500,000           |
-| **assessment_year**       | The year when the property's tax assessment was last conducted.| 2023 |
+| **taxation_value**        | The official property value assessed by the authorities, usually for tax purposes.                                                                                                                                                                      | 2,500,000           |
+| **taxation_year**       | The year when the property's tax assessment was last conducted.| 2023 |
 | **valuation_year**        | The year the property's value was last assessed or appraised.                                                                                                                                                                                            | 2023      |
 | **property_unit_designation** | Old Land Registry designation for a piece of property                                                                                                                                            | Huddinge Lillsjön 4:19|
-| **ownership_type**        | The type of ownership for the property                                                                                                                                                                     | co_operative_apartment                         |
+| **ownership_type**        | The type of ownership for the property: co_operative_apartment, property_rights, site_leasehold, lease                                                                                                                                                                     | co_operative_apartment                         |
 | **owner_name**            | The name of the BRF of the property.                                                                                                                                                                                                           | "BRF Uppsala 2"                               |
 | **owner_id**              | The organisation number of the BRF | "717600-8143"       |
 | **allabrf_url**           | URL to the "AllaBrf" page, a Swedish website that provides detailed information about housing associations.                                                                                                                                              | "https://www.allabrf.se/association/123" |
@@ -59,15 +59,15 @@ print(vgClient.sales_reference(search_criteria={
 | **subdivision_type**      | FASTFOR in the Land Registry. Indicates whether the property can be split in two or otherwise subdivided.  | 02  |
 | **ad_registered_date**    | The date when the property advertisement was first registered or posted online. | "2024-07-01"|
 | **ad_delete_date**        | The date when the property advertisement was removed or taken down.  | "2024-08-01" |
-| **ad_days_on_market**     | The total number of days the property advertisement remained online or on the market.| 30  |
+| **ad_advertising_days**     | The total number of days the property advertisement remained online or on the market.| 30  |
 | **ad_price**              | The asking price listed in the property advertisement.   | 3,000,000     |
 | **ad_price_sqm**          | The asking price per square meter listed in the property advertisement. | 50000|
 | **prospect_url**          | URL to the property's prospect or detailed information PDF. | "https://api.valueguard.se/v0/ad/pdf/123"|
-| **sold_price_sqm**        | The final sale price per square meter of the property after the transaction is completed.| 48000 | 
+| **price_sqm**        | The final sale price per square meter of the property after the transaction is completed.| 48000 | 
 | **price_taxation_ratio**  | The ratio between the property's sale price and its assessed tax value.| 1.2 |
 | **monthly_fee_sqm**       | The monthly association fee per square meter for properties like condominiums or cooperatives. | 5000 |
 | **source**                | The origin or data source of the property information. M = Data from the real estate agency. L = Data from Lantmäteriet. ML = combination of data from the real estate agency and Lantmäteriet| M |
-| **ad_real_estate_agency** | The name of the real estate agency that listed the property advertisement. | "Real Estate Agency AB" |
+| **ad_firm** | The name of the real estate agency that listed the property advertisement. | "Real Estate Agency AB" |
 | **leasehold_period**      | The duration or term of the leasehold agreement, if applicable. | 10 |
 | **distance**              | The measured distance in meters from the property to a the reference object.| 500 |
 
