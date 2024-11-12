@@ -84,7 +84,7 @@ print(vgClient.sales_reference(search_criteria={
 | average_ancillary_area | Average ancillary area in sqm (not part of the primary building area) for all objects | 15 |
 | average_construction_year | Average construction year for all objects | 1985 |
 | average_price | Average price for all objects | 2100000 |
-| average_price_today | Average price of all objects after indexation | 2200000 |
+| average_price_today | Average price of all objects after indexation | 2600000 |
 | average_contract_date  | average time since the objects where sold | 3,4 years |
 | average_price_sqm  | Average price per square meter for all objects | 45 |
 | average_plot_area  | Average plot area for homes in m2, where applicable| 950 |
@@ -101,7 +101,7 @@ print(vgClient.sales_reference(search_criteria={
 | average_price_today| Average price today for all objects | 2300000 |
 | average_monthly_fee | Average monthly fee for all objects | 2300 |
 | average_ad_registered_date | Average registered date for all ads | "2024-02-02" |
-| average_monthly_fee_sqm | Average monthly fee per sqm for all objects | 305 |
+| average_monthly_fee_sqm | Average monthly fee per sqm for all objects | 45 |
 | average_price_sqm | Average price per square for all objects | 17000 |
 | average_distance | Average distance between all objects in meters | 28 |
 
@@ -127,8 +127,8 @@ print(vgClient.sales_reference(search_criteria={
 | ------------- | ------------- | ------------- | 
 | home_type| List of form of ownership of residence | [apartment, house, farm, plot, terraced_house, townhouse] |
 | ownership_type | List of type of ownership of residence | [co_operative_apartment, lease, property_rights, site_leasehold, unknown] |
-| registered_date_min | Earliest date when the ad can be registered | 2022-03-23 |
-| registered_date_max | Latest date when the ad can be registered | 2023-03-23 |
+| ad_registered_date_min | Earliest date when the ad can be registered | 2022-03-23 |
+| ad_registered_date_max | Latest date when the ad can be registered | 2023-03-23 |
 | price_min | Lowest allowed price on the ad  | 1900000 |
 | price_max | Highest allowed price on the ad  | 2900000 |
 | living_area_min | Lowest allowed area of residence in sqm  | 78 |
@@ -137,8 +137,8 @@ print(vgClient.sales_reference(search_criteria={
 | rooms_max | Highest allowed nubmer of rooms | 4 |
 | construction_year_min | Earliest allowed year when the building was built| 1956 |
 | construction_year_max | Latest allowed year when the building was built| 1986 |
-| advertising_days_min | Lowest amount of days the ad is allowed to have been active | 10 |
-| advertising_days_max | Highest amount of days the ad is allowed to have been active | 30 |
+| ad_advertising_days_min | Lowest amount of days the ad is allowed to have been active | 10 |
+| ad_advertising_days_max | Highest amount of days the ad is allowed to have been active | 30 |
 | error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
 | is_close_to_population_centre | If the property needs to be in proximity to population centers. | 0 |
 | is_new_construction | Show obejcts that are likely new construction. | 0 |
