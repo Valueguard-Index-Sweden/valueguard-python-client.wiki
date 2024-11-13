@@ -44,7 +44,6 @@ print(vgClient.sales_reference(search_criteria={
 | **recounted_price_sqm**   | The recalculated price per square meter     | 45000            |
 | **taxation_value**        | The official property value assessed by the authorities, usually for tax purposes.                                                                                                                                                                      | 2,500,000           |
 | **taxation_year**       | The year when the property's tax assessment was last conducted.| 2023 |
-| **valuation_year**        | The year the property's value was last assessed or appraised.                                                                                                                                                                                            | 2023      |
 | **property_unit_designation** | Old Land Registry designation for a piece of property                                                                                                                                            | Huddinge Lillsjön 4:19|
 | **ownership_type**        | The type of ownership for the property: co_operative_apartment, property_rights, site_leasehold, lease                                                                                                                                                                     | co_operative_apartment                         |
 | **owner_name**            | The name of the BRF of the property.                                                                                                                                                                                                           | "BRF Uppsala 2"                               |
@@ -88,11 +87,11 @@ print(vgClient.sales_reference(search_criteria={
 | average_contract_date  | average time since the objects where sold | 3,4 years |
 | average_price_sqm  | Average price per square meter for all objects | 45 |
 | average_plot_area  | Average plot area for homes in m2, where applicable| 950 |
-| average_assessed_value  | Average taxation value of objects, set by the Swedish Tax Agency | 3500000|
-| average_assessment_year  | Average time since valuations | 1,2 years |
+| average_taxation_value  | Average taxation value of objects, set by the Swedish Tax Agency | 3500000|
+| average_taxation_year  | Average time since tax assessment | 1,2 years |
 | average_price_taxation_ratio  | The average ratio between the sale price and assessed tax values for all objects.| 1.2 |
 | average_ad_delete_date  | Average time since shown ads where deleted | 2,6 years | 
-| average_ad_days_on_market  | Average time shown ads spent on market| 21 |
+| average_ad_advertising_days  | Average time shown ads spent on market| 21 |
 | average_ad_price  | Average ad price for all objects| 3500000 |
 | average_ad_price_sqm  | Average ad price per square meter for all objects| 49 000 |
 | average_leasehold_fee  | The average of annual fees for all objects paid by the property owner for leasehold land, if applicable. | 10000|
@@ -127,8 +126,8 @@ print(vgClient.sales_reference(search_criteria={
 | ------------- | ------------- | ------------- | 
 | home_type| List of form of ownership of residence | [apartment, house, farm, plot, terraced_house, townhouse] |
 | ownership_type | List of type of ownership of residence | [co_operative_apartment, lease, property_rights, site_leasehold, unknown] |
-| ad_registered_date_min | Earliest date when the ad can be registered | 2022-03-23 |
-| ad_registered_date_max | Latest date when the ad can be registered | 2023-03-23 |
+| registered_date_min | Earliest date when the ad can be registered | 2022-03-23 |
+| registered_date_max | Latest date when the ad can be registered | 2023-03-23 |
 | price_min | Lowest allowed price on the ad  | 1900000 |
 | price_max | Highest allowed price on the ad  | 2900000 |
 | living_area_min | Lowest allowed area of residence in sqm  | 78 |
@@ -137,8 +136,8 @@ print(vgClient.sales_reference(search_criteria={
 | rooms_max | Highest allowed nubmer of rooms | 4 |
 | construction_year_min | Earliest allowed year when the building was built| 1956 |
 | construction_year_max | Latest allowed year when the building was built| 1986 |
-| ad_advertising_days_min | Lowest amount of days the ad is allowed to have been active | 10 |
-| ad_advertising_days_max | Highest amount of days the ad is allowed to have been active | 30 |
+| advertising_days_min | Lowest amount of days the ad is allowed to have been active | 10 |
+| advertising_days_max | Highest amount of days the ad is allowed to have been active | 30 |
 | error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
 | is_close_to_population_centre | If the property needs to be in proximity to population centers. | 0 |
 | is_new_construction | Show obejcts that are likely new construction. | 0 |
