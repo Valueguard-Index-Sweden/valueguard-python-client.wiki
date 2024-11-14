@@ -125,12 +125,12 @@ print(vgClient.sales_reference(search_criteria={
 | ownership_type | List of type of ownership of residence | [co_operative_apartment, lease, property_rights, site_leasehold, unknown] |
 | registered_date_min | Earliest date when the ad can be registered | 2022-03-23 |
 | registered_date_max | Latest date when the ad can be registered | 2023-03-23 |
-| price_min | Lowest allowed price on the ad  | 1900000 |
-| price_max | Highest allowed price on the ad  | 2900000 |
+| price_min | Lowest allowed price | 1900000 |
+| price_max | Highest allowed price | 2900000 |
 | living_area_min | Lowest allowed area of residence in sqm  | 78 |
 | living_area_max | Highest allowed area of residence in sqm  | 88 |
-| rooms_min | Lowest allowed nubmer of rooms | 3 |
-| rooms_max | Highest allowed nubmer of rooms | 4 |
+| rooms_min | Lowest allowed number of rooms | 3 |
+| rooms_max | Highest allowed number of rooms | 4 |
 | construction_year_min | Earliest allowed year when the building was built| 1956 |
 | construction_year_max | Latest allowed year when the building was built| 1986 |
 | advertising_days_min | Lowest amount of days the ad is allowed to have been active | 10 |
