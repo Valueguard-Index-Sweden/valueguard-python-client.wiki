@@ -66,7 +66,7 @@ print(vgClient.sales_reference(search_criteria={
 | **price_taxation_ratio**  | The ratio between the property's sale price and its assessed tax value.| 1.2 |
 | **monthly_fee_sqm**       | The monthly association fee per square meter for properties like condominiums or cooperatives. | 5000 |
 | **source**                | The origin or data source of the property information. M = Data from the real estate agency. L = Data from Lantmäteriet. ML = combination of data from the real estate agency and Lantmäteriet| M |
-| **ad_firm** | The name of the real estate agency that listed the property advertisement. | "Real Estate Agency AB" |
+| **firm** | The name of the real estate agency that listed the property advertisement. | "Real Estate Agency AB" |
 | **leasehold_period**      | The duration or term of the leasehold agreement, if applicable. | 10 |
 | **distance**              | The measured distance in meters from the property to a the reference object.| 500 |
 
