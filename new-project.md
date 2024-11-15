@@ -72,7 +72,19 @@ print(vgClient.new_project())
             "rooms_weight": 0,
             "population_center_weight": 0,
             "distance_weight": 500,
-            "ancillary_area_weight": 0
+            "ancillary_area_weight": 0,
+            "price_min":null,
+            "price_max":null,
+            "living_area_min":null,
+            "living_area_max":null,
+            "rooms_min":null,
+            "rooms_max":null,
+            "construction_year_min":null,
+            "construction_year_max":null,
+            "advertising_days_min":null,
+            "advertising_days_max":null,
+            "error_code":null,
+            "is_new_construction":null
         },
         "sale_references_search_criteria": {
             "selected_ids": null,
@@ -107,6 +119,8 @@ print(vgClient.new_project())
             "construction_year_max": null,
             "advertising_days_min": null,
             "advertising_days_max": null,
+            "monthly_fee_min": null,
+            "monthly_fee_max": null, 
             "error_code": null,
             "is_close_to_population_centre": true,
             "is_new_construction": null,
@@ -122,7 +136,8 @@ print(vgClient.new_project())
             "distance_weight": 500
         },
         "ads_market_share_search_criteria": {
-            "category": null,
+            "home_type":[],
+            "ownership_type":[],
             "rooms_min": null,
             "rooms_max": null,
             "living_area_min": null,
