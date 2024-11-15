@@ -21,7 +21,8 @@ print(vgClient.project(search_criteria={
                 "created_at": "2023-01-23",
                 "updated_at": "2023-11-23",
                 "ad_references_search_criteria": {
-                    "category": null,
+                    "home_type":[],
+                    "ownership_type":[],
                     "wgs84lat": null,
                     "wgs84lon": null,
                     "price_reference": null,
@@ -50,10 +51,23 @@ print(vgClient.project(search_criteria={
                     "rooms_weight": 500,
                     "population_center_weight": 500,
                     "distance_weight": 500,
-                    "ancillary_area_weight": 500
+                    "ancillary_area_weight": 500,
+                    "price_min":null,
+                    "price_max":null,
+                    "living_area_min":null,
+                    "living_area_max":null,
+                    "rooms_min":null,
+                    "rooms_max":null,
+                    "construction_year_min":null,
+                    "construction_year_max":null,
+                    "advertising_days_min":null,
+                    "advertising_days_max":null,
+                    "error_code":null,
+                    "is_new_construction":null
                 },
                 "sale_references_search_criteria": {
-                    "category": null,
+                    "home_type":[],
+                    "ownership_type":[],
                     "living_area_reference": null,
                     "wgs84lat": null,
                     "wgs84lon": null,
@@ -70,6 +84,8 @@ print(vgClient.project(search_criteria={
                     "construction_year_weight": 500,
                     "monthly_fee_weight": 500,
                     "floor_weight": 500,
+                    "monthly_fee_min": null,
+                    "monthly_fee_max": null, 
                     "selected_ids": [
                       "2fa8cb84-671b-53df-9238-6423m385103u",
                       "3ec7da93-782c-64eg-0347-7534n496214v"
@@ -84,7 +100,8 @@ print(vgClient.project(search_criteria={
                     "distance_weight": 500
                 },
                 "ads_market_share_search_criteria": {
-                    "category": null,
+                    "home_type":[],
+                    "ownership_type":[],
                     "rooms_min": null,
                     "rooms_max": null,
                     "living_area_min": null,
