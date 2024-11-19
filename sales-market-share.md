@@ -134,5 +134,5 @@ Here is a simple example of a GeoJSON format that can be used for filtering.
 #### POST
 ```bash
 curl --location 'https://api.valueguard.se/v1/sales/market-share?access_token=<ACCESS_TOKEN>' \
---data '{"rt90x_min":78,"rooms_reference":1,"rt90y_min":0}'
+--data '{"rt90x_min":78,"home_type": [ "apartment"],  "ownership_type": [ "co_operative_apartment"], "rooms_reference":1,"rt90y_min":0}'
 ```
