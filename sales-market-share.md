@@ -5,6 +5,7 @@ The code below gives an example of how to use the client to get the market perce
 import valueguard
 
 vgClient = valueguard.Client()
+vgClient.server_url = "https://api-prod.valueguard.se"
 vgClient.authenticate("<username>", "<password>")
 
 print(vgClient.sales_market_share(search_criteria={
