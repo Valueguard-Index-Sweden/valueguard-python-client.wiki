@@ -105,6 +105,11 @@ print(vgClient.ads_reference(search_criteria={
 | selected_ids | List of ad UUIDs to include in the reply | ["550e8400-e29b-41d4-a716-446655440002", "550e8400-e29b-41d4-a716-446655440003"] |
 | limit | Maximum number of responses | 20 |
 | active | 1 = the ad should be currently active<br> 0 = the ad should be currently inactive | 1 |
+| rt90x_square_min | Minimum RT90 X-coordinate of the search square | 6580000 |
+| rt90x_square_max | Maximum RT90 X-coordinate of the search square | 6581000 | 
+| rt90y_square_min | Minimum RT90 Y-coordinate of the search square | 1620000 |
+| rt90y_square_max | Maximum RT90 Y-coordinate of the search square  | 1621000 |
+
 
 ### Weights 
 
