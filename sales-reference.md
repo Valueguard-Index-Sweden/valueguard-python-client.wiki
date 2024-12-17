@@ -165,6 +165,10 @@ Here is a simple example of a GeoJSON format that can be used for filtering.
 | is_new_construction | Show obejcts that are likely new construction. | 0 |
 | excluded_ids | list of sales that have been filtered out | ["f840b503-7b97-11ef-b390-0242ac110006", "f840d718-0075-11ed-80f2-0242ac110002", "f840ff7e-7b97-11ef-b390-0242ac110006"] |
 | limit | Maximum number of responses | 20 |
+| rt90x_square_min | Minimum RT90 X-coordinate of the search square | 6580000 |
+| rt90x_square_max | Maximum RT90 X-coordinate of the search square | 6581000 | 
+| rt90y_square_min | Minimum RT90 Y-coordinate of the search square | 1620000 |
+| rt90y_square_max | Maximum RT90 Y-coordinate of the search square  | 1621000 |
 
 ### Weights 
 
