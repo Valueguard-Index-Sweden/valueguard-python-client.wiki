@@ -1,6 +1,6 @@
-## Get index statistics public
+## Get index statistics
 
-The code below gives an example of how to use the client to get public index statistics.
+The code below gives an example of how to use the client to get index statistics.
 ```python3
 import valueguard
 
@@ -56,7 +56,7 @@ print(vgClient.index_statistics(search_criteria={
 | 701012007011044 | HOX Stockholm Villa |
 | 701019009000044 | HOX Sverige |
 
-## Raw public index request
+## Raw index statistics request
 #### Get
 ```bash
 curl https://api.valueguard.se/v1/index/statistics/public?id={id}
