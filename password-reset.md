@@ -1,6 +1,6 @@
 # password reset
 
-Reset users password
+Sends an e-mail with a link to change the users password
 
 ### Parameters
 
@@ -12,5 +12,5 @@ Reset users password
 ## Raw request
 #### Post
 ```bash
-curl https://api.valueguard.se/v0/users/password/reset?email={email}
+curl https://api-prod.valueguard.se/v0/users/password/reset?email={email}
 ```
