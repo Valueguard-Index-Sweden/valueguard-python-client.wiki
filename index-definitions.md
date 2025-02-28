@@ -7,7 +7,8 @@ vgClient.authenticate("<username>", "<password>")
 
 
 print(vgClient.index_definitions(search_criteria={
-    "name_like":"110001"
+    "name_like":"110001",
+    "limit":5
 }))
 
 print(vgClient.index_definitions(search_criteria={
@@ -44,11 +45,12 @@ print(vgClient.index_definitions(search_criteria={
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | name_like | Finds index definitions with (id, short_name, full_name) that is like "name_like" | uppsala |
+| limit | Maximum amount of results that gets returned (cant be higher than 10) | 5 |
 
 
 
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/index/definitions?access_token={access_token}&name_like={name_like}
+curl https://api.valueguard.se/v1/index/definitions?access_token={access_token}&name_like={name_like}&limit={limit}
 ```
