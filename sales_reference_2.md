@@ -133,8 +133,8 @@ print(vgClient.sales_reference(search_criteria={
 | rooms_max | Highest allowed number of rooms | 4 |
 | construction_year_min | Earliest allowed year when the building was built| 1956 |
 | construction_year_max | Latest allowed year when the building was built| 1986 |
-| advertising_days_min | Lowest amount of days the ad is allowed to have been active | 10 |
-| advertising_days_max | Highest amount of days the ad is allowed to have been active | 30 |
+| ad_advertising_days_min | Lowest amount of days the ad is allowed to have been active | 10 |
+| ad_advertising_days_max | Highest amount of days the ad is allowed to have been active | 30 |
 | error_code | 1 = suspected error in data <br> 0 = no suspected error in data | 0 |
 | is_close_to_population_centre | If the property needs to be in proximity to population centers. | 0 |
 | is_new_construction | Show obejcts that are likely new construction. | 0 |
