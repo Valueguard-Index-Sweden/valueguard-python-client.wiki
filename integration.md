@@ -13,7 +13,7 @@ Gives a url for redirecting purposes for integration
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| integration_type | Type of integration | ???? | 
+| integration_type | Type of integration | valueguard | 
 | intregration_id | ID of integration | 123Abc | 
 
 
