@@ -2,12 +2,13 @@
 
 Redirects for integration purposes
 
-## Search criteria fields
+## Input fields
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | integration_type | Type of integration | valueguard | 
 | intregration_id | ID of integration | 123Abc | 
+| customer_access_token | Access token for customer | 12hlamci25s | 
 
 
 ## Raw request
