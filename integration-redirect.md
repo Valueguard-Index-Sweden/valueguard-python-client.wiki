@@ -1,13 +1,6 @@
 ## Get integration redirect
 
-Gives a url for redirecting purposes for integration
-
-## Field list
-
-| Field name  | Description | Example |
-| ------------- | ------------- | ------------- | 
-| url | Redirect url | www.integration-valueguard-url-example.com | 
-
+Redirects for integration purposes
 
 ## Search criteria fields
 
@@ -20,5 +13,5 @@ Gives a url for redirecting purposes for integration
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/integration?integration_type={integration_type}&intregration_id={intregration_id}
+curl https://api.valueguard.se/v1/integration/redirect?integration_type={integration_type}&intregration_id={intregration_id}
 ```
