@@ -1,5 +1,7 @@
 ## Get integration
 
+Gives a url for redirecting purposes for integration
+
 ## Field list
 
 | Field name  | Description | Example |
