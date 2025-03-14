@@ -9,12 +9,15 @@ Gives a url for redirecting purposes for integration
 | url | Redirect url | www.integration-valueguard-url-example.com | 
 
 
-## Search criteria fields
+## Input fields
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | integration_type | Type of integration | valueguard | 
 | intregration_id | ID of integration | 123Abc | 
+| access_token | Access token at Valueguard | ey1235asdga2341da....1sha2asd | 
+| customer_access_token | Access token for customer | 12hlamci25s | 
+| customer_refresh_token | Refresh token for customer | 4anb82md200dl | 
 
 
 ## Raw request
