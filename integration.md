@@ -3,6 +3,7 @@
 ## Field list
 
 | Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
 | url | Redirect url | www.integration-valueguard-url-example.com | 
 
 
