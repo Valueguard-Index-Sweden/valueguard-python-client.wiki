@@ -9,11 +9,11 @@ Post for upload of integration report
 | status | Information if the post request was successful | {status:ok} | 
 
 
-## Search criteria fields
+## Input fields
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| access_token | Access token at Valueguard | ey1235asdga2341da....1sha2asd | 
+| customer_access_token | Access token for customer | 12hlamci25s | 
 | project_id | ID of the project at Valueguard | 112s924a-asda-24as-22fa-hhasad1234a | 
 
 
