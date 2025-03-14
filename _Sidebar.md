@@ -78,6 +78,10 @@
 * [Delete Project*](delete-project)
 * [Change Project name](change-project-name)
 
+## Integration
+* [Integration](integration)
+* [Integration Redirect](integration-redirect)
+* [Integration Report Upload](integration-report-upload)
 
 ---
 *= **only for internal use**
