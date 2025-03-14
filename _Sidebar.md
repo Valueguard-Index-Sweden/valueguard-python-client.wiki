@@ -38,9 +38,8 @@
 
 ## Ads
 * [General description*](ads-general-description)
-* [Ads*](ads)
 * [Ads pdf](ads-pdf)
-* [Ads reference*](ads-reference)
+* [Ads reference](ads-reference)
 * [Ads market share*](ads-market-share)
 
 
