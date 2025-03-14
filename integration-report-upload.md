@@ -13,7 +13,7 @@ Post for upload of integration report
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| customer_access_token | Access token for customer | 12hlamci25s | 
+| access_token | Access token at Valueguard | ey1235asdga2341da....1sha2asd | 
 | project_id | ID of the project at Valueguard | 112s924a-asda-24as-22fa-hhasad1234a | 
 
 
