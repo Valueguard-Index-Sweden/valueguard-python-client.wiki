@@ -9,8 +9,12 @@ print(vgClient.area_polygon(search_criteria={
 "area_ids":'1,2,3'
 }))
 
-
 ```
+
+## Area polygons
+
+Returns a polygon, area id and area name in a GeoJson format
+
 ## Polygon
 ```json
 {
