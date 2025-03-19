@@ -148,6 +148,7 @@ Here is a simple example of a GeoJSON format that can be used for filtering.
 | ------------- | ------------- | ------------- | 
 | category| List of category of residence | [apartment, house, farm, plot, terraced_house, townhouse] |
 | form_of_ownership | List of form of ownership of residence | [co_operative_apartment, lease, property_rights, site_leasehold, unknown] |
+| estate_agencies | List of estate agencies | [mäklarbyrån, bästa mäklare ab] |
 | registered_date_min | Earliest date when the ad can be registered | 2022-03-23 |
 | registered_date_max | Latest date when the ad can be registered | 2023-03-23 |
 | price_min | Lowest allowed price on the ad  | 1900000 |
@@ -156,6 +157,8 @@ Here is a simple example of a GeoJSON format that can be used for filtering.
 | living_area_max | Highest allowed area of residence in sqm  | 88 |
 | rooms_min | Lowest allowed nubmer of rooms | 3 |
 | rooms_max | Highest allowed nubmer of rooms | 4 |
+| floor_min | Lowest allowed floor the apartment can be located on | 2 |
+| floor_max | Highest allowed floor the apartment can be located on | 3 |
 | construction_year_min | Earliest allowed year when the building was built| 1956 |
 | construction_year_max | Latest allowed year when the building was built| 1986 |
 | advertising_days_min | Lowest amount of days the ad is allowed to have been active | 10 |
