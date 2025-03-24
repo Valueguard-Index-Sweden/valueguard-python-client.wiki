@@ -2,15 +2,6 @@
 
 The code retrieves a list of results for the query
 
-```python3
-import valueguard
-
-vgClient = valueguard.Client()
-vgClient.authenticate("<username>", "<password>")
-
-
-print(vgClient.geocode(search_criteria={"query":"Uppsala"}))
-```
 
 ## Field list
 
