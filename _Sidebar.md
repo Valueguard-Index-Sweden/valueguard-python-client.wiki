@@ -68,6 +68,9 @@
 ## Housing association
 * [Housing association](housing-association)
 
+## Geocode
+* [Geocode](geocode)
+
 ## Project
 * [Get new projects](new-project)
 * [Projects*](projects)
