@@ -1,7 +1,6 @@
 ## Geocode search for coordinates
 
-The code retrieves a list of results for the query
-
+Converts the search query to coordinates
 
 ## Field list
 
