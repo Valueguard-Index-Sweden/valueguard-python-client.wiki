@@ -27,9 +27,9 @@ The structure of a project can be found in the documentation.
 The URL to use here is:  
 `https://analytics-prod.valueguard.se/auto-login?access_token={access_token}&project_id={project_id}`
 
-### 2.b The Project is Created by Valueguard
+### 2.b The Project is Created by Valueguard (Integration-Specific Solution)
 
-If project creation should be handled by Valueguard (an integration-specific solution),  
+If project creation should be handled by Valueguard,  
 only the `integration_type` and `integration_id` need to be provided to get the project_id.
 
 ## 3 (Optional) Uploading the PDF to Your System
