@@ -39,6 +39,6 @@ only the `integration_type` and `integration_id` need to be provided to get the 
 With the `access_token` and `project_id`, the PDF can be downloaded via:  
 `https://analytics-prod.valueguard.se/pdf?uuid=<UUID>&access_token=<ACCESS_TOKEN>`
 
-### 3.b Use the Upload Button in the Service (Integration-Specific Solution)
+### 3.b Use the Upload Button in the App (Integration-Specific Solution)
 
 An upload button can be embedded within the service to allow clients to upload the finished report directly, although it will require a company-specific solution.
