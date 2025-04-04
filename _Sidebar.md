@@ -82,8 +82,6 @@
 
 ## Integration
 * [Integration](integration)
-* [Integration Redirect](integration-redirect)
-* [Integration Report Upload](integration-report-upload)
 
 ---
 *= **only for internal use**
