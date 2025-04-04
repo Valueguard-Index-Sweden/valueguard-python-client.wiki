@@ -3,6 +3,7 @@
 ### Authenticate
 * [Access token](access_token)
 * [Refresh token](refresh_token)
+* [Code](authenticate_code)
 
 # Functions
 ## Household
