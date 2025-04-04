@@ -1,27 +1,44 @@
-## Get integration
 
-Gives a url for redirecting purposes for integration
+## Integration
 
-## Field list
+Integration is an easy way to connect an external party to the Valuation service at Valueguard.
 
-| Field name  | Description | Example |
-| ------------- | ------------- | ------------- | 
-| url | Redirect url | www.integration-valueguard-url-example.com | 
+## Steps to Build and Use the Integration
 
+The services currently work with OAuth authentication and a so-called “project,” which is the core component of the service. Company X needs to store the credentials for Valueguard and map its internal user parameters to our project structure. The client can then be forwarded to the Valuation service and work within the project.
 
-## Input fields
+We also support the option to retrieve the finished report, either by the company on their side or via a company-specific solution with an in-application upload button.
 
-| Field name  | Description | Example |
-| ------------- | ------------- | ------------- | 
-| access_token | Access token at Valueguard | ey1235asdga2341da....1sha2asd | 
-| customer_access_token | Access token for customer | 12hlamci25s | 
-| customer_refresh_token | Refresh token for customer | 4anb82md200dl | 
-| integration_type | Type of integration | valueguard | 
-| intregration_id | ID of integration | 123Abc | 
+### 1. Store the Customer’s Credentials
 
+You'll need the user's credentials. These can be stored as a `refresh_token` or simply as a username/password in the client’s settings.
 
-## Raw request
-#### Get
-```bash
-curl https://api.valueguard.se/v1/integration?access_token={access_token}&customer_access_token={customer_access_token}&customer_refresh_token={customer_refresh_token}&integration_type={integration_type}&intregration_id={intregration_id}
-```
+To obtain the initial `refresh_token`, a callback solution can be used where the redirect URL is specified in the callback parameters, prompting the client to log in for the first time.
+
+## 2 Project
+
+### 2.a Creating the Project on Your Side
+
+Each project, which serves as the foundation of the valuation experience, can be filled in and sent as a parameter with the project.  
+The structure of a project can be found in the documentation.
+
+> Note: If an empty project is submitted, the user will start fresh.
+
+The URL to use here is:  
+`https://analytics-prod.valueguard.se/auto-login?access_token={access_token}&project_id={project_id}`
+
+### 2.b The Project is Created by Valueguard
+
+If project creation should be handled by Valueguard (an integration-specific solution),  
+only the `integration_type` and `integration_id` need to be provided to get the project_id.
+
+## 3 (Optional) Uploading the PDF to Your System
+
+### 3.a Download from Your Side
+
+With the `access_token` and `project_id`, the PDF can be downloaded via:  
+`https://analytics-prod.valueguard.se/pdf?uuid=<UUID>&access_token=<ACCESS_TOKEN>`
+
+### 3.b Use the Upload Button in the Service (Integration-Specific Solution)
+
+An upload button can be embedded within the service to allow clients to upload the finished report directly, although it will require a company-specific solution.
