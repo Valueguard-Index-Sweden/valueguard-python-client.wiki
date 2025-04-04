@@ -9,7 +9,7 @@ The services currently work with OAuth authentication and a so-called “project
 
 We also support the option to retrieve the finished report, either by the company on their side or via a company-specific solution with an in-application upload button.
 
-### 1. Store the Customer’s Credentials
+## 1. Store the Customer’s Credentials
 
 You'll need the user's credentials. These can be stored as a `refresh_token` or simply as a username/password in the client’s settings.
 
