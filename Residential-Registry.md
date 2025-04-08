@@ -127,6 +127,8 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | person_registered | tinyint(1)  | 0 |  1 = Someone is registered at the address <br> 0 = No one is registered at the address, or we have not been able to match the address.
 | person_registered_date |  varchar(10) | 2016-06-19 | Update date for person_registered. Objects that never have had someone registered will have the date of our first information of person_registerd(2020-11-16)
 | first_person_registered_date | varchar(10) | 2019-03-12 | The date when the first person currently living there was registered
+| property_uuid | varchar(50) | 909aas24-01f4-21ec-e040-edfaasfassd2c3f | The id of the property (UUID type)
+| property_unit_designation | varchar(10+) | TEST TESTSKOG 1:12 | The property unit
 
 
 ## Search Criteria fields
@@ -171,6 +173,8 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | residence_per_building | How many residences in the building | 1 |
 | residence_per_building_min | Minimum amount of residences in the building | 1 |
 | residence_per_building_max | Maximum amount of residences in the building | 10 |
+| property_uuid | The id of the property (UUID type) | 909aas24-01f4-21ec-e040-edfaasfassd2c3f | 
+| property_unit_designation | The property unit | TEST TESTSKOG 1:12 | 
 
 
 ## Special search criteria fields
