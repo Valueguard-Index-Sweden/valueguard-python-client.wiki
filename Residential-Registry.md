@@ -128,7 +128,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 | person_registered_date |  varchar(10) | 2016-06-19 | Update date for person_registered. Objects that never have had someone registered will have the date of our first information of person_registerd(2020-11-16)
 | first_person_registered_date | varchar(10) | 2019-03-12 | The date when the first person currently living there was registered
 | property_uuid | varchar(50) | 909aas24-01f4-21ec-e040-edfaasfassd2c3f | The id of the property (UUID type)
-| property_unit_designation | varchar(10+) | TEST TESTSKOG 1:12 | The property unit
+| property_unit_designation | varchar(100) | TEST TESTSKOG 1:12 | The property unit
 
 
 ## Search Criteria fields
