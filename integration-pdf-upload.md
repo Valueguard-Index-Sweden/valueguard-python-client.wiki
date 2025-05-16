@@ -1,10 +1,26 @@
 # Uploading the PDF to Your System
 
-### 1.a Download from Your Side
+### Download from Your Side
 
-With the `access_token` and `project_id`, the PDF can be downloaded via:  
-`https://api-dev.valueguard.se/v1/integration/pdf?&access_token=<ACCESS_TOKEN>&project_id=<PROJECT_ID>&file_name=<STRING>&ads=<BOOLEAN>&sold=<BOOLEAN>&market=<BOOLEAN>&price_development=<BOOLEAN>&comment=<STRING>`
+The pdf can be downloaded with the use of the fields below.
 
-### 1.b Use the Upload Button in the App (Integration-Specific Solution)
+## Required search criteria fields
 
-An upload button can be embedded within the service to allow clients to upload the finished report directly, although it will require a company-specific solution.
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| access_token | access token | eyJhbGciOiskizI1NiIsoPSqcCI6IkFOSIsIm |
+| project_id | id of the project | 086f8sc2-as69-4f02-abl2-7h889p22b026 |
+| file_name | name of the file | test.pdf |
+| ads | if ads page should be in the pdf | true |
+| sold | if ads page should be in the pdf | false |
+| ads | if ads page should be in the pdf | true |
+| market | if market page should be in the pdf | true |
+| price_development | if price development should be in the pdf | true |
+| comment | comment under the comments section of the pdf | Monthly+Report |
+
+
+## Raw request
+#### Get
+```bash
+curl https://api-dev.valueguard.se/v1/integration/pdf?&access_token={access_token}&project_id={project_id}&file_name={file_name}&ads={ads}&sold={sold}&market={market}&price_development={price_development}&comment={comment}
+```
