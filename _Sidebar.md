@@ -82,7 +82,7 @@
 
 ## Integration
 * [Integration](integration)
-* [Integration PDF Upload](integration-pdf)
+* [Integration PDF](integration-pdf)
 
 ---
 *= **only for internal use**
