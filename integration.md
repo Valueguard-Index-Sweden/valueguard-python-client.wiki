@@ -16,7 +16,7 @@ You'll need the user's credentials. These can be stored as a `refresh_token` or 
 To obtain the initial `refresh_token`, a callback solution can be used where the redirect URL is specified in the callback parameters, prompting the client to log in for the first time.
 
 1. Update the redirect URL to point to your server. (Note: This must be approved by us beforehand.) 
-> https://valueguard.eu.auth0.com/authorize?response_type=code&client_id=GQAvJLv0BLhSuH86RqOItCDr9IDzPcyp&redirect_uri=https://valueguard.se/callback&scope=openid%20profile%20email
+> https://auth.valueguard.se/authorize?response_type=code&client_id=GQAvJLv0BLhSuH86RqOItCDr9IDzPcyp&redirect_uri=https://valueguard.se/callback&scope=openid%20profile%20email
 2. A callback will be triggered with a code, which can then be exchanged for an `access_token` and `refresh_token`.
 > Read more under Authentication/Code in the wiki.
 
