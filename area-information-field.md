@@ -30,4 +30,6 @@ curl https://api.valueguard.se/v1/area/information/field?access_token={access_to
 ```
 
 ## Curl
-```curl --location --request GET 'https://api.valueguard.se/v1/area/information/field?access_token={TOKEN}&area_ids={ID}'```
+```
+curl --location --request GET 'https://api.valueguard.se/v1/area/information/field?access_token={TOKEN}&area_ids={ID}'
+```
