@@ -22,4 +22,4 @@ print(vgClient.refresh_token)
 
 
 ### Curl:
-> curl --location --request POST 'https://api.valueguard.se/oauth/token?client_id=api&grant_type=password&username={USERNAME}&password={PASSWORD}'
+```curl --location --request POST 'https://api.valueguard.se/oauth/token?client_id=api&grant_type=password&username={USERNAME}&password={PASSWORD}'```
