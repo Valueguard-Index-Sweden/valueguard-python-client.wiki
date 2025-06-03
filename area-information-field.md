@@ -28,3 +28,6 @@ print(vgClient.area_information_field(search_criteria={
 ```bash
 curl https://api.valueguard.se/v1/area/information/field?access_token={access_token}&area_ids={id}
 ```
+
+## Curl
+```curl --location --request GET 'https://api.valueguard.se/v1/area/information/field?access_token={TOKEN}&area_ids={ID}'```
