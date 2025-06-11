@@ -11,7 +11,7 @@ vgClient.authenticate("<username>", "<password>")
 print(vgClient.index_recount(search_criteria={
     "wgs84lat": 59.864908174031974,
     "wgs84lon": 17.648463519218435,
-    "category": "apartment",
+    "homeType": "apartment",
     "reference_date": "2017-12-24",
     "reference_value": 1500000
 }))
@@ -38,5 +38,5 @@ print(vgClient.index_recount(search_criteria={
 ## Raw request
 #### Get
 ```bash
-curl https://api-prod.valueguard.se/v1/index/recount?access_token={access_token}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}&homeType={category}&reference_date={reference_date}&reference_value={reference_value}
+curl https://api-prod.valueguard.se/v1/index/recount?access_token={access_token}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}&homeType={homeType}&reference_date={reference_date}&reference_value={reference_value}
 ```
