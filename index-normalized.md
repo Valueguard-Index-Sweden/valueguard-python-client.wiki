@@ -31,6 +31,6 @@ print(vgClient.index_normalized(search_criteria={
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/index/normalized?access_token={access_token}&id={id}
+curl https://api-prod.valueguard.se/v1/index/normalized?access_token={access_token}&id={id}
 ```
 
