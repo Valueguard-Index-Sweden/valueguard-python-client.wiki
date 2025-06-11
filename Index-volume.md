@@ -39,5 +39,5 @@ print(vgClient.index_volume(search_criteria={
 ## Raw public index request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/index/volume?access_token={access_token}&id={id}
+curl https://api-prod.valueguard.se/v1/index/volume?access_token={access_token}&id={id}
 ```
