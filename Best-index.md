@@ -11,7 +11,7 @@ vgClient.authenticate("<username>", "<password>")
 print(vgClient.index_best(search_criteria={
     "wgs84lat": 59.864908174031974,
     "wgs84lon": 17.648463519218435,
-    "category": "apartment"
+    "home_type": "apartment"
 }))
 ```
 
