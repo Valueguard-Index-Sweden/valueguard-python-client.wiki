@@ -31,12 +31,12 @@ print(vgClient.index_recount(search_criteria={
 | ------------- | ------------- | ------------- | 
 | wgs84lat | Y-coordinate (latitude) from WGS84. <br> a global positioning system | 59.864908174031974 |
 | wgs84lon | X-coordinate (longitude) from WGS84. <br> a global positioning system | 17.648463519218435 |
-| category | Category of residence | apartment or house |
+| homeType | Category of residence | apartment or house |
 | reference_date | Reference date | 2017-12-24 | 
 | reference_value | Reference value | 1500000 | 
 
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/index/recount?access_token={access_token}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}&category={category}&reference_date={reference_date}&reference_value={reference_value}
+curl https://api-prod.valueguard.se/v1/index/recount?access_token={access_token}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}&homeType={category}&reference_date={reference_date}&reference_value={reference_value}
 ```
