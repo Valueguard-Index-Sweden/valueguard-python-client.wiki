@@ -32,5 +32,5 @@ print(vgClient.index_best(search_criteria={
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/index/best?access_token={access_token}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}&category={category}
+curl https://api-prod.valueguard.se/v1/index/best?access_token={access_token}&wgs84lat={wgs84lat}&wgs84lon={wgs84lon}&category={category}
 ```
