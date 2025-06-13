@@ -249,7 +249,7 @@ print(vgClient.project_update(search_criteria={
 ## Raw request
 #### Post (Create/Update)
 ```bash
-curl https://api.valueguard.se/v1/projects/{id}?access_token={access_token}
+curl https://api-prod.valueguard.se/v1/projects/{id}?access_token={access_token}
 body: json body
 ```
 
