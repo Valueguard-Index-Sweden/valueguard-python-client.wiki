@@ -223,7 +223,7 @@ Reflecting importance in the reference sales search, between 0 to 1000
 ## Raw request
 #### POST
 ```bash
-curl --location 'https://api.valueguard.se/v1/sales/reference?access_token=<ACCESS_TOKEN>' \
+curl --location 'https://api-prod.valueguard.se/v1/sales/reference?access_token=<ACCESS_TOKEN>' \
 -site' \
 --header 'TE: trailers' \
 --data '{"living_area_reference":81,"rooms_reference":2,"advertising_days_min":0,"advertising_days_max":500,"home_type":["apartment","house"],"construction_year_min":1850,"construction_year_max":2024,"contract_date_start":"1850-01-01","contract_date_end":"2024-08-05","error_code":0,"limit":15,"living_area_min":0,"living_area_max":500,"monthly_fee_min":0,"monthly_fee_max":12000,"new_constructions_conversions":false,price_min":0,"price_max":12000000,"rooms_min":0,"rooms_max":10,"registered_date_start":"1850-01-01","registered_date_end":"2024-08-05","selected_ids":null,"excluded_ids":null,"wgs84lat":"59.85856380000001","wgs84lon":"17.6389267"}'
