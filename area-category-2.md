@@ -14,6 +14,13 @@ print(vgClient.area_category(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
+| ids | IDs of category | 2 | 
+| name | Name of category | delomraden_sverige |
+
+## Search criteria
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
 | ids | IDs of category | {1, 2} | 
 | name | Name of category | delomraden_sverige |
 
