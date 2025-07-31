@@ -20,15 +20,15 @@ print(vgClient.area_information(search_criteria={
 | ------------- | ------------- | ------------- | 
 | id | ID of area information entity | 1 | 
 | area_id | ID of area | 5 | 
-| field | field information | {'id': 1, 'name': 'Befolkningsmängd'} | 
-| value | Value of the chosen field | 1407 | 
-| unit | Unit of the chosen field | Antal människor | 
+| field_id | ID of field | 13 | 
+| field_name | Name of field | avg_recounted_psqm_n_best_total | 
+| value | Value of the chosen field | 123456 | 
+| unit | Unit of the chosen field | SEK | 
 | created_at | Creation datetime | 2022-06-07T22:00:00.000+0000 | 
 | updated_at | Update datetime | 2022-06-07T22:00:00.000+0000 | 
 | valid_from | Valid from datetime | 2022-06-07T22:00:00.000+0000 | 
 | valid_to | Valid to datetime | 2022-06-07T22:00:00.000+0000 | 
-| information_source | Information about the information source | {'id': 1, 'name': 'Communal Ovevrlords'} | 
-| tags | Information about the area information tag | [{'id': 2, 'name': 'Befolkningsstatistik' ]} | 
+| source_id | Id of the information source | 1 | 
 
 ## Search criteria fields
 
@@ -45,9 +45,4 @@ print(vgClient.area_information(search_criteria={
 #### Get
 ```bash
 curl https://api.valueguard.se/v1/area/information?access_token={access_token}&area_ids={area_id}
-```
-
-## Curl
-```
-curl --location --request GET 'https://api.valueguard.se/v1/area/information?access_token={TOKEN}&valid_at={YYYY-MM-DD}'
 ```
