@@ -44,10 +44,10 @@ print(vgClient.area_information(search_criteria={
 ## Raw request
 #### Get
 ```bash
-curl https://api-dev.valueguard.se/v1/area/information?access_token={access_token}&area_ids={area_ids}&category_ids={category_ids}&valid_at={YYYY-MM-DD}&field_ids={field_ids}
+curl https://api-prod.valueguard.se/v1/area/information?access_token={access_token}&area_ids={area_ids}&category_ids={category_ids}&valid_at={YYYY-MM-DD}&field_ids={field_ids}
 ```
 
 ## Curl
 ```
-curl --location --request GET 'https://api-dev.valueguard.se/v1/area/information?access_token={access_token}&area_ids={area_ids}&category_ids={category_ids}&valid_at={YYYY-MM-DD}&field_ids={field_ids}'
+curl --location --request GET 'https://api-prod.valueguard.se/v1/area/information?access_token={access_token}&area_ids={area_ids}&category_ids={category_ids}&valid_at={YYYY-MM-DD}&field_ids={field_ids}'
 ```
