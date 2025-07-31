@@ -22,10 +22,10 @@ print(vgClient.area_information_tag(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| area_ids | ID of areas | {1, 2, 3} | 
+| ids | IDs of areas | {1, 2, 3} | 
 
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/area/information/tag?access_token={access_token}&area_ids={id}
+curl https://api.valueguard.se/v1/area/information/tag?access_token={access_token}&ids={id}
 ```
