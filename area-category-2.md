@@ -26,5 +26,5 @@ print(vgClient.area_category(search_criteria={
 ## Raw request
 #### Get
 ```bash
-curl https://api-prod.valueguard.se/v1/area/category?access_token={access_token}&ids=1,2&name=delomraden_sverige
+curl https://api-prod.valueguard.se/v1/area/category?access_token={access_token}&ids=1,2
 ```
