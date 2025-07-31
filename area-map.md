@@ -56,7 +56,7 @@ Returns an area map, polygon and selected information in GeoJson format
 | ------------- | ------------- | ------------- | 
 | information_field_id | ID of information field | 13 | 
 | category_ids | ID of category | 2 |
-| area_ids | ID of areas | 2 |
+| area_ids | ID of areas | {1, 2} |
 | min_wgs84lat | Min lat of area | 58.2131 |
 | max_wgs84lat | Max lat of area | 60.1451 |
 | min_wgs84lon | Min long of area | 15.2301 |
