@@ -5,18 +5,26 @@ import valueguard
 vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
-print(vgClient.area_category())
+print(vgClient.area_category(search_criteria={
+"area_ids":2
+}))
 ```
 
 ## Field list
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| id | ID of category | 1 | 
-| name | Name of category | municipality |
+| ids | IDs of category | 2 | 
+| name | Name of category | delomraden_sverige |
+
+## Search criteria
+
+| Field name  | Description | Example |
+| ------------- | ------------- | ------------- | 
+| ids | IDs of category | {1, 2} | 
 
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/area/category?access_token={access_token}
+curl https://api.valueguard.se/v1/area/category?access_token={access_token}&ids=1,2
 ```
