@@ -51,8 +51,8 @@ print(vgClient.sales_reference(search_criteria={
 | **allabrf_url**           | URL to the "AllaBrf" page, a Swedish website that provides detailed information about housing associations.                                                                                                                                              | "https://www.allabrf.se/association/123" |
 | **allabolag_url**         | URL to the "AllaBolag" page, a Swedish website that provides business information about companies, including housing associations.                                                                                                                         | "https://www.allabolag.se/bolag/123"     |
 | **shore_distance_type**   | The classification of the property's distance to the shore or waterfront.                                                                                                                                | 4 |
-| shore_distance_min |  | 
-| shore_distance_max |  | 
+| **shore_distance_min** |  |  |
+| **shore_distance_max** |  |  |
 | **water_sewerage_type**   | The type of water and sewerage system available for the property                                                                                                                                              | 11 |
 | **alteration_year**       | The year when significant alterations or renovations were made to the property.                                                      | 2018                                     |
 | **standard_points**       | A scoring system indicating the standard or quality level of the property, usually based on factors like condition, age, and amenities.  | 75                                       |
