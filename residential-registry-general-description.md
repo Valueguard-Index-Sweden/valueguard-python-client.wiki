@@ -12,7 +12,7 @@ You can use this either to update the Residential Registry without downloading t
 ## Markups Logic
 The main residential registry table contains a snapshot of what homes exist in Sweden today, and what they are like. This snapshot is updated quarterly. All changes to this table are recorded in the Markups table. This means that you can use it to track changes over time and go back and look at what the Swedish housing market looked like X years ago. The Markups table also contains extra information from other sources, such as ads. For example, the build year of a house might be wrong or missing in the Land Registry database but we have recorded an ad saying it is X. We then add that in the Markups table, but not in the main residential registry table since that one contains only public information. Build year is a good example since it is often missing or faulty in the public records, especially for homes built before 1929 or for newly built homes.
 
-## Change rate
+## Change Rate
 The registry is updated quarterly. The number of unique records in the registry grows with an average of circa 0.3 percent each quarter while less than 0.03 percent of he records are deleted. The quarterly net growth rate of the registry is thus around 0.25 percent. About 0.2 percent of the records are updated each quarter. This figure includes records with some change in at least one field and does not include new or deleted records. See the table below.
 
 | | New | Updated | Deleted 
