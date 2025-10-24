@@ -17,8 +17,8 @@ Converts the search query to coordinates
 
 Field Name | Description | Example
 -- | -- | --
-match_type | Specifies the type of data used for matching. | address |
-exact_match | Indicates whether an exact (full) match is required. | true |
+match_type | Specifies the type of data used for matching | address |
+exact_match | Indicates whether an exact (full) match is required | true |
 | query | The search string to retrieve coordinates |  Uppsala |
 | limit | The maximum number of search results to return |  10 |
 
