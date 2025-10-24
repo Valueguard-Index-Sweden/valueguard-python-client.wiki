@@ -25,5 +25,5 @@ exact_match | Indicates whether an exact (full) match is required | true |
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/geocode?access_token={access_token}&match_type=address&query={query}
+curl https://api-prod.valueguard.se/v1/geocode?access_token={access_token}&match_type=address&query={query}
 ```
