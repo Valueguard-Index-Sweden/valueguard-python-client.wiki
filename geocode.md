@@ -7,20 +7,23 @@ Converts the search query to coordinates
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
 | name | The complete name of the search result  | UPPSALA KÅGARBOL 1:3 |
-| wgs84_lat | Latitude coordinate in the WGS84 format | 59.82456923826135 |
-| wgs84_lon | Longitude coordinate in the WGS84 format | 	18.0641791324908 |
+| wgs84lat | Latitude coordinate in the WGS84 format | 59.82456923826135 |
+| wgs84lon | Longitude coordinate in the WGS84 format | 	18.0641791324908 |
 
 
 
 ## Search criteria fields
 
-| Field name  | Description | Example |
-| ------------- | ------------- | ------------- |
+
+Field Name | Description | Example
+-- | -- | --
+match_type | Specifies the type of data used for matching. | address |
+exact_match | Indicates whether an exact (full) match is required. | true |
 | query | The search string to retrieve coordinates |  Uppsala |
 | limit | The maximum number of search results to return |  10 |
 
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/geocode?access_token={access_token}&query={query}
+curl https://api.valueguard.se/v1/geocode?access_token={access_token}&match_type=address&query={query}
 ```
