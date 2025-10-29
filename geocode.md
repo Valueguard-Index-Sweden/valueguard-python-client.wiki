@@ -22,7 +22,7 @@ exact_match | Indicates whether an exact (full) match is required | true |
 | query | The search string to retrieve coordinates |  Uppsala |
 | limit | The maximum number of search results to return |  10 |
 
-### Query Example Format
+### Query example format
 
 You can enter addresses in any of the following formats:
 
