@@ -22,6 +22,17 @@ exact_match | Indicates whether an exact (full) match is required | true |
 | query | The search string to retrieve coordinates |  Uppsala |
 | limit | The maximum number of search results to return |  10 |
 
+### Query Example Format
+
+You can enter addresses in any of the following formats:
+
+- `Myrgången 198`
+- `Myrgången 198, Trollhättan`
+- `Myrgången 198, 461 62 Trollhättan`
+- `Myrgången 198, 46162 Trollhättan`
+
+
+
 ## Raw request
 #### Get
 ```bash
