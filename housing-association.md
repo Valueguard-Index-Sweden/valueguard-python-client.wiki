@@ -17,7 +17,7 @@ print(vgClient.housing_association(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| id | Organisation number of the housing association | 1234-45 | 
+| id | Organisation number of the housing association | 123456-7891 | 
 | name | Name of the housing association |  Brf Uppsala |
 | rt90x | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 |  
 | rt90y |  Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007  | 1367905 |
