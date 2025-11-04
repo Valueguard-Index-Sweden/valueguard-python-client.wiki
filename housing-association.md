@@ -21,7 +21,7 @@ print(vgClient.housing_association(search_criteria={
 | name | Name of the housing association |  Brf Uppsala |
 | rt90x | X-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007 | 6586700 |  
 | rt90y |  Y-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007  | 1367905 |
-
+| reports | List of available annual reports for the housing association. Accessed via the second housing association reports endpoint. | [{"year":"2024"}] |
 
 ## Search criteria fields
 
