@@ -67,6 +67,7 @@
 
 ## Housing association
 * [Housing association](housing-association)
+* [Housing association report](housing-association-report)
 
 ## Geocode
 * [Geocode](geocode)
