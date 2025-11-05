@@ -9,11 +9,11 @@ The code below gives an example of how to use the client to get housing associat
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| orgnr | Organization number of the housing association | 769640-7803 | 
+| housing_association_id | Organization number of the housing association | 769640-7803 | 
 | year | Year of the report | 2024 |
 
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/housing-association-reports?orgnr={orgnr}&year={year}&access_token={access_token}
+curl https://api.valueguard.se/v1/housing-association-reports?housing_association_id={housing_association_id}&year={year}&access_token={access_token}
 ```
