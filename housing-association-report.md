@@ -15,5 +15,5 @@ The code below gives an example of how to use the client to get housing associat
 ## Raw request
 #### Get
 ```bash
-curl https://api.valueguard.se/v1/housing-association-reports?housing_association_id={housing_association_id}&year={year}&access_token={access_token}
+curl https://api.valueguard.se/v1/housing-association/report?housing_association_id={housing_association_id}&year={year}&access_token={access_token}
 ```
