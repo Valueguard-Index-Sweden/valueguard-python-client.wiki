@@ -63,6 +63,7 @@ Returns an area map, polygon and selected information in GeoJson format
 | max_wgs84lon | Max long of area | 16.7427 |
 | valid_at | Filter objects within timeframe between valid_from and valid_to | 2023-09-01 |
 | limit | Max number of objects returned | 10000 |
+| offset | Number of objects to skip | 100 |
 
 
 ## Raw request
