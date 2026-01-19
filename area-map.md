@@ -43,6 +43,7 @@ Returns an area map, polygon and selected information in GeoJson format
 | ------------- | ------------- | ------------- | 
 | area_display_name | Name of area | Vidablick, Norrköping |
 | area_id | ID of area | 5987 |
+| area_key | key of area | 1237 |
 | field_display_name | Name of field | Pris per kvadratmeter - bostadsrätter och småhus, genomsnitt |
 | field_id | ID of field | 13 |
 | field_unit | Unit of field | SEK |
