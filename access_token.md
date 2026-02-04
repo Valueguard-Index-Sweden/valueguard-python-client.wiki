@@ -6,6 +6,7 @@ Note that the token will be stored inside the client here
 import valueguard
 
 vgClient = valueguard.Client()
+vgClient.server_url="https://api-prod.valueguard.se"
 vgClient.authenticate("<username>", "<password>")
 ```
 ### To print the access_token and refresh_token
