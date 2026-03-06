@@ -9,7 +9,7 @@ vgClient.authenticate("<username>", "<password>")
 
 
 print(vgClient.index_volume(search_criteria={
-    "id":701019009000044,
+    "index_id":701019009000044,
     "valid_at":"2022-06-05"
 }))
 ```
@@ -28,7 +28,7 @@ print(vgClient.index_volume(search_criteria={
 
 | Field name  | Description | Example |
 | ------------- | ------------- | ------------- | 
-| id | Index id | 701019009000044 |
+| index_id | Index id | 701019009000044 |
 
 ## Optional search criteria fields
 
@@ -39,5 +39,5 @@ print(vgClient.index_volume(search_criteria={
 ## Raw public index request
 #### Get
 ```bash
-curl https://api-prod.valueguard.se/v1/index/volume?access_token={access_token}&id={id}
+curl https://api-prod.valueguard.se/v1/index/volume?access_token={access_token}&index_id={id}
 ```
