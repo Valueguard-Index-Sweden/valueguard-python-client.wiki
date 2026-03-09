@@ -8,7 +8,7 @@ vgClient = valueguard.Client()
 vgClient.server_url = "https://api-prod.valueguard.se"
 vgClient.authenticate("<username>", "<password>")
 
-print(vgClient.sales_market_share(search_criteria=search_criteria={
+print(vgClient.sales_market_share(search_criteria={
   "home_type": [
     "apartment"
   ],
