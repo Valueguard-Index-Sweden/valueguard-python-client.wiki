@@ -8,9 +8,7 @@ vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
 
-print(vgClient.housing_association(search_criteria={
-    "id":"1234-45"
-}))
+print(vgClient.housing_association("1234-45"))
 ```
 
 ## Field list
