@@ -9,10 +9,67 @@ vgClient.authenticate("<username>", "<password>")
 
 
 print(vgClient.sales_reference(search_criteria={
-    "home_type":["apartment"],
-    "living_area_reference":"78",
-    "wgs84lat":"59.864908174031974",
-    "wgs84lon":"17.648463519218435"
+    "living_area_reference": 81,
+    "rooms_reference": 2,
+    "advertising_days_min": 0,
+    "advertising_days_max": 500,
+    "home_type": ["apartment", "house"],
+    "construction_year_min": 1850,
+    "construction_year_max": 2024,
+    "contract_date_start": "1850-01-01",
+    "contract_date_end": "2024-08-05",
+    "distance_center": False,
+    "error_code": 0,
+    "excluded_ids": [
+        "f65019c6-0ff4-11ef-b390-0223as110006",
+        "e14b864c-93ce-11ee-88a5-0254gh110002"
+    ],
+    "limit": 115,
+    "living_area_min": 0,
+    "living_area_max": 500,
+    "is_close_to_population_centre": False,
+    "is_new_construction": False,
+    "monthly_fee_min": 0,
+    "monthly_fee_max": 12000,
+    "new_constructions_conversions": False,
+    "orgNr": False,
+    "price_min": 0,
+    "price_max": 12000000,
+    "rooms_min": 0,
+    "rooms_max": 10,
+    "registered_date_start": "1850-01-01",
+    "registered_date_end": "2024-08-05",
+    "sales_reference_selected_sale_ids": None,
+    "sales_reference_excluded_sale_ids": None,
+    "wgs84lat": "59.85856380000001",
+    "wgs84lon": "17.6389267",
+    "distance_weight": 50,
+    "polygons": {
+        "type": "FeatureCollection",
+        "features": [
+            {
+                "type": "Feature",
+                "geometry": {
+                    "type": "MultiPolygon",
+                    "crs": {
+                        "type": "name",
+                        "properties": {
+                            "name": "EPSG:3021"
+                        }
+                    },
+                    "coordinates": [
+                        [[
+                            [1603359.765, 6639251.261],
+                            [1603673.096, 6639545.17],
+                            [1603330.038, 6639721.021],
+                            [1603000.557, 6639454.841],
+                            [1603359.765, 6639251.261]
+                        ]]
+                    ]
+                }
+            }
+        ]
+    }
 }))
 ```
 
