@@ -8,7 +8,7 @@ vgClient = valueguard.Client()
 vgClient.authenticate("<username>", "<password>")
 
 
-print(vgClient.sales_reference(search_criteria={
+result = vgClient.sales_reference(search_criteria={
     "living_area_reference": 81,
     "rooms_reference": 2,
     "advertising_days_min": 0,
@@ -21,8 +21,8 @@ print(vgClient.sales_reference(search_criteria={
     "distance_center": False,
     "error_code": 0,
     "excluded_ids": [
-        "f65019c6-0ff4-11ef-b390-0223as110006",
-        "e14b864c-93ce-11ee-88a5-0254gh110002"
+        "f65019c6-0ff4-11ef-a230-0242ac110006",
+        "e14b864c-93ce-11ee-90t5-0242ac110002"
     ],
     "limit": 115,
     "living_area_min": 0,
@@ -70,7 +70,9 @@ print(vgClient.sales_reference(search_criteria={
             }
         ]
     }
-}))
+})
+
+print(result)
 ```
 
 ## Response
