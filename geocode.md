@@ -2,6 +2,23 @@
 
 Converts the search query to coordinates
 
+The code below gives an example of how to use the client to get a geocode
+```python3
+import valueguard
+
+vgClient = valueguard.Client()
+vgClient.authenticate("<username>", "<password>")
+
+
+print(vgClient.geocode(
+    query="Drottninggatan",
+    limit=10,
+    match_type="address",
+    exact_match=False
+))
+```
+
+
 ## Field list
 
 | Field name  | Description | Example |
