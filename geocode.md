@@ -34,12 +34,14 @@ print(vgClient.geocode(
 
 Field Name | Description | Example
 -- | -- | --
-match_type | Specifies the type of data used for matching | address |
+match_type | Specifies the type of data used for matching. Supported values are `address` and `property_unit_designation` | address |
 exact_match | Indicates whether an exact (full) match is required | true |
 | query | The search string to retrieve coordinates |  Uppsala |
 | limit | The maximum number of search results to return |  10 |
 
 ### Query example format
+
+**Address**
 
 You can enter addresses in any of the following formats:
 
@@ -48,10 +50,15 @@ You can enter addresses in any of the following formats:
 - `Myrgången 198, 461 62 Trollhättan`
 - `Myrgången 198, 46162 Trollhättan`
 
+**property_unit_designation**
 
+You can enter property unit designations such as:
+
+- `UPPSALA KÅGARBOL 1:3`
+- `STOCKHOLM NORRMALM 1:1`
 
 ## Raw request
 #### Get
 ```bash
-curl https://api-prod.valueguard.se/v1/geocode?access_token={access_token}&match_type=address&query={query}
+curl https://api-prod.valueguard.se/v1/geocode?access_token={access_token}&match_type={match_type}&query={query}
 ```
