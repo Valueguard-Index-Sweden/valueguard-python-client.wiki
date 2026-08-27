@@ -7,6 +7,7 @@ import mysql.connector
 import valueguard
 
 vgClient = valueguard.Client()
+vgClient.server_url = "https://api-prod.valueguard.se"
 vgClient.authenticate("<username>", "<password>")
 
 mydb = mysql.connector.connect(
@@ -217,7 +218,7 @@ When you get NULL for a field in this table, that means that it has changed from
 
 ## Raw request
 ```
-curl https://api.valueguard.se/v1/residential/registry/markups?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &id="22133"...}
+curl https://api-prod.valueguard.se/v1/residential/registry/markups?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &id="22133"...}
 ```
 
 ## Normal use case in Jupyter notebook
