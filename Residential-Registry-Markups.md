@@ -55,6 +55,7 @@ import mysql.connector
 import valueguard
 
 vgClient = valueguard.Client()
+vgClient.server_url = "https://api-prod.valueguard.se"
 vgClient.authenticate("<username>", "<password>")
 
 mydb = mysql.connector.connect(
@@ -103,6 +104,7 @@ Example:
 import valueguard
 
 vgClient = valueguard.Client()
+vgClient.server_url = "https://api-prod.valueguard.se"
 vgClient.authenticate("<username>", "<password>")
 
 limit=1
