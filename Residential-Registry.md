@@ -11,6 +11,7 @@ import mysql.connector
 import valueguard
 
 vgClient = valueguard.Client()
+vgClient.server_url = "https://api-prod.valueguard.se"
 vgClient.authenticate("<username>", "<password>")
 
 mydb = mysql.connector.connect(
@@ -59,6 +60,7 @@ Example:
 import valueguard
 
 vgClient = valueguard.Client()
+vgClient.server_url = "https://api-prod.valueguard.se"
 vgClient.authenticate("<username>", "<password>")
 
 limit=5
@@ -188,7 +190,7 @@ print (vgClient.residential_registry(offset=0, limit=limit, search_criteria={
 ## Raw request
 ### GET
 ```bash 
-curl https://api.valueguard.se/v1/residential/registry?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &address="Vangsbyvägen"...}
+curl https://api-prod.valueguard.se/v1/residential/registry?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &address="Vangsbyvägen"...}
 ```
 
 ## Normal use case in Jupyter notebook
