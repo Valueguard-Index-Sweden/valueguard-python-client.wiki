@@ -7,6 +7,7 @@ The code below gives an example of how to use the client to fetch all the valuat
 import valueguard
 
 vgClient = valueguard.Client()
+vgClient.server_url = "https://api-prod.valueguard.se"
 vgClient.authenticate("<username>", "<password>")
 
 mydb = mysql.connector.connect(
@@ -43,6 +44,7 @@ Example:
 import valueguard
 
 vgClient = valueguard.Client()
+vgClient.server_url = "https://api-prod.valueguard.se"
 vgClient.authenticate("<username>", "<password>")
 
 
@@ -114,7 +116,7 @@ Sometimes we are unable to give a valuation for an object. For example, sometime
 
 ## Raw request
 ```bash
-curl https://api.valueguard.se/v1/residential/registry/valuations?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &id="123"...} 
+curl https://api-prod.valueguard.se/v1/residential/registry/valuations?access_token={ACCESS_TOKEN}&offset={OFFSET}&limit={LIMIT}&{SEARCH_CRITERA AS VALUE-KEY PAIR &id="123"...} 
 ```
 
 
