@@ -40,7 +40,7 @@ only the `integration_type` and `integration_id` need to be provided to get the 
 
 ## 3 (Optional) Uploading the PDF to Your System
 
-### 3.a Download from Your Side
+### 3.a Download from your side
 
 With the `access_token` and `project_id`, the PDF can be downloaded via the instructions [here](https://github.com/Valueguard-Index-Sweden/valueguard-python-client/wiki/integration-pdf)
 
