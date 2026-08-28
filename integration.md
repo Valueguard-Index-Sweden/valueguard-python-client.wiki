@@ -1,49 +1,120 @@
+# Integration
 
-## Integration
+The integration provides a straightforward way for an external system to connect to Valueguard's Valuation service.
 
-Integration is an easy way to connect an external party to the Valuation service at Valueguard.
+## Integration Flow
 
-## Steps to Build and Use the Integration
+The Valuation service currently uses OAuth for authentication and is built around a **project**, which represents the configuration and context for a valuation session.
 
-The services currently work with OAuth authentication and a so-called “project,” which is the core component of the service. Company X needs to store the credentials for Valueguard and map its internal user parameters to our project structure. The client can then be forwarded to the Valuation service and work within the project.
+The integrating company is responsible for:
 
-We also support the option to retrieve the finished report, either by the company on their side or via a company-specific solution with an in-application upload button.
+1. Authenticating the Valueguard user.
+2. Storing the credentials required to obtain new access tokens.
+3. Mapping data from its own system to the Valueguard project structure.
+4. Creating or retrieving a project.
+5. Redirecting the user to the Valuation service.
 
-## 1. Store the Customer’s Credentials
+Once the valuation has been completed, the generated PDF report can optionally be retrieved by the integrating system. Alternatively, an integration-specific upload button can be added to the application to send the report directly back to the integrating company.
 
-You'll need the user's credentials. These can be stored as a `refresh_token` or simply as a username/password in the client’s settings.
+---
 
-To obtain the initial `refresh_token`, a callback solution can be used where the redirect URL is specified in the callback parameters, prompting the client to log in for the first time.
+## 1. Store the Customer's Credentials
 
-1. Update the redirect URL to point to your server. (Note: This must be approved by us beforehand.) 
-> https://auth.valueguard.se/authorize?response_type=code&client_id=GQAvJLv0BLhSuH86RqOItCDr9IDzPcyp&redirect_uri=https://valueguard.se/callback&scope=openid%20profile%20email
-2. A callback will be triggered with a code, which can then be exchanged for an `access_token` and `refresh_token`.
-> Read more under Authentication/Code in the wiki.
+The integration needs a way to authenticate the Valueguard user.
 
+The recommended approach is to store the user's `refresh_token`. Alternatively, username/password credentials may be stored in the client's integration settings if that authentication flow is being used.
 
-## 2 Project
+### Obtaining the Initial `refresh_token`
 
-### 2.a Creating the Project on Your Side
+To obtain the initial `refresh_token`, the OAuth authorization flow can be used with a callback URL pointing to the integrating company's server.
 
-Each project, which serves as the foundation of the valuation experience, can be filled in and sent as a parameter with the project.  
-The structure of a project can be found in the documentation.
+> **Note:** The redirect URL must be registered and approved by Valueguard beforehand.
 
-> Note: If an empty project is submitted, the user will start fresh.
+### Step 1 — Redirect the User to Valueguard
 
-The URL to use here is:  
-`https://analytics-prod.valueguard.se/auto-login?access_token={access_token}&project_id={project_id}`
+Update the `redirect_uri` to point to your callback endpoint:
 
-### 2.b The Project is Created by Valueguard (Integration-Specific Solution)
+```text
+https://auth.valueguard.se/authorize?response_type=code&client_id=GQAvJLv0BLhSuH86RqOItCDr9IDzPcyp&redirect_uri=https://valueguard.se/callback&scope=openid%20profile%20email
+```
 
-If project creation should be handled by Valueguard,  
-only the `integration_type` and `integration_id` need to be provided to get the project_id.
+The user will be prompted to log in to Valueguard.
 
-## 3 (Optional) Uploading the PDF to Your System
+### Step 2 — Handle the Callback
 
-### 3.a Download from your side
+After successful authentication, Valueguard redirects the user back to the configured callback URL with an authorization `code`.
 
-With the `access_token` and `project_id`, the PDF can be downloaded via the instructions [here](https://github.com/Valueguard-Index-Sweden/valueguard-python-client/wiki/integration-pdf)
+The authorization code can then be exchanged for:
 
-### 3.b Use the Upload Button in the App (Integration-Specific Solution)
+* an `access_token`
+* a `refresh_token`
 
-An upload button can be embedded within the service to allow clients to upload the finished report directly, although it will require a company-specific solution.
+The `refresh_token` can be stored and used to obtain new `access_token` values without requiring the user to log in again.
+
+---
+
+## 2. Create the Project
+
+A project forms the foundation of the valuation experience and can contain the information already known about the property or customer.
+
+There are two ways to handle project creation.
+
+### 2.a Create the Project from Your System
+
+The integrating system can create the project and populate it with the available property and customer information.
+
+The project structure and supported parameters are described in the project documentation.
+
+> **Note:** If an empty project is submitted, the user will start the valuation without any pre-filled information.
+
+Once the project has been created, the user can be redirected directly into the Valuation service using:
+
+```text
+https://analytics-prod.valueguard.se/auto-login?access_token={access_token}&project_id={project_id}
+```
+
+Where:
+
+* `access_token` is the authenticated user's current access token.
+* `project_id` is the ID of the created project.
+
+### 2.b Let Valueguard Create the Project
+
+*Integration-specific solution*
+
+Valueguard can also handle project creation on behalf of the integrating system.
+
+In this case, the integration only needs to provide:
+
+* `integration_type`
+* `integration_id`
+
+Valueguard uses these values to create or resolve the corresponding project and return the resulting `project_id`.
+
+This option requires an integration-specific implementation.
+
+---
+
+## 3. Retrieve the Finished PDF Report *(Optional)*
+
+After the valuation has been completed, the resulting PDF report can optionally be transferred back to the integrating system.
+
+There are two supported approaches.
+
+### 3.a Download the PDF from Your System
+
+Using the user's `access_token` together with the `project_id`, the integrating system can retrieve the finished PDF report.
+
+Instructions are available here:
+
+https://github.com/Valueguard-Index-Sweden/valueguard-python-client/wiki/integration-pdf
+
+### 3.b Upload from the Valueguard Application
+
+*Integration-specific solution*
+
+An upload button can also be added directly to the Valuation application.
+
+This allows the user to send the completed report directly to the integrating company's system without requiring the company to poll or retrieve the PDF separately.
+
+This requires an integration-specific implementation between Valueguard and the integrating company.
