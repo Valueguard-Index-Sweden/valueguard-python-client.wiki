@@ -19,10 +19,10 @@ print(vgClient.refresh_token)
 
 ### Raw request:
 ### POST
-> https://api.valueguard.se/oauth/token?client_id=api&grant_type=password&username={USERNAME}&password={PASSWORD}
+> https://api-prod.valueguard.se/oauth/token?client_id=api&grant_type=password&username={USERNAME}&password={PASSWORD}
 
 
 ### Curl
 ```
-curl --location --request POST 'https://api.valueguard.se/oauth/token?client_id=api&grant_type=password&username={USERNAME}&password={PASSWORD}'
+curl --location --request POST 'https://api-prod.valueguard.se/oauth/token?client_id=api&grant_type=password&username={USERNAME}&password={PASSWORD}'
 ```
