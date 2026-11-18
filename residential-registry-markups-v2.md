@@ -1,4 +1,7 @@
-For an explanation of the Markups logic, please see [General Description](https://github.com/Valueguard-Index-Sweden/valueguard-python-client/wiki/residential-registry-general-description)
+For an explanation of the Markups logic, please see [General Description](residential-registry-general-description-v2#markups-logic). This page describes `residential_registry_markup_v2`; v1's `residential_registry_markup` is described in the v1 documentation, see [Migrating from v1 to v2](migration-v1-to-v2).
+
+## What a markup row is
+Each row is a change of one home, published on a given day. As in v1, a row has the home's `id`, the fields that are new or changed (`BASE` and `INSERT` rows have all the home's fields), and three extra fields:
 
 ## Update the residential registry data
 The code below gives an example of how you would use the client to fetch all markups and apply them to your local copy of the version 2 registry.
@@ -19,13 +22,13 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-update_at_min = "2026-02-11"
+updated_at_min = "2026-02-11"
 
 limit = 20000
 i = 0
 while True:
     data = vgClient.residential_registry_markups(offset=i, limit=limit, version="v2",
-                                                 search_criteria={"updated_at_min": update_at_min})
+                                                 search_criteria={"updated_at_min": updated_at_min})
     for markup_data in data['residences']:
         markup_data_id = markup_data['id']
         del markup_data['id']
@@ -68,15 +71,21 @@ print(vgClient.residential_registry_markups(offset=0, limit=limit, version="v2",
 
 All fields of the [Residential Registry V2 field list](https://github.com/Valueguard-Index-Sweden/valueguard-python-client/wiki/Residential-Registry-V2#field-list) can occur in a markup, plus the markup-specific fields below.
 
-| Field name  | Type | Example | Description |
-| ------------- | ------------- | ------------- | ------------- |
-| updated_from | varchar(60) | public_data | designates the source of an update. [List of sources](#updated_from) |
-| updated_at | timestamp | 2026-06-19 | latest date of update from the sources. <br> ads: ad date <br> commercial_site: update date with bank-id <br> private_user: date for register in system <br> public_data: date for delivery from LM <br> sales: contract date |
-| grade | smallint | 1 | From 1 to 3, where 1 is the most reliable |
-| change_type | varchar(6) | | the type of change the markup represents |
+| Field name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| change_type | varchar(6) | `BASE`, `INSERT`, `UPDATE` or `DELETE` |
+| updated_from | varchar(60) | the source of the change, see [Updated_from](#updated_from) |
+| grade | int2 | how reliable the match is, from 1 to 3 where 1 is the most reliable|
 
-## Updated_from
-| name  |  Description |
+| change_type | Meaning | What to do |
+| ------------- | ------------- | ------------- |
+| `BASE` | the home as it was when v2 started. Delivered once for every home | insert or replace the home |
+| `INSERT` | a new home | insert the home |
+| `UPDATE` | the home has changed | update the delivered fields |
+| `DELETE` | the home has been removed | delete the home. Use only `id` from the row |
+
+
+| updated_from  |  Description |
 | ----------- | --------- |
 | public_data | official update from Lantmäteriet |
 | private_user | update from someone who manually writes us to inform us of an error (usually resident) |
@@ -85,8 +94,26 @@ All fields of the [Residential Registry V2 field list](https://github.com/Valueg
 | commercial_site | update where a user at some commercial site sends in corrections through that website |
 | valueguard_internal | Updates of internal variables, for example vacation_like_home |
 
+The primary key is `id`, `updated_at` and `updated_from`. If a home is changed twice and both changes are published the same day, you get one row: the latest.
+
+## How to see if an object is deleted
+- A home is deleted when its markup row has `change_type = 'DELETE'`. The registry itself only contains homes that exist.
+- The fields `deleted` and `probability_deleted` do not exist in v2. In v1 `probability_deleted` was our estimate when we did not know which home of a group had been removed; v2 has no corresponding field.
+- `DELETE` rows delivered in the first (`BASE`) delivery are ids from v1 that have no home in v2. These rows only have an `id`.
+- Ids are never deleted and never reused: a deleted id will not come back as another home.
+- The most frequent reasons for a home to be removed from the official registries are that it has been demolished, that it was wrongly registered and that it was merged with another home.
+
+## How to use error_code
+`error_code` (0–3) and `error_description` exist to inform you that there is some irregularity with a home, for example that the link to its address, entrance, building or property unit is uncertain or missing. See [Code lists](code-lists-v2#error_code-and-error_description) for all values. In v1 `error_code` was only 0 or 1.
+
 ## How to use updated_at to get only updates
+`updated_at` is the day the row was published on the API server. A change that we detected on one day (`record_updated_at`) is therefore visible with an `updated_at` of the day it was published, which can be later.
+
 We recommend that you set updated_at_min to the latest updated_at date you currently have for data where updated_from is 'public_data'. That way you will get all changes since then. Do not put the date when you get a notification from Valueguard that new updates are available since this update may include changes entered between this update and the last one.
+
+`record_updated_at` is when we detected the change. Use it to see when something happened, not to select rows.
+
+`updated_at` is a timestamp, but only the date is significant.
 
 ## How to interpret NULL
 When you get NULL for a field in this table, that means that it has changed from its previous state to NULL. It does NOT mean that there is no new value for this field.
