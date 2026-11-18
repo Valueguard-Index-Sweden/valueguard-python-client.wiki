@@ -6,7 +6,7 @@
 * We update the registry every quarter.
 * The Residential Registry Markups helps you keep track of changes in the Residential Registry and adds additional information from other sources. Each row contains the ID of a home, new or additional information, the type of change (`change_type`) and the date of the change (`updated_at`).
 You can use this either to keep your copy of the registry up to date without downloading the entire dataset or to add additional fields of information coming from other sources than the official Real Estate Registry (Fastighetsregistret).
-* Every home has a data quality indicator, `error_code`, with a short explanation in `error_description`. See [Code lists](code-lists#error_code-and-error_description).
+* Every home has a data quality indicator, `error_code`, with a short explanation in `error_description`. See [Code lists](code-lists-v2#error_code-and-error_description).
 * The variable "construction_year" is missing in **4** percent of houses and **22** percent of apartments. It is possible to mark up the build year in around 20 percent of these objects by using swedb_markup (sales and ads).
 * The variable "apartment_area" is missing in **1** percent of houses and **0.2** percent of apartments. The rate of missing "apartment_area" is much higher for some less common house types (i.e farms).
 * The registry is complete with number of rooms and kitchen type for apartments
@@ -17,7 +17,7 @@ You can use this either to keep your copy of the registry up to date without dow
 ## Markups Logic
 The main residential registry table contains a snapshot of what homes exist in Sweden today, and what they are like. This snapshot is updated quarterly. All changes to this table are recorded in the Markups table: a new home is delivered as `INSERT`, a changed home as `UPDATE`, and a removed home as `DELETE`. This means that you can use it to track changes over time and go back and look at what the Swedish housing market looked like X years ago. The Markups table also contains extra information from other sources, such as ads. For example, the build year of a house might be wrong or missing in the Land Registry database but we have recorded an ad saying it is X. We then add that in the Markups table, but not in the main residential registry table since that one contains only public information. Build year is a good example since it is often missing or faulty in the public records, especially for homes built before 1929 or for newly built homes.
 
-See [Residential Registry Markups](residential-registry-markups) for how to use the table.
+See [Residential Registry Markups](residential-registry-markups-v2) for how to use the table.
 
 ## Change Rate
 The registry is updated quarterly. The number of unique records in the registry grows with an average of circa 0.3 percent each quarter while less than 0.03 percent of he records are deleted. The quarterly net growth rate of the registry is thus around 0.25 percent. About 0.2 percent of the records are updated each quarter. This figure includes records with some change in at least one field and does not include new or deleted records. See the table below.
@@ -54,7 +54,7 @@ The figures for private individuals and property rights differ because SCB exclu
 * **Housing associations (bostadsföreningar)** are counted as `Bostadsrätt` in `ownership_type`, but belong to `Övriga ägare` in `owner_category`, in accordance to SCB classifications.
 * **Legacy tax fields.** `type_code`, `living_area`, `ancillary_area` and `standard_points` come from the tax register through v1. They are not updated and are NULL for homes that did not exist before 2025-06-03.
 * **Property area (`plot_area`)** is the area of the property unit's polygon. Large property units (forests, farms) give large values.
-* **Data quality.** Homes with `error_code` 1–3 have an uncertain or missing link to address, entrance, building or property unit, or a field that has been blocked. See [Code lists](code-lists#error_code-and-error_description).
+* **Data quality.** Homes with `error_code` 1–3 have an uncertain or missing link to address, entrance, building or property unit, or a field that has been blocked. See [Code lists](code-lists-v2#error_code-and-error_description).
 
 [//]: # (* **Owner-occupied apartments &#40;ägarlägenheter&#41; are not identified.** `ownership_type = Äganderätt` only occurs for small houses. SCB reports 4 144 owner-occupied apartments in multi-family houses; in the Valueguard registry these are classified as rented &#40;Hyresrätt&#41;.)
 [//]: # (* **Co-operative rental associations** are identified from the legal form, name and a list of known organisations. SCB reports slightly fewer organisation numbers with this legal form than the register delivers; the number of homes matches within 2 %.)
