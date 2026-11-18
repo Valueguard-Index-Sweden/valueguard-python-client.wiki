@@ -3,9 +3,11 @@
 We have a free test account that you may use to access our api.
 If you want to use it please send an e-mail to info@valueguard.se
 
+This page describes the v2 table `residential_registry_v2`. The v1 table `residential_registry` is described in the v1 documentation. See [Migrating from v1 to v2](migration-v1-to-v2) for the differences.
+
 ## Import the whole registry to MySQL-database
 
-The code below gives an example of how to use the client to fetch the whole registry.
+The code below gives an example of how to use the client to fetch the whole registry. The registry only contains homes that exist: homes that have been removed are delivered as `DELETE` in the [markups](residential-registry-markups-v2).
 ```python
 import mysql.connector
 import valueguard
@@ -71,6 +73,10 @@ print(vgClient.residential_registry(offset=0, limit=limit, version="v2", search_
 
 ## Field list
 > OBS! You will only be able to fetch the fields that you have access to.
+
+> **Notice: legacy fields.** The fields `type_code`, `living_area`, `ancillary_area` and `standard_points` are legacy fields from the tax register. They will **no longer be updated with new information**. The values were copied once from v1 and stay as they are; homes that are new in v2 have no value (NULL). Do not use them for new homes or to follow changes over time.
+
+Codes for the fields with a code list (marked **code list**) are described in [Code lists](code-lists-v2).
 
 | Field name  | Type | Example | Description |
 | ------------- | ------------- | ------------- | ------------- |
