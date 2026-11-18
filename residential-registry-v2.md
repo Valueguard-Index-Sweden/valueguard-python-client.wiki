@@ -91,27 +91,27 @@ print(vgClient.residential_registry(offset=0, limit=limit, version="v2", search_
 | owner_id | varchar(11) | 769613-3375 | organizational number of the owner, for example of a housing cooperative. For site leaseholds (tomträtt) the leaseholder, otherwise the registered owner. Empty for private individuals
 | owner_type | varchar(45) | Bostadsrättsförening | `Bostadsrättsförening` or `Bostadsförening`, otherwise empty
 | owner_name | varchar(200) | BRF Exempelgården | name of the owner organisation <br> source: Bolagsverket, otherwise SCB
-| owner_category | varchar(40) | Bostadsrättsföreningar | SCB's owner category. See [code lists](code-lists-v2)
-| ownership_type | varchar(30) | Bostadsrätt | tenure, SCB's definition: Bostadsrätt (co-operative apartment), Äganderätt (property rights), Hyresrätt (rented apartment) or Uppgift saknas. Site leaseholds are not a tenure in v2, see `land_lease_yn`. See [code lists](code-lists-v2)
+| owner_category | varchar(40) | Bostadsrättsföreningar | SCB's owner category. See [Code lists](code-lists-v2)
+| ownership_type | varchar(30) | Bostadsrätt | tenure, SCB's definition: Bostadsrätt (co-operative apartment), Äganderätt (property rights), Hyresrätt (rented apartment) or Uppgift saknas. Site leaseholds are not a tenure in v2, see `land_lease_yn`. See [Code lists](code-lists-v2)
 | land_lease_yn | int2 | 0 | 1 = site leasehold (tomträtt), 0 = not
 | apartment_nr | int2 | 1101 | unique number on every apartment at the same address, four digits without leading zeroes (0102 gives 102)
 | apartment_area | int2 | 137 | area of residence in sqm (all home types), rounded <br> source: Lägenhetsregistret LMV
 | living_space | int2 | 137 | area of residence in sqm, the same value as `apartment_area` (kept for compatibility with v1) <br> source: Lägenhetsregistret LMV
 | rooms | float8 | 5 | number of rooms for areas above 7 sqm, excluding kitchen and bathroom (not available for houses)
-| kitchen_type | int2 | 1 | See [code lists](code-lists-v2)
-| apartment_category | int2 | 1 | See [code lists](code-lists-v2)
+| kitchen_type | int2 | 1 | See [Code lists](code-lists-v2)
+| apartment_category | int2 | 1 | See [Code lists](code-lists-v2)
 | construction_year | int2 | 1920 | the residence's building year according to the apartment register. The year of the building is `building_year_built`. The construction_year = 1909 for houses and 1929 for flats/apartments are in some cases used by Lantmäteriet when the true year of construction is unknown. For more info see [detailed explanation](residential-registry-markups-v2#overrepresentation-of-years-1909-and-1929-in-construction_year)
 | floor | float8 | 2 | the floor of the residence. **The entrance floor is 0** (in v1 it was 1); basement floors are negative
 | floors | float8 | 4 | number of floors at the entrance
 | below_grade_stories_total | float8 | 1 | number of floors below the entrance floor
 | floor_number | int2 | 3 | the floor numbered 1 to `floors` counted from the lowest floor of the entrance, the top floor is equal to `floors`
-| home_type | varchar(32) | Lägenhet | the types of residence: Villa, Radhus, Kedjehus, Lägenhet, Småhus med flera lägenheter, Ospecificerad, Övrig. `Lägenhet` for every residence that has an apartment number. See [code lists](code-lists-v2)
-| house_type | varchar(20) | Flerbostadshus | SCB's house type: Småhus, Flerbostadshus, Specialbostäder, Övriga hus. See [code lists](code-lists-v2)
+| home_type | varchar(32) | Lägenhet | the types of residence: Villa, Radhus, Kedjehus, Lägenhet, Småhus med flera lägenheter, Ospecificerad, Övrig. `Lägenhet` for every residence that has an apartment number. See [Code lists](code-lists-v2)
+| house_type | varchar(20) | Flerbostadshus | SCB's house type: Småhus, Flerbostadshus, Specialbostäder, Övriga hus. See [Code lists](code-lists-v2)
 | living_area | int2 | 130 | area of residence in sqm according to the tax register. Legacy field: copied once from v1, not updated, empty for new residences <br> source: Fastighetsregistret LMV
 | ancillary_area | int2 | 40 | ancillary area in sqm, not part of the primary building area. Legacy field: copied once from v1, not updated, empty for new residences
 | standard_points | int2 | 32 | a number between 0-59 based on assessed value measuring the condition of the residence, higher number represents better condition (not available for co-operative apartments). Legacy field: copied once from v1, not updated, empty for new residences
 | vacation_like_home | int2 | 0 | 1 = estimated to be a vacation home <br> 0 = estimated to not be a vacation home
-| type_code | int2 | 320 | legacy field from the tax register: copied once from v1, not updated, empty for new residences. See [code lists](code-lists-v2)
+| type_code | int2 | 320 | legacy field from the tax register: copied once from v1, not updated, empty for new residences. See [Code lists](code-lists-v2)
 | residence_per_building | int4 | 12 | number of residences on the same property unit and house number. Empty if either is missing
 | error_code | int2 | 0 | data quality of the row, 0 (ok) to 3 (link missing). See [error_code and error_description](code-lists-v2#error_code-and-error_description)
 | error_description | varchar(100) | Entrékoppling osäker | the reason for `error_code`, at most three reasons separated by `; `. Empty when `error_code` is 0
@@ -121,7 +121,7 @@ print(vgClient.residential_registry(offset=0, limit=limit, version="v2", search_
 | number | varchar(12) | 3 | number of the street in address (a text: it is not a list)
 | letter | varchar(5) | A | letter of the street in address
 | entrance | varchar(10) | U1 | entrance of the address, `U` is "uppgång", `UV` = entrance to the left. Empty if not specified
-| address_type | int2 | 1 | type of address. Replaces `is_meter_address`. See [code lists](code-lists-v2)
+| address_type | int2 | 1 | type of address. Replaces `is_meter_address`. See [Code lists](code-lists-v2)
 | address_deviation | varchar(12) | 12B | designation when the address does not follow the standard (for example `12B` instead of number and letter)
 | postal_code | varchar(7) | 65341 | postal code
 | postal_area | varchar(40) | Karlstad | postal area
@@ -138,12 +138,12 @@ print(vgClient.residential_registry(offset=0, limit=limit, version="v2", search_
 | wgs84lat | float8 | 59.3801951334688 | Y-coordinate (latitude) from WGS84. <br> a global positioning system
 | wgs84lon | float8 | 13.4808053113366 | X-coordinate (longitude) from WGS84
 | house_nr | int4 | 1 | unique number on every house belonging to the same property
-| building_purpose | int2 | 1 | the building's purpose (type of development). See [code lists](code-lists-v2)
-| building_type | int2 | 33 | the building's type. See [code lists](code-lists-v2)
+| building_purpose | int2 | 1 | the building's purpose (type of development). See [Code lists](code-lists-v2)
+| building_type | int2 | 33 | the building's type. See [Code lists](code-lists-v2)
 | building_year_built | int2 | 1965 | the building's construction year (the residence's is `construction_year`)
 | year_built_effective | int2 | 1998 | year of rebuilding
 | building_on_non_owned_land | int2 | 0 | 1 = the building stands on land owned by someone else (ofri grund), 0 = not
-| entrance_type | int2 | 1 | the entrance's type. See [code lists](code-lists-v2)
+| entrance_type | int2 | 1 | the entrance's type. See [Code lists](code-lists-v2)
 | tax_tract | varchar(60) | TESTSKOG | the tract in the property designation
 | tax_block | varchar(60) | 1 | the block in the property designation
 | tax_lot | varchar(20) | 12 | the unit in the property designation
