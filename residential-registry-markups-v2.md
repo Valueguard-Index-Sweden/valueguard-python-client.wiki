@@ -74,7 +74,7 @@ All fields of the [Residential Registry V2 field list](https://github.com/Valueg
 | Field name  | Type | Description |
 | ------------- | ------------- | ------------- |
 | change_type | varchar(6) | `BASE`, `INSERT`, `UPDATE` or `DELETE` |
-| updated_from | varchar(60) | the source of the change, see [Updated_from](#updated_from) |
+| updated_from | varchar(60) | `public_data`, `private_user`, `ads`, `sales`, `commercial_site` or `valueguard_internal
 | grade | int2 | how reliable the match is, from 1 to 3 where 1 is the most reliable|
 
 | change_type | Meaning | What to do |
