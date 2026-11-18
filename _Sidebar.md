@@ -12,19 +12,10 @@
 
 ## Residential Registry
 
-### v1
 * [General description](residential-registry-general-description)
 * [Residential Registry](residential-registry)
 * [Residential Registry Markups](residential-registry-markups)
 * [Residential Registry Valuations](residential-registry-valuations)
-
-### v2
-* [General description](residential-registry-general-description-v2)
-* [Residential Registry](residential-registry-v2)
-* [Residential Registry Markups](residential-registry-markups-v2)
-* [Migrating from v1 to v2](migration-v1-to-v2)
-* [Code lists](code-lists-v2)
-* [Changelog](changelog)
 
 ## Real Estate Registry
 * [General description](real-estate-registry-general-description)
