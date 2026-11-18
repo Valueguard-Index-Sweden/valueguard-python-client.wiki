@@ -83,10 +83,10 @@ Fields that have the same name in v1 and v2 but a different content.
 | Reasons | two main reasons: differing counts of homes on the same property and coordinates outside Sweden | the link from the home to address, entrance, building and property unit is uncertain, undecided or missing; or a single field is suspected or blocked |
 | Explanation | | `error_description`, at most three reasons |
 
-Code `1` in v2 is not the same as `1` in v1. Treat v2's 0 as "use the home", 1 as "use with caution", and 2–3 as "check before use". See [Code lists](code-lists#error_code-and-error_description).
+Code `1` in v2 is not the same as `1` in v1. Treat v2's 0 as "use the home", 1 as "use with caution", and 2–3 as "check before use". See [Code lists](code-lists-v2#error_code-and-error_description).
 
 ### House type, ownership type and owner
-v2 classifies homes the same way SCB does (see [Code lists](code-lists#house_type-text) and [General description](residential-registry-general-description-v2#comparison-with-scb)). A comparison of all 5.98 million homes that exist in both versions shows that most values stay the same, but some move.
+v2 classifies homes the same way SCB does (see [Code lists](code-lists-v2#house_type-text) and [General description](residential-registry-general-description-v2#comparison-with-scb)). A comparison of all 5.98 million homes that exist in both versions shows that most values stay the same, but some move.
 
 **`ownership_type`**
 * Each v1 value keeps 97–99 % of its homes in v2: 97 % of v1 `äganderätt` is still `Äganderätt`, 99 % of `bostadsrätt` is still `Bostadsrätt` and 99 % of `hyresrätt` is still `Hyresrätt` (98.6 %).
@@ -114,7 +114,7 @@ v2 classifies homes the same way SCB does (see [Code lists](code-lists#house_typ
 * `address` now contains street, number, letter, postal code **and postal area**: `Storgatan 3A, 65341 Karlstad`. In v1 it had no postal area.
 * `municipality_code` is four digits including the county (`0180`). v1 had two digits (`80`).
 * `parish_code` is the whole LKF code with six digits (county, municipality and parish). v1 had only the last two digits (the parish).
-* `building_purpose` and `building_type` have a code list of their own, see [Code lists](code-lists). Most codes are unchanged for `building_type`. `building_purpose` uses Lantmäteriet's names: 4 = Verksamhet and 5 = Ekonomibyggnad.
+* `building_purpose` and `building_type` have a code list of their own, see [Code lists](code-lists-v2). Most codes are unchanged for `building_type`. `building_purpose` uses Lantmäteriet's names: 4 = Verksamhet and 5 = Ekonomibyggnad.
 * `entrance_type` and `address_type` are new fields with codes. `address_type = 2` replaces `is_meter_address`.
 * `plot_area` is calculated from the property unit's polygon in v2 and exists for every home with a property unit. In v1 it was the tax register's area. Values differ for most homes.
 * `area_id` and `area_name` are the same fields as in v1.
