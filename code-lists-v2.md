@@ -1,4 +1,4 @@
-Codes and values for the fields in the [Residential Registry](residential-registry) and the [Markups](residential-registry-markups). Fields marked "(code)" are numbers in the API; fields marked "(text)" contain the text value. Differences from v1 are described in [Migrating from v1 to v2](migration-v1-to-v2#changes-in-field-content).
+Codes and values for the fields in the [Residential Registry](residential-registry-v2) and the [Markups](residential-registry-markups-v2). Fields marked "(code)" are numbers in the API; fields marked "(text)" contain the text value. Differences from v1 are described in [Migrating from v1 to v2](migration-v1-to-v2#changes-in-field-content).
 
 ## Homes
 
@@ -153,4 +153,4 @@ The codes follow Lantmäteriet's building type. The list contains the types that
 The names of blocked and suspected fields are not part of the description.
 
 ## change_type (markups only)
-`BASE`, `INSERT`, `UPDATE` or `DELETE`. See [Markups](residential-registry-markups#what-a-markup-row-is).
+`BASE`, `INSERT`, `UPDATE` or `DELETE`. See [Markups](residential-registry-markups-v2#what-a-markup-row-is).
