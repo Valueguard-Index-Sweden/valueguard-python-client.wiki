@@ -80,74 +80,76 @@ Codes for the fields with a code list (marked **code list**) are described in [C
 
 | Field name  | Type | Example | Description |
 | ------------- | ------------- | ------------- | ------------- |
-| id | varchar(255) | 481515 | unique id (serial number) for all residences <br> source: Valueguard
-| uuid | varchar(36) | 909aa424-01f4-21ec-e040-edfa12d2c3f1 | unique UUID of the residence <br> source: Lantmäteriet
-| record_updated_at | timestamp | 2026-06-19 | date when this record was last changed in Valueguard's registry
-| updated_at | timestamp | 2026-06-19 | date for delivery from Lantmäteriet
-| address_uuid | varchar | 909aa424-01f4-21ec-e040-edfa12d2c3f2 | UUID of the address <br> source: Lantmäteriet
-| entrance_uuid | varchar | 909aa424-01f4-21ec-e040-edfa12d2c3f3 | UUID of the entrance <br> source: Lantmäteriet
-| building_uuid | varchar | 909aa424-01f4-21ec-e040-edfa12d2c3f4 | UUID of the building <br> source: Lantmäteriet
-| property_uuid | varchar | 909aa424-01f4-21ec-e040-edfa12d2c3f5 | UUID of the property <br> source: Lantmäteriet
-| owner_id | varchar | 769613-3375 | organizational number, for example of a housing cooperative
-| owner_type | varchar | | the type of the registered owner
-| owner_category | varchar | | the category of the registered owner
-| owner_name | varchar | Brf Exemplet | name of the registered owner
-| apartment_nr | smallint | 1101 | unique number on every apartment at the same address
-| apartment_area | smallint | 137 | area of residence in sqm (all home types) <br> source: Lägenhetsregistret LMV
-| rooms | double | 5 | number of rooms for areas above 7 sqm, excluding kitchen and bathroom (not available for houses)
-| kitchen_type | smallint | 1 | 1 = kitchen <br> 2 = kitchenette <br> 3 = kitchen cabinet <br> 4 = no kitchen equipment <br> 9 = unknown
-| apartment_category | smallint | 1 | 1 = ordinary apartment <br> 2 = special apartment customized for elderly or disabled <br> 3 = student residence <br> 4 = other special residence <br> 9 = missing
-| construction_year | smallint | 1920 | building year <br> The construction_year = 1909 for houses and 1929 for flats/apartments are in some cases used by Lantmäteriet when the true year of construction is unknown. For more info see [detailed explanation](/Valueguard-Index-Sweden/valueguard-python-client/wiki/Residential-Registry-Markups#Overrepresentation-of-years-1909-and-1929-in-construction_year)
-| floor | double | 2 | the floor of the residence
-| floors | double | 2 | the highest floor on the address
-| below_grade_stories_total | double | 1 | number of stories below grade (basement levels) in the building
-| floor_number | smallint | 2 | floor number of the residence
-| home_type | varchar | lägenhet | the different types of residence are divided into: <br> radhus (townhouse) <br> lägenhet (apartment) <br> kedjehus (terraced house) <br> villa (house) <br> lantbruk (farm) <br> småhus övriga (other houses) <br> lantbruk övriga (other farms) <br> okänd (unknown)
-| house_type | varchar | | the type of house
-| ownership_type | varchar | bostadsrätt | the different types of ownership are divided into: <br> äganderätt (property rights) <br> bostadsrätt (co-operative apartment) <br> hyresrätt (rented apartment) <br> tomträtt (site leasehold) <br> okänd (unknown), vast majority rentals
-| entrance_type | smallint | 1 | type code of the entrance
-| county_code | varchar | 05 | County code
-| municipality_code | varchar | 0513 | Municipality code
-| municipality_name | varchar | Karlstad | Municipality name
-| address | varchar | 1:a villagatan 1, 65341 | address of the residence (street, nr, letter, postal code, postal area) <br> source: Fastighetsregistret LMV
-| property_unit_designation | varchar | TEST TESTSKOG 1:12 | The property unit designation (fastighetsbeteckning)
-| property_key | varchar | 170053749 | unique id for all properties <br> source: Fastighetsregistret LMV
-| type_code | smallint | 320 | 113 = farm unit (building value < 50000 SEK) <br> 120 = farm unit (built-up) <br> 213 = house (building value < 50000 SEK) <br> 220 = house (built-up) <br> 221* = house (cottege) <br> 222* = house (3 or more residence buildnings) <br> 320 = rental (residences) <br> 321 = rental (residences & local places) <br> 325 = rental (local places) <br> 823 = special unit. <br> * = type code ended in 2015 but is in the register. These are the codes for number of residences of 10000 or more. Complete list can be found at the Swedish Tax Agency.
-| vacation_like_home | smallint | 1 | 1 = Estimated to be a vacation home <br> 0 = Estimated to not be a vacation home
-| apartment_yn | smallint | 1 | 1 = the residence is an apartment <br> 0 = the residence is not an apartment
-| house_yn | smallint | 0 | 1 = the residence is a house <br> 0 = the residence is not a house
-| land_lease_yn | smallint | 0 | 1 = the property is held with site leasehold (tomträtt) <br> 0 = it is not
-| residence_per_building | int | 24 | number of residences in the building
-| address_type | smallint | 1 | type code of the address
-| number | varchar | 1 | number of the street in address
-| letter | varchar | A | letter of the street in address
-| entrance | varchar | U1 | entrance of the address, empty string (i.e. "") if not specified
-| address_deviation | varchar | UH1 | deviation designation of the address (avvikelsebeteckning)
-| postal_code | varchar | 65341 | postal code
-| postal_area | varchar | Karlstad | postal area
-| street | varchar | 1:a villagatan | street name in address
-| farm_name | varchar | | farm name (gårdsnamn) part of the address, where applicable
-| sweref99x | int | 6583373 | X-coordinate (latitude) from SWEREF. <br> a Swedish positioning system by LMV used from 2007 (note: according to usual standard for sweref-coordinates, the X-coordinate should denote longitude but we have chosen to use the previous standard from the rt90 system in which the x-coordinate denotes latitude)
-| sweref99y | int | 413689 | Y-coordinate (longitude) from SWEREF. <br> a Swedish positioning system by LMV used from 2007 (note: see the note for sweref99x)
-| rt90x | double | 6586700 | X-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007
-| rt90y | double | 1367905 | Y-coordinate (longitude) from RT90. <br> a Swedish positioning system by LMV used before 2007
-| wgs84lat | double | 59.3801951334688 | Y-coordinate (latitude) from WGS84. <br> a global positioning system
-| wgs84lon | double | 13.4808053113366 | X-coordinate (longitude) from WGS84. <br> a global positioning system
-| county_or_parish | varchar | TEST | county/parish part of the property unit designation
-| area_id | int | 7850 | id for area_name
-| area_name | varchar | Karlstad_Romstad/Strand | Valueguard's own neighbourhood definitions
-| house_nr | int | 1 | unique number on every house belonging to the same property
-| building_purpose | smallint | 1 | 1 = home <br> 2 = industry <br> 3 = society <br> 4 = organization <br> 5 = business building <br> 6 = complement buildning <br> 7 = other buildning
-| building_type | smallint | 33 | -1 = missing <br> 1 = bathhouse <br> 2 = fire station <br> 3 = bus station <br> 4 = distribution building <br> 5 = veterinary <br> 6 = army <br> 7 = health care center <br> 8 = university <br> 9 = ice rink <br> 10 = railway station <br> 11 = municipality building <br> 12 = correctional institution <br> 13 = cultural building <br> 14 = police station <br> 15 = treatment plant <br> 16 = riding area <br> 17 = community <br> 18 = hospital <br> 19 = school <br> 20 = sports area <br> 21 = university <br> 22 = water treatment plant <br> 24 = multi arena <br> 30 = detached house <br> 31 = terraced house <br> 32 = townhouse <br> 33 = block of apartments <br> 35 = house with several apartments <br> 40 = other production industry <br> 41 = gas turbine facility <br> 42 = hotel for industries <br> 43 = chemical industry <br> 44 = condensing plant <br> 45 = nuclear plant <br> 46 = food industry <br> 47 = metal- or machine industry <br> 48 = textile industry <br> 49 = wood industry <br> 50 = hydroelectric plant <br> 51 = windmills <br> 52 = heating plant <br> 53 = other industry building <br> 99 = unspecified
-| building_year_built | smallint | 1972 | year the building was built
-| year_built_effective | smallint | 1998 | effective year built of the building, adjusted for major renovations
-| building_on_non_owned_land | smallint | 0 | 1 = the building stands on land not owned by the building owner (byggnad på ofri grund) <br> 0 = it does not
-| tax_tract | varchar | TESTSKOG | tract (trakt) part of the property unit designation
-| tax_block | varchar | 1 | block part of the property unit designation
-| tax_lot | varchar | 12 | lot (enhet) part of the property unit designation
-| plot_area | bigint | 896 | area of the plot belonging to the residence in sqm
-| error_code | smallint | 0 | 1 = suspected error in data <br> 0 = no suspected error in data
-| error_description | varchar | | description of the suspected error, where error_code = 1
+| id | varchar(255) | 481515 | unique id (serial number) for all residences, the same id as in v1 <br> source: Valueguard
+| uuid | varchar(36) | 3f2b8c1e-6d1a-4c3e-9a55-0c1d2e3f4a5b | the residence's unique id at Lantmäteriet (UUID) <br> source: Lägenhetsregistret LMV
+| updated_at | timestamp | 2026-11-05 00:00:00 | the day the row was published on the API server. For the registry: the day of the home's latest change. See [Markups](residential-registry-markups-v2#how-to-use-updated_at-to-get-only-updates)
+| record_updated_at | timestamp | 2026-11-03 14:22:10 | when Valueguard detected the latest change of the home. Use this if you download the whole registry and want to see when a home last changed
+| address_uuid | varchar(36) | | the address's id at Lantmäteriet (UUID) <br> source: Fastighetsregistret LMV
+| entrance_uuid | varchar(36) | | the entrance's id at Lantmäteriet (UUID)
+| building_uuid | varchar(36) | | the building's id at Lantmäteriet (UUID). Only set when the entrance has been verified against the address
+| property_uuid | varchar(36) | 909aas24-01f4-21ec-e040-edfaasfassd2c3f | the id of the property unit (UUID type)
+| property_key | varchar(9) | 170053749 | unique id for all properties, zero-padded to nine digits <br> source: Fastighetsregistret LMV
+| property_unit_designation | varchar(255) | TEST TESTSKOG 1:12 | the property unit
+| owner_id | varchar(11) | 769613-3375 | organizational number of the owner, for example of a housing cooperative. For site leaseholds (tomträtt) the leaseholder, otherwise the registered owner. Empty for private individuals
+| owner_type | varchar(45) | Bostadsrättsförening | `Bostadsrättsförening` or `Bostadsförening`, otherwise empty
+| owner_name | varchar(200) | BRF Exempelgården | name of the owner organisation <br> source: Bolagsverket, otherwise SCB
+| owner_category | varchar(40) | Bostadsrättsföreningar | SCB's owner category. **code list**
+| ownership_type | varchar(30) | Bostadsrätt | tenure, SCB's definition: Bostadsrätt (co-operative apartment), Äganderätt (property rights), Hyresrätt (rented apartment) or Uppgift saknas. Site leaseholds are not a tenure in v2, see `land_lease_yn`. **code list**
+| land_lease_yn | int2 | 0 | 1 = site leasehold (tomträtt), 0 = not
+| apartment_nr | int2 | 1101 | unique number on every apartment at the same address, four digits without leading zeroes (0102 gives 102)
+| apartment_area | int2 | 137 | area of residence in sqm (all home types), rounded <br> source: Lägenhetsregistret LMV
+| living_space | int2 | 137 | area of residence in sqm, the same value as `apartment_area` (kept for compatibility with v1) <br> source: Lägenhetsregistret LMV
+| rooms | float8 | 5 | number of rooms for areas above 7 sqm, excluding kitchen and bathroom (not available for houses)
+| kitchen_type | int2 | 1 | **code list**
+| apartment_category | int2 | 1 | **code list**
+| construction_year | int2 | 1920 | the residence's building year according to the apartment register. The year of the building is `building_year_built`. The construction_year = 1909 for houses and 1929 for flats/apartments are in some cases used by Lantmäteriet when the true year of construction is unknown. For more info see [detailed explanation](residential-registry-markups-v2#overrepresentation-of-years-1909-and-1929-in-construction_year)
+| floor | float8 | 2 | the floor of the residence. **The entrance floor is 0** (in v1 it was 1); basement floors are negative
+| floors | float8 | 4 | number of floors at the entrance
+| below_grade_stories_total | float8 | 1 | number of floors below the entrance floor
+| floor_number | int2 | 3 | the floor numbered 1 to `floors` counted from the lowest floor of the entrance, the top floor is equal to `floors`
+| home_type | varchar(32) | Lägenhet | the types of residence: Villa, Radhus, Kedjehus, Lägenhet, Småhus med flera lägenheter, Ospecificerad, Övrig. `Lägenhet` for every residence that has an apartment number. **code list**
+| house_type | varchar(20) | Flerbostadshus | SCB's house type: Småhus, Flerbostadshus, Specialbostäder, Övriga hus. **code list**
+| living_area | int2 | 130 | area of residence in sqm according to the tax register. Legacy field: copied once from v1, not updated, empty for new residences <br> source: Fastighetsregistret LMV
+| ancillary_area | int2 | 40 | ancillary area in sqm, not part of the primary building area. Legacy field: copied once from v1, not updated, empty for new residences
+| standard_points | int2 | 32 | a number between 0-59 based on assessed value measuring the condition of the residence, higher number represents better condition (not available for co-operative apartments). Legacy field: copied once from v1, not updated, empty for new residences
+| vacation_like_home | int2 | 0 | 1 = estimated to be a vacation home <br> 0 = estimated to not be a vacation home
+| type_code | int2 | 320 | legacy field from the tax register: copied once from v1, not updated, empty for new residences. **code list**
+| residence_per_building | int4 | 12 | number of residences on the same property unit and house number. Empty if either is missing
+| error_code | int2 | 0 | data quality of the row, 0 (ok) to 3 (link missing). See [error_code and error_description](code-lists-v2#error_code-and-error_description)
+| error_description | varchar(100) | Entrékoppling osäker | the reason for `error_code`, at most three reasons separated by `; `. Empty when `error_code` is 0
+| address | varchar(160) | Storgatan 3A, 65341 Karlstad | the whole address: street (and farm name), number, letter, postal code and postal area. In v1 the postal area was not included
+| street | varchar(60) | Storgatan | street name in address
+| farm_name | varchar(60) | Björkgården | farm name in farm addresses (`address_type` 4), placed between street and number
+| number | varchar(12) | 3 | number of the street in address (a text: it is not a list)
+| letter | varchar(5) | A | letter of the street in address
+| entrance | varchar(10) | U1 | entrance of the address, `U` is "uppgång", `UV` = entrance to the left. Empty if not specified
+| address_type | int2 | 1 | type of address. Replaces `is_meter_address`. **code list**
+| address_deviation | varchar(12) | 12B | designation when the address does not follow the standard (for example `12B` instead of number and letter)
+| postal_code | varchar(7) | 65341 | postal code
+| postal_area | varchar(40) | Karlstad | postal area
+| county_code | varchar(4) | 17 | county code
+| municipality_code | varchar(6) | 1780 | municipality code, four digits including the county (v1: two digits)
+| municipality_name | varchar(60) | Karlstad | municipality name
+| parish_code | varchar(10) | 178001 | county, municipality and parish code (LKF code), six digits. In v1 only the last two digits of the code (the parish)
+| area_id | int4 | 7850 | id for area_name
+| area_name | varchar(100) | Karlstad_Romstad/Strand | Valueguard's own neighbourhood definitions
+| sweref99x | int4 | 6583373 | X-coordinate (latitude) from SWEREF. <br> a Swedish positioning system by LMV used from 2007 (note: according to usual standard for sweref-coordinates, the X-coordinate should denote longitude but we have chosen to use the same convention as v1)
+| sweref99y | int4 | 413689 | Y-coordinate (longitude) from SWEREF
+| rt90x | float8 | 6586700 | X-coordinate (latitude) from RT90. <br> a Swedish positioning system by LMV used before 2007
+| rt90y | float8 | 1367905 | Y-coordinate (longitude) from RT90
+| wgs84lat | float8 | 59.3801951334688 | Y-coordinate (latitude) from WGS84. <br> a global positioning system
+| wgs84lon | float8 | 13.4808053113366 | X-coordinate (longitude) from WGS84
+| house_nr | int4 | 1 | unique number on every house belonging to the same property
+| building_purpose | int2 | 1 | the building's purpose (type of development). **code list**
+| building_type | int2 | 33 | the building's type. **code list**
+| building_year_built | int2 | 1965 | the building's construction year (the residence's is `construction_year`)
+| year_built_effective | int2 | 1998 | year of rebuilding
+| building_on_non_owned_land | int2 | 0 | 1 = the building stands on land owned by someone else (ofri grund), 0 = not
+| entrance_type | int2 | 1 | the entrance's type. **code list**
+| tax_tract | varchar(60) | TESTSKOG | the tract in the property designation
+| tax_block | varchar(60) | 1 | the block in the property designation
+| tax_lot | varchar(20) | 12 | the unit in the property designation
+| plot_area | int8 | 896 | area of the property unit in sqm, calculated from the property unit's polygon (in v1 the area according to the tax register)
 
 ## Search Criteria fields
 > OBS! Searching for parameters that you do not have access to will be ignored in the API!
