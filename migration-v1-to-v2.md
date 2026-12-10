@@ -32,6 +32,7 @@
 | change_type | markups: `BASE`, `INSERT`, `UPDATE`, `DELETE` |
 | address_uuid, entrance_uuid, building_uuid | ids at Lantmäteriet for address, entrance and building (property_uuid already existed) |
 | owner_type, owner_name, owner_category | the owner's type, name and SCB owner category |
+| owner_id_verified | the same value as `owner_id` when it has been seen as the seller on a listing or a sale, otherwise empty |
 | land_lease_yn | site leasehold (moved out of `ownership_type`) |
 | house_type | SCB's house type |
 | below_grade_stories_total, floor_number | floors below the entrance floor and floor number from the lowest floor |
@@ -40,6 +41,7 @@
 | municipality_name | |
 | building_year_built, year_built_effective, building_on_non_owned_land, entrance_type | building details |
 | tax_tract, tax_block, tax_lot | the parts of the property designation |
+| farm_like_home | model estimate of homes on agricultural properties (farm units), the counterpart of `vacation_like_home` |
 
 ### Removed fields
 | Field | Why | Instead |
