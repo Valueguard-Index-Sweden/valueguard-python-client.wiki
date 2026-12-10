@@ -89,6 +89,7 @@ print(vgClient.residential_registry(offset=0, limit=limit, version="v2", search_
 | property_key | varchar(9) | 170053749 | unique id for all properties, zero-padded to nine digits <br> source: Fastighetsregistret LMV
 | property_unit_designation | varchar(255) | TEST TESTSKOG 1:12 | the property unit
 | owner_id | varchar(11) | 769613-3375 | organizational number of the owner, for example of a housing cooperative. For site leaseholds (tomträtt) the leaseholder, otherwise the registered owner. Empty for private individuals
+| owner_id_verified | varchar(11) | 769613-3375 | the same value as `owner_id` when that organizational number has been seen as the seller on a listing or a sale, so the owner is verified against the market. Empty = not checked
 | owner_type | varchar(45) | Bostadsrättsförening | `Bostadsrättsförening` or `Bostadsförening`, otherwise empty
 | owner_name | varchar(200) | BRF Exempelgården | name of the owner organisation <br> source: Bolagsverket, otherwise SCB
 | owner_category | varchar(40) | Bostadsrättsföreningar | SCB's owner category. See [Code lists](code-lists-v2)
@@ -111,6 +112,7 @@ print(vgClient.residential_registry(offset=0, limit=limit, version="v2", search_
 | ancillary_area | int2 | 40 | ancillary area in sqm, not part of the primary building area. Legacy field: copied once from v1, not updated, empty for new residences
 | standard_points | int2 | 32 | a number between 0-59 based on assessed value measuring the condition of the residence, higher number represents better condition (not available for co-operative apartments). Legacy field: copied once from v1, not updated, empty for new residences
 | vacation_like_home | int2 | 0 | 1 = estimated to be a vacation home <br> 0 = estimated to not be a vacation home
+| farm_like_home | int2 | 0 | 1 = a home on an agricultural property (farm unit, tax type code 100-199): known from the tax type code (110, 113, 120) or estimated by the model <br> 0 = estimated to not be. Empty until the first model run. **code list**
 | type_code | int2 | 320 | legacy field from the tax register: copied once from v1, not updated, empty for new residences. See [Code lists](code-lists-v2)
 | residence_per_building | int4 | 12 | number of residences on the same property unit and house number. Empty if either is missing
 | error_code | int2 | 0 | data quality of the row, 0 (ok) to 3 (link missing). See [error_code and error_description](code-lists-v2#error_code-and-error_description)
