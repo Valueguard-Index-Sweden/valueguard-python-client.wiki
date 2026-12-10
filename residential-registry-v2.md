@@ -89,7 +89,7 @@ print(vgClient.residential_registry(offset=0, limit=limit, version="v2", search_
 | property_key | varchar(9) | 170053749 | unique id for all properties, zero-padded to nine digits <br> source: Fastighetsregistret LMV
 | property_unit_designation | varchar(255) | TEST TESTSKOG 1:12 | the property unit
 | owner_id | varchar(11) | 769613-3375 | organizational number of the owner, for example of a housing cooperative. For site leaseholds (tomträtt) the leaseholder, otherwise the registered owner. Empty for private individuals
-| owner_id_verified | varchar(11) | 769613-3375 | the same value as `owner_id` when that organizational number has been seen as the seller on a listing or a sale, so the owner is verified against the market. Empty = not checked
+| owner_id_verified | varchar(11) | 769613-3375 | the same value as `owner_id` when that organizational number has been verified against the market. Empty = not checked
 | owner_type | varchar(45) | Bostadsrättsförening | `Bostadsrättsförening` or `Bostadsförening`, otherwise empty
 | owner_name | varchar(200) | BRF Exempelgården | name of the owner organisation <br> source: Bolagsverket, otherwise SCB
 | owner_category | varchar(40) | Bostadsrättsföreningar | SCB's owner category. See [Code lists](code-lists-v2)
